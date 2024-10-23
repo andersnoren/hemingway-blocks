@@ -1,15 +1,33 @@
 /*
-Theme Name: Twenty Twenty-Four
-Theme URI: https://wordpress.org/themes/twentytwentyfour/
-Author: the WordPress team
-Author URI: https://wordpress.org
-Description: Twenty Twenty-Four is designed to be flexible, versatile and applicable to any website. Its collection of templates and patterns tailor to different needs, such as presenting a business, blogging and writing or showcasing work. A multitude of possibilities open up with just a few adjustments to color and typography. Twenty Twenty-Four comes with style variations and full page designs to help speed up the site building process, is fully compatible with the site editor, and takes advantage of new design tools introduced in WordPress 6.4.
-Requires at least: 6.4
-Tested up to: 6.6
-Requires PHP: 7.0
-Version: 1.2
+Theme Name: Hemingway Blocks
+Text Domain: hemingway-blocks
+Version: 1.0.0
+Description: 
+Tags: blog, two-columns, right-sidebar, custom-colors, custom-header, custom-menu, editor-style, featured-images, footer-widgets, full-width-template, post-formats, sticky-post, theme-options, threaded-comments, translation-ready, block-styles, wide-blocks, full-site-editing
+Author: Anders Norén
+Author URI: https://andersnoren.se
+Theme URI: https://andersnoren.se/teman/hemingway-blocks-wordpress-theme/
 License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Text Domain: twentytwentyfour
-Tags: one-column, custom-colors, custom-menu, custom-logo, editor-style, featured-images, full-site-editing, block-patterns, rtl-language-support, sticky-post, threaded-comments, translation-ready, wide-blocks, block-styles, style-variations, accessibility-ready, blog, portfolio, news
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Requires at least: 6.5
+Requires PHP: 7.4
+Tested up to: 6.6
 */
+
+body {
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-font-smoothing: antialiased;
+}
+
+:root :where(.wp-site-blocks) > * {
+	margin-block-start: 0;
+}
+
+a {
+	text-decoration-thickness: 1px;
+	text-underline-offset: .25em;
+}
+
+a, .wp-element-button {
+	transition: color .1s linear, background-color .1s linear, border-color .1s linear, opacity .1s linear;
+}
