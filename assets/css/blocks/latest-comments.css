@@ -1,3 +1,9 @@
+.wp-block-latest-comments__comment:after {
+	clear: both;
+	content: "";
+	display: block;
+}
+
 :where(.wp-block-latest-comments:not([style*=line-height] .wp-block-latest-comments__comment-excerpt p)) {
 	line-height: inherit;
 }

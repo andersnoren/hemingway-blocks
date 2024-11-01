@@ -62,6 +62,14 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/post-template',
+			array(
+				'name'	=> 'hemingway-blocks-posts-separated',
+				'label'	=> __( 'Separate each post with a border', 'hemingway-blocks' )
+			)
+		);
+
+		register_block_style(
 			'core/navigation',
 			array(
 				'name'	=> 'hemingway-blocks-navigation-slash-separator',
@@ -90,12 +98,14 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		/* BLOCKS */
 		
 		$hemingway_blocks_styled_blocks = array(
-			'core/latest-comments' => 'latest-comments',
-			'core/latest-posts'    => 'latest-posts',
-			'core/navigation'      => 'navigation',
-			'core/search'          => 'search',
-			'core/separator'       => 'separator',
-			'core/tag-cloud'       => 'tag-cloud',
+			'core/latest-comments'  => 'latest-comments',
+			'core/latest-posts'     => 'latest-posts',
+			'core/navigation'       => 'navigation',
+			'core/post-template'    => 'post-template',
+			'core/query-pagination' => 'query-pagination',
+			'core/search'           => 'search',
+			'core/separator'        => 'separator',
+			'core/tag-cloud'        => 'tag-cloud',
 		);
 
 		foreach ( $hemingway_blocks_styled_blocks as $block_name_with_namespace => $block_name ) {
@@ -111,23 +121,21 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 
 		/* BLOCK STYLES */
 
-		wp_enqueue_block_style(
-			'core/latest-comments',
-			array(
-				'handle' => 'hemingway-blocks-list-separated',
-				'src'    => get_template_directory_uri() . '/assets/css/block-styles/list-separated.css',
-				'path'   => get_template_directory() . '/assets/css/block-styles/list-separated.css',
-			)
+		$hemingway_blocks_block_style_list_separated_blocks = array( 
+			'core/latest-comments'  => 'latest-comments',
+			'core/latest-posts'     => 'latest-posts',
 		);
 
-		wp_enqueue_block_style(
-			'core/latest-posts',
-			array(
-				'handle' => 'hemingway-blocks-list-separated',
-				'src'    => get_template_directory_uri() . '/assets/css/block-styles/list-separated.css',
-				'path'   => get_template_directory() . '/assets/css/block-styles/list-separated.css',
-			)
-		);
+		foreach ( $hemingway_blocks_block_style_list_separated_blocks as $block_name_with_namespace => $block_name ) {
+			wp_enqueue_block_style(
+				$block_name_with_namespace,
+				array(
+					'handle' => 'hemingway-blocks-list-separated',
+					'src'    => get_template_directory_uri() . '/assets/css/block-styles/list-separated.css',
+					'path'   => get_template_directory() . '/assets/css/block-styles/list-separated.css',
+				)
+			);
+		}
 
 	}
 endif;

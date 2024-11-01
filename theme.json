@@ -659,12 +659,15 @@
 				"elements": {
 					"cite": {
 						"typography": {
-							"fontSize": "var(--wp--preset--font-size--medium)",
 							"fontStyle": "normal"
 						}
 					}
 				},
 				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--60)",
+						"top": "var(--wp--preset--spacing--60)"
+					},
 					"padding": {
 						"bottom": "var(--wp--preset--spacing--40)",
 						"top": "var(--wp--preset--spacing--40)"
@@ -674,7 +677,6 @@
 					"fontSize": "var(--wp--preset--font-size--x-large)",
 					"fontStyle": "italic",
 					"fontWeight": "400",
-					"letterSpacing": "0em",
 					"lineHeight": "1.5"
 				}
 			},
@@ -685,22 +687,61 @@
 					}
 				}
 			},
-			"core/quote": {
+			"core/query-pagination": {
 				"border": {
-					"radius": "var(--wp--preset--spacing--20)"
+					"bottom": {
+						"color": "var(--wp--preset--color--contrast-6)",
+						"style": "solid",
+						"width": "4px"
+					},
+					"top": {
+						"color": "var(--wp--preset--color--contrast-6)",
+						"style": "solid",
+						"width": "4px"
+					}
 				},
 				"color": {
-					"background": "var(--wp--preset--color--base-2)"
+					"text": "var(--wp--preset--color--contrast-2)"
 				},
 				"elements": {
-					"cite": {
+					"link": {
+						":hover": {
+							"typography": {
+								"textDecoration": "underline"
+							}
+						},
+						"color": {
+							"text": "inherit"
+						},
 						"typography": {
-							"fontSize": "var(--wp--preset--font-size--small)",
-							"fontStyle": "normal"
+							"textDecoration": "none"
 						}
 					}
 				},
 				"spacing": {
+					"padding": {
+						"bottom": "var(--wp--preset--spacing--40)",
+						"top": "var(--wp--preset--spacing--40)"
+					}
+				},
+				"typography": {
+					"fontSize": "0.9em",
+					"fontWeight": "700",
+					"letterSpacing": "0.05em",
+					"textTransform": "uppercase"
+				}
+			},
+			"core/quote": {
+				"color": {
+					"background": "var(--wp--preset--color--base-2)"
+				},
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--60)",
+						"left": "0",
+						"right": "0",
+						"top": "var(--wp--preset--spacing--60)"
+					},
 					"padding": {
 						"bottom": "calc(var(--wp--preset--spacing--30) + 0.75rem)",
 						"left": "calc(var(--wp--preset--spacing--30) + 0.75rem)",
@@ -709,9 +750,10 @@
 					}
 				},
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--large)",
-					"fontStyle": "italic",
-					"lineHeight": "1.3"
+					"fontFamily": "var(--wp--preset--font-family--heading)",
+					"fontSize": "var(--wp--preset--font-size--medium)",
+					"fontStyle": "normal",
+					"lineHeight": "inherit"
 				},
 				"variations": {
 					"plain": {
@@ -726,10 +768,10 @@
 						},
 						"spacing": {
 							"padding": {
-								"bottom": "var(--wp--preset--spacing--20)",
-								"left": "var(--wp--preset--spacing--20)",
-								"right": "var(--wp--preset--spacing--20)",
-								"top": "var(--wp--preset--spacing--20)"
+								"bottom": "0",
+								"left": "0",
+								"right": "0",
+								"top": "0"
 							}
 						},
 						"typography": {
@@ -786,11 +828,6 @@
 							"textDecoration": "none"
 						}
 					}
-				},
-				"typography": {
-					"fontSize": "1.2rem",
-					"fontStyle": "normal",
-					"fontWeight": "600"
 				}
 			}
 		},
@@ -858,6 +895,17 @@
 					"fontSize": "0.8rem"
 				}
 			},
+			"cite": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)",
+					"fontSize": "var(--wp--preset--font-size--small)",
+					"fontStyle": "normal",
+					"fontWeight": "700",
+					"letterSpacing": ".025em",
+					"lineHeight": "1",
+					"textTransform": "uppercase"
+				}
+			},
 			"h1": {
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--heading-1)"
@@ -887,14 +935,11 @@
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--heading)",
 					"fontSize": "var(--wp--preset--font-size--heading-6)",
-					"letterSpacing": ".05em",
+					"letterSpacing": ".025em",
 					"textTransform": "uppercase"
 				}
 			},
 			"heading": {
-				"color": {
-					"text": "var(--wp--preset--color--contrast)"
-				},
 				"spacing": {
 					"margin": {
 						"bottom": "var(--wp--preset--spacing--60)",
