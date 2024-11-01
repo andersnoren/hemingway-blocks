@@ -1,0 +1,7 @@
+:where(.wp-block-latest-comments:not([style*=line-height] .wp-block-latest-comments__comment-excerpt p)) {
+	line-height: inherit;
+}
+
+.wp-block-latest-comments__comment-excerpt > *:last-child {
+	margin-bottom: 0;
+}

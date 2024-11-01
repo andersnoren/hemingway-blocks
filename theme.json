@@ -42,11 +42,21 @@
 					"slug": "contrast-5"
 				},
 				{
+					"color": "#f1f1f3",
+					"name": "Contrast / Six",
+					"slug": "contrast-6"
+				},
+				{
 					"color": "#1abc9c",
 					"name": "Accent",
 					"slug": "accent"
 				}
 			]
+		},
+		"custom": {
+			"border-radius": {
+				"button": "4px"
+			}
 		},
 		"layout": {
 			"contentSize": "676px",
@@ -111,12 +121,16 @@
 					"name": "Body Margin (24px)",
 					"size": "24px",
 					"slug": "body-margin"
+				},
+				{
+					"name": "Hero Padding",
+					"size": "clamp( 30px, 10vw, 100px )",
+					"slug": "hero-padding"
 				}
 			],
 			"units": ["%", "px", "em", "rem", "vh", "vw"]
 		},
 		"typography": {
-			"fluid": true,
 			"fontFamilies": [
 				{
 					"fontFace": [
@@ -181,9 +195,28 @@
 							"src": ["file:./assets/fonts/lato/Lato-BlackItalic.ttf"]
 						}
 					],
-					"fontFamily": "Albert Sans, Lato, -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+					"fontFamily": "Lato, -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
 					"name": "Lato",
 					"slug": "body"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Raleway",
+							"fontStyle": "normal",
+							"fontWeight": "100 900",
+							"src": ["file:./assets/fonts/raleway/Raleway-VariableFont_wght.ttf"]
+						},
+						{
+							"fontFamily": "Raleway",
+							"fontStyle": "italic",
+							"fontWeight": "100 900",
+							"src": ["file:./assets/fonts/raleway/Raleway-Italic-VariableFont_wght.ttf"]
+						}
+					],
+					"fontFamily": "Raleway, -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+					"name": "Raleway",
+					"slug": "heading"
 				},
 				{
 					"fontFamily": "-apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
@@ -342,14 +375,6 @@
 			"core/calendar": {
 				"color": {
 					"text": "var(--wp--preset--color--contrast)"
-				}
-			},
-			"core/categories": {
-				"spacing": {
-					"padding": {
-						"left": "0px",
-						"right": "0px"
-					}
 				}
 			},
 			"core/code": {
@@ -514,6 +539,9 @@
 				}
 			},
 			"core/image": {
+				"border": {
+					"radius": "4px"
+				},
 				"variations": {
 					"rounded": {
 						"border": {
@@ -522,10 +550,10 @@
 					}
 				}
 			},
-			"core/list": {
+			"core/latest-comments": {
 				"spacing": {
 					"padding": {
-						"left": "var(--wp--preset--spacing--10)"
+						"left": "0"
 					}
 				}
 			},
@@ -566,9 +594,6 @@
 				}
 			},
 			"core/post-date": {
-				"color": {
-					"text": "var(--wp--preset--color--contrast-2)"
-				},
 				"elements": {
 					"link": {
 						":hover": {
@@ -576,26 +601,21 @@
 								"textDecoration": "underline"
 							}
 						},
-						"color": {
-							"text": "var(--wp--preset--color--contrast-2)"
-						},
 						"typography": {
 							"textDecoration": "none"
 						}
 					}
-				},
-				"typography": {
-					"fontSize": "var(--wp--preset--font-size--small)"
 				}
 			},
 			"core/post-excerpt": {
 				"typography": {
+					"fontSize": "var(--wp--preset--font-size--medium)",
 					"lineHeight": "1.6"
 				}
 			},
 			"core/post-featured-image": {
 				"border": {
-					"radius": "var(--wp--preset--spacing--20)"
+					"radius": "4px"
 				}
 			},
 			"core/post-terms": {
@@ -622,6 +642,9 @@
 							"typography": {
 								"textDecoration": "underline"
 							}
+						},
+						"color": {
+							"text": "inherit"
 						},
 						"typography": {
 							"textDecoration": "none"
@@ -718,25 +741,37 @@
 				}
 			},
 			"core/search": {
-				"typography": {
-					"fontSize": "var(--wp--preset--font-size--small)"
+				"color": {
+					"text": "var(--wp--preset--color--contrast)"
 				},
 				"elements": {
 					"button": {
+						"color": {
+							"background": "var(--wp--preset--color--accent)"
+						},
 						"border": {
 							"radius": { "ref": "styles.elements.button.border.radius" }
 						}
 					}
+				},
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--small)"
 				}
 			},
 			"core/separator": {
 				"border": {
 					"color": "currentColor",
 					"style": "solid",
-					"width": "0 0 2px 0"
+					"width": "0 0 4px 0"
 				},
 				"color": {
-					"text": "var(--wp--preset--color--contrast-5)"
+					"text": "var(--wp--preset--color--contrast-6)"
+				},
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--60)",
+						"top": "var(--wp--preset--spacing--60)"
+					}
 				}
 			},
 			"core/site-title": {
@@ -794,7 +829,7 @@
 					}
 				},
 				"border": {
-					"radius": "4px",
+					"radius": "var(--wp--custom--border-radius--button)",
 					"color": "var(--wp--preset--color--contrast)"
 				},
 				"color": {
@@ -850,8 +885,9 @@
 			},
 			"h6": {
 				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)",
 					"fontSize": "var(--wp--preset--font-size--heading-6)",
-					"letterSpacing": ".1em",
+					"letterSpacing": ".05em",
 					"textTransform": "uppercase"
 				}
 			},
@@ -877,7 +913,7 @@
 					}
 				},
 				"color": {
-					"text": "var(--wp--preset--color--contrast)"
+					"text": "var(--wp--preset--color--accent)"
 				}
 			}
 		},
