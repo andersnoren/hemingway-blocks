@@ -46,6 +46,16 @@
 	display: block;
 }
 
+/* Front end: underline only the title on hover, not the label. */
+.is-style-hemingway-blocks-post-navigation-link > a:has( .post-navigation-link__title ):is( :hover, :focus-visible ) {
+	text-decoration: none;
+}
+
+.is-style-hemingway-blocks-post-navigation-link > a:is( :hover, :focus-visible ) .post-navigation-link__title {
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+}
+
 /* A tighter line height than the body text, like the classic theme. */
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label,
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__title,
