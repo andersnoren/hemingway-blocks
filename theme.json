@@ -60,7 +60,7 @@
 			"typography": {
 				"letter-spacing": {
 					"site-title": "0.125em",
-					"uppercase": "0.05em"
+					"uppercase": "0.075em"
 				}
 			}
 		},
