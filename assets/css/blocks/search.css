@@ -16,7 +16,6 @@
 	border: 1px solid color-mix(in srgb, var(--wp--preset--color--contrast-2) 59%, var(--wp--preset--color--base));
 	border-radius: var(--wp--preset--border-radius--small);
 	padding: 4px;
-	transition: border-color .15s ease, box-shadow .15s ease;
 }
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper:focus-within {
@@ -24,15 +23,18 @@
 	box-shadow: 0 0 0 3px color-mix( in srgb, var(--wp--preset--color--accent-1) 25%, transparent );
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: no-preference) {
 	.wp-block-search__button-inside .wp-block-search__inside-wrapper {
-		transition: none;
+		transition: border-color .15s ease, box-shadow .15s ease;
+	}
+
+	.wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button {
+		transition: background-color .15s ease, color .15s ease;
 	}
 }
 
 /* 4px less padding than the inputs, to make up for the wrapper's padding. */
-.wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__input,
-.wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__input:is(:hover, :focus) {
+.wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__input {
 	background: transparent;
 	border: none;
 	box-shadow: none;
@@ -47,7 +49,6 @@
 	color: var(--wp--preset--color--contrast-3);
 	margin-left: 0;
 	padding: 0 calc( .75em - 4px );
-	transition: background-color .15s ease, color .15s ease;
 }
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button:is(:hover, :focus-visible) {
