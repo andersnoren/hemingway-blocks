@@ -58,6 +58,16 @@
 				"typography": {
 					"fontWeight": "500"
 				}
+			},
+			"textInput": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)"
+				}
+			},
+			"select": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)"
+				}
 			}
 		}
 	}
