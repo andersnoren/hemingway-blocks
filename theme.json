@@ -373,7 +373,7 @@
 					}
 				},
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--medium)",
+					"fontSize": "var(--wp--preset--font-size--small)",
 					"fontStyle": "normal",
 					"fontWeight": "400",
 					"lineHeight": "1.6"
@@ -851,6 +851,9 @@
 						"bottom": "var(--wp--preset--spacing--70)",
 						"top": "var(--wp--preset--spacing--70)"
 					}
+				},
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--small)"
 				}
 			},
 			"core/video": {
