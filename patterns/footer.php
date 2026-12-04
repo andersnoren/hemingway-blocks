@@ -36,7 +36,7 @@
 				<h2 class="wp-block-heading has-base-color has-text-color has-heading-6-font-size"><?php echo esc_html_x( 'Latest Posts', 'Footer heading', 'hemingway-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:latest-posts {"className":"is-style-hemingway-blocks-list-separated"} /-->
+				<!-- wp:latest-posts {"displayFeaturedImage":true,"featuredImageAlign":"left","featuredImageSizeSlug":"thumbnail","featuredImageSizeWidth":48,"featuredImageSizeHeight":48,"addLinkToFeaturedImage":true} /-->
 			</div>
 			<!-- /wp:group -->
 		</div>
@@ -50,7 +50,7 @@
 				<h2 class="wp-block-heading has-base-color has-text-color has-heading-6-font-size"><?php echo esc_html_x( 'Latest Comments', 'Footer heading', 'hemingway-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:latest-comments {"displayAvatar":false,"displayDate":false,"displayExcerpt":false,"className":"is-style-hemingway-blocks-list-separated"} /-->
+				<!-- wp:latest-comments {"displayAvatar":true,"displayDate":false,"displayExcerpt":false} /-->
 			</div>
 			<!-- /wp:group -->
 		</div>

@@ -1,3 +1,30 @@
+/* Thumbnail on the left of each post title. */
+
+.wp-block-latest-posts.wp-block-latest-posts__list li + li {
+	margin-top: var(--wp--preset--spacing--40);
+}
+
+.wp-block-latest-posts.wp-block-latest-posts__list li:has(> .wp-block-latest-posts__featured-image) {
+	align-items: center;
+	column-gap: .75em;
+	display: grid;
+	grid-template-columns: 2.5em 1fr;
+}
+
+.wp-block-latest-posts.wp-block-latest-posts__list li > .wp-block-latest-posts__featured-image {
+	float: none;
+	grid-row: 1 / span 3;
+	margin: 0;
+}
+
+.wp-block-latest-posts__featured-image img {
+	aspect-ratio: 1;
+	border-radius: var(--wp--custom--border-radius--button);
+	height: 2.5em;
+	object-fit: cover;
+	width: 2.5em;
+}
+
 .wp-block-latest-posts__post-excerpt {
 	margin-bottom: 0;
 }

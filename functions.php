@@ -54,23 +54,7 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/latest-posts',
-			array(
-				'name'	=> 'hemingway-blocks-list-separated',
-				'label'	=> __( 'Separate each item with a border', 'hemingway-blocks' )
-			)
-		);
-
-		register_block_style(
 			'core/categories',
-			array(
-				'name'	=> 'hemingway-blocks-list-separated',
-				'label'	=> __( 'Separate each item with a border', 'hemingway-blocks' )
-			)
-		);
-
-		register_block_style(
-			'core/latest-comments',
 			array(
 				'name'	=> 'hemingway-blocks-list-separated',
 				'label'	=> __( 'Separate each item with a border', 'hemingway-blocks' )
@@ -167,8 +151,6 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 
 		$hemingway_blocks_block_style_list_separated_blocks = array( 
 			'core/categories'       => 'categories',
-			'core/latest-comments'  => 'latest-comments',
-			'core/latest-posts'     => 'latest-posts',
 		);
 
 		foreach ( $hemingway_blocks_block_style_list_separated_blocks as $block_name_with_namespace => $block_name ) {
