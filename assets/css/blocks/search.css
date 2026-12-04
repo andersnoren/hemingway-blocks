@@ -22,10 +22,16 @@
 
 /*
  * For a button-only Search block in a navigation bar, like the header. The button
- * is a plain icon, and the field opens as a full-width band beneath the bar, over
- * the content below it, like in classic Hemingway. Colors come from the bar, so it
- * works on both dark and light bars.
+ * is a plain icon. The field opens in a full-width band beneath the bar, over the
+ * content below it, like in classic Hemingway. The band takes its colors from the
+ * bar, so it works on both dark and light bars.
  */
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar {
+	--hemingway-blocks-search-band-padding: var( --wp--preset--spacing--50 );
+	--hemingway-blocks-search-field-height: 3rem;
+	--hemingway-blocks-search-band-height: calc( var( --hemingway-blocks-search-field-height ) + 2 * var( --hemingway-blocks-search-band-padding ) );
+}
 
 /* The group that holds the search block positions the band, and passes on the bar's background. */
 .wp-block-group:has( > .wp-block-search.is-style-hemingway-blocks-search-navigation-bar ) {
@@ -38,49 +44,62 @@
 	background-color: inherit;
 }
 
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
+/* The band: the bar's background, slightly tinted with its text color. */
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar::after {
 	background-color: inherit;
-	border: none;
-	border-radius: 0;
-	border-top: 1px solid color-mix( in srgb, currentColor 25%, transparent );
-	box-sizing: border-box;
+	background-image: linear-gradient( color-mix( in srgb, currentColor 6%, transparent ), color-mix( in srgb, currentColor 6%, transparent ) );
 	clip-path: inset( 0 );
-	color: inherit;
-	font-size: var( --wp--preset--font-size--medium );
+	content: "";
+	height: var( --hemingway-blocks-search-band-height );
 	left: calc( 50% - 50vw );
-	outline-offset: -2px;
-	padding-block: 1em;
-	/* Line the text up with the content of the bar. Percentages are relative to the group's width. */
-	padding-inline: calc( 50vw - 50% );
+	pointer-events: none;
 	position: absolute;
 	top: 100%;
-	transition: none;
 	width: 100vw;
 	z-index: 10;
 }
 
+/* The field, inside the band, lined up with the content of the bar. */
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
+	background-color: var( --wp--preset--color--base );
+	box-sizing: border-box;
+	clip-path: inset( -4px );
+	color: var( --wp--preset--color--contrast-2 );
+	height: var( --hemingway-blocks-search-field-height );
+	left: 0;
+	position: absolute;
+	top: calc( 100% + var( --hemingway-blocks-search-band-padding ) );
+	transition: none;
+	width: 100%;
+	z-index: 11;
+}
+
 /*
- * Closed: slide the band up behind the bottom edge of the bar, instead of collapsing its width like
- * the block does. Not visibility: hidden, which would stop the block from moving focus to the field
- * when it opens. The !important overrides the block's own hidden styles.
+ * Closed: slide the band and the field up behind the bottom edge of the bar, instead of collapsing
+ * the field's width like the block does. Not visibility: hidden, which would stop the block from
+ * moving focus to the field when it opens. The !important overrides the block's own hidden styles.
  */
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden .wp-block-search__input {
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden::after {
 	clip-path: inset( 100% 0 0 0 );
-	padding-inline: calc( 50vw - 50% ) !important;
-	pointer-events: none;
 	transform: translateY( -100% );
-	width: 100vw !important;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden .wp-block-search__input {
+	border-left-width: 1px !important;
+	border-right-width: 1px !important;
+	clip-path: inset( calc( var( --hemingway-blocks-search-band-height ) - var( --hemingway-blocks-search-band-padding ) ) -4px -4px -4px );
+	padding-left: 1em !important;
+	padding-right: 1em !important;
+	pointer-events: none;
+	transform: translateY( calc( -1 * var( --hemingway-blocks-search-band-height ) ) );
+	width: 100% !important;
 }
 
 @media ( prefers-reduced-motion: no-preference ) {
+	.wp-block-search.is-style-hemingway-blocks-search-navigation-bar::after,
 	.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
 		transition: clip-path .25s ease-out, transform .25s ease-out;
 	}
-}
-
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input::placeholder {
-	color: color-mix( in srgb, currentColor 75%, transparent );
-	opacity: 1;
 }
 
 /* Hide the browser's clear button, which uses its own colors. */
