@@ -44,6 +44,7 @@
 	border-radius: 0;
 	border-top: 1px solid color-mix( in srgb, currentColor 25%, transparent );
 	box-sizing: border-box;
+	clip-path: inset( 0 );
 	color: inherit;
 	font-size: var( --wp--preset--font-size--medium );
 	left: calc( 50% - 50vw );
@@ -53,14 +54,28 @@
 	padding-inline: calc( 50vw - 50% );
 	position: absolute;
 	top: 100%;
+	transition: none;
 	width: 100vw;
 	z-index: 10;
 }
 
-/* Not visibility: hidden, which would stop the block from moving focus to the field when it opens. */
+/*
+ * Closed: slide the band up behind the bottom edge of the bar, instead of collapsing its width like
+ * the block does. Not visibility: hidden, which would stop the block from moving focus to the field
+ * when it opens. The !important overrides the block's own hidden styles.
+ */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden .wp-block-search__input {
-	opacity: 0;
+	clip-path: inset( 100% 0 0 0 );
+	padding-inline: calc( 50vw - 50% ) !important;
 	pointer-events: none;
+	transform: translateY( -100% );
+	width: 100vw !important;
+}
+
+@media ( prefers-reduced-motion: no-preference ) {
+	.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
+		transition: clip-path .25s ease-out, transform .25s ease-out;
+	}
 }
 
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input::placeholder {
