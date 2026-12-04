@@ -1,22 +1,28 @@
 === Hemingway Blocks ===
 Contributors: Anlino
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
-Requires at least: 6.5
-Requires PHP: 7.0
-Tested up to: 6.5
+Requires at least: 7.1
+Tested up to: 7.1
+Requires PHP: 7.4
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
+A clean and beautiful two-column block theme for bloggers.
+
+== Description ==
+
+Hemingway Blocks is a block theme version of Hemingway, a clean and beautiful two-column theme for bloggers. It keeps the boxed site title over a full-width header image, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor.
+
 == Installation ==
 
-1. Make sure you're running WordPress 6.5 or later.
+1. Make sure you’re running WordPress 7.1 or later.
 2. Upload the theme.
 3. Activate the theme.
 
 == Copyright ==
 
-Hemingway Blocks WordPress Theme, (C) 2024 Anders Norén.
+Hemingway Blocks WordPress Theme, (C) 2026 Anders Norén.
 Hemingway Blocks is distributed under the terms of the GNU GPL.
 
 This program is free software: you can redistribute it and/or modify
@@ -54,5 +60,11 @@ Source: https://unsplash.com/photos/brown-bare-trees-near-gray-wooden-house-qPJ6
 
 == Changelog ==
 
-Version 1.0.0 (2024-10-XX)
+Version 1.0.0 (2026-12-XX)
 -------------------------
+- Initial release.
+
+== Upgrade Notice ==
+
+= 1.0.0 =
+Initial release.
