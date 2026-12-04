@@ -21,6 +21,13 @@
 .wp-block-comment-content > *:first-child { margin-top: 0; }
 .wp-block-comment-content > *:last-child { margin-bottom: 0; }
 
+/* On wider screens, line up the comment text and actions with the author name, to the right of the 50px avatar and the 12px gap. */
+@media (min-width: 600px) {
+	.wp-block-comment-template .wp-block-group:has(> .wp-block-comment-content) {
+		padding-left: 62px;
+	}
+}
+
 /* BLOCK STYLE: Separate each comment with a border */
 
 /*
