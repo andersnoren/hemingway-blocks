@@ -53,13 +53,6 @@ a:is( :hover, :focus-visible ),
 	padding-left: 1.5em;
 }
 
-/* Outline buttons without custom colors look like the default solid button on hover and focus. */
-.wp-block-button.is-style-outline > .wp-block-button__link:not(.has-text-color):not(.has-background):is(:hover, :focus-visible) {
-	background-color: var(--wp--preset--color--contrast);
-	border-color: var(--wp--preset--color--contrast);
-	color: var(--wp--preset--color--base);
-}
-
 /* A sticky block directly inside a template part, like the navigation bar in the header, sticks to the template part, which ends right below it. Pass the template part's children through to the page, so the block sticks to the page instead. */
 .wp-block-template-part:has(> .is-position-sticky) {
 	display: contents;

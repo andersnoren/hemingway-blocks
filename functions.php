@@ -170,6 +170,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		/* BLOCKS */
 
 		$hemingway_blocks_styled_blocks = array(
+			'core/button'               => 'button',
 			'core/comments'             => 'comments',
 			'core/cover'                => 'cover',
 			'core/latest-comments'      => 'latest-comments',
