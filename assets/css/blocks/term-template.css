@@ -30,12 +30,8 @@
 }
 
 .is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a:focus-visible::after {
-	outline: 2px solid var( --wp--preset--color--accent-1 );
+	outline: 2px solid var(--hemingway-blocks-focus-color);
 	outline-offset: 2px;
-}
-
-:where( .has-contrast-background-color ) .is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a:focus-visible::after {
-	outline-color: var( --wp--preset--color--accent-2 );
 }
 
 /* Turn the overlay off in the editor, where it would cover the blocks in the item. */

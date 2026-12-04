@@ -73,14 +73,19 @@ a, .wp-element-button {
  * Focus
  */
 
-/* Text inputs and selects get a focus ring from theme.json instead. */
-:where(a, button, input:not(:where([type=email],[type=number],[type=password],[type=search],[type=text],[type=tel],[type=url])), summary, [tabindex]):focus-visible {
-	outline: 2px solid var(--wp--preset--color--accent-1);
-	outline-offset: 2px;
+/* The focus outline color, lighter on dark backgrounds. Also used by the block styles that move the outline to a larger area. */
+:root {
+	--hemingway-blocks-focus-color: var(--wp--preset--color--accent-1);
 }
 
-:where(.has-contrast-background-color) :where(a, button, input, summary, [tabindex]):focus-visible {
-	outline-color: var(--wp--preset--color--accent-2);
+:where(.has-contrast-background-color) {
+	--hemingway-blocks-focus-color: var(--wp--preset--color--accent-2);
+}
+
+/* Text inputs and selects get a focus ring from theme.json instead. */
+:where(a, button, input:not(:where([type=email],[type=number],[type=password],[type=search],[type=text],[type=tel],[type=url])), summary, [tabindex]):focus-visible {
+	outline: 2px solid var(--hemingway-blocks-focus-color);
+	outline-offset: 2px;
 }
 
 /*

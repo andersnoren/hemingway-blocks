@@ -41,12 +41,8 @@
 }
 
 .wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post .wp-block-post-title a:focus-visible::after {
-	outline: 2px solid var( --wp--preset--color--accent-1 );
+	outline: 2px solid var(--hemingway-blocks-focus-color);
 	outline-offset: 2px;
-}
-
-:where( .has-contrast-background-color ) .wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post .wp-block-post-title a:focus-visible::after {
-	outline-color: var( --wp--preset--color--accent-2 );
 }
 
 /* Turn the overlay off in the editor, where it would cover the blocks in the post. */
