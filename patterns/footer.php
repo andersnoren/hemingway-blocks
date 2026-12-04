@@ -36,7 +36,23 @@
 				<h2 class="wp-block-heading has-base-color has-text-color has-heading-6-font-size"><?php echo esc_html_x( 'Latest Posts', 'Footer heading', 'hemingway-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:latest-posts {"displayFeaturedImage":true,"featuredImageAlign":"left","featuredImageSizeSlug":"thumbnail","featuredImageSizeWidth":48,"featuredImageSizeHeight":48,"addLinkToFeaturedImage":true} /-->
+				<!-- wp:query {"query":{"perPage":5,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"ignore","inherit":false},"metadata":{"name":"<?php echo esc_attr_x( 'Latest Posts', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"className":"is-style-hemingway-blocks-latest-posts"} -->
+				<div class="wp-block-query">
+					<!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->
+						<!-- wp:group {"style":{"spacing":{"blockGap":"0.75em"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+						<div class="wp-block-group">
+							<!-- wp:group {"style":{"dimensions":{"minHeight":"3.125em"},"layout":{"selfStretch":"fixed","flexSize":"3.125em"},"border":{"radius":"var(--wp--custom--border-radius--button)"},"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"}}},"backgroundColor":"contrast-2","layout":{"type":"default"}} -->
+							<div class="wp-block-group has-contrast-2-background-color has-background" style="border-radius:var(--wp--custom--border-radius--button);min-height:3.125em;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0">
+								<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"1","width":"3.125em","height":"3.125em","sizeSlug":"thumbnail"} /-->
+							</div>
+							<!-- /wp:group -->
+
+							<!-- wp:post-title {"level":0,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}} /-->
+						</div>
+						<!-- /wp:group -->
+					<!-- /wp:post-template -->
+				</div>
+				<!-- /wp:query -->
 			</div>
 			<!-- /wp:group -->
 		</div>

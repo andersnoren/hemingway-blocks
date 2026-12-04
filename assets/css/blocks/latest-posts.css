@@ -8,7 +8,7 @@
 	align-items: center;
 	column-gap: .75em;
 	display: grid;
-	grid-template-columns: 2.5em 1fr;
+	grid-template-columns: 3.125em 1fr;
 }
 
 .wp-block-latest-posts.wp-block-latest-posts__list li > .wp-block-latest-posts__featured-image {
@@ -20,9 +20,9 @@
 .wp-block-latest-posts__featured-image img {
 	aspect-ratio: 1;
 	border-radius: var(--wp--custom--border-radius--button);
-	height: 2.5em;
+	height: 3.125em;
 	object-fit: cover;
-	width: 2.5em;
+	width: 3.125em;
 }
 
 .wp-block-latest-posts__post-excerpt {

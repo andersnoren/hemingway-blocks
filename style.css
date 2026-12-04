@@ -88,3 +88,12 @@ label {
 textarea {
 	height: 5lh;
 }
+/*
+ * Editor
+ */
+
+/* Let the Featured Image placeholder follow the block's height setting, so small thumbnails (like in the latest posts lists) keep their size in the editor. */
+.wp-block-post-featured-image .components-placeholder[style*="height"] {
+	min-height: 0;
+	min-width: 0;
+}
