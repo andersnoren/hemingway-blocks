@@ -6,9 +6,10 @@
  */
 ?>
 
-<!-- wp:group {"tagName":"nav","ariaLabel":"<?php esc_attr_e( 'Posts', 'hemingway-blocks' ); ?>","style":{"spacing":{"padding":{"bottom":"var:preset|spacing|40","top":"var:preset|spacing|40"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
-<nav class="wp-block-group" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)" aria-label="<?php esc_attr_e( 'Posts', 'hemingway-blocks' ); ?>">
-	<!-- wp:post-navigation-link {"type":"previous","label":"<?php echo esc_html_x( 'Previous: ', 'Label before the title of the previous post. There is a space after the colon.', 'hemingway-blocks' ); ?>","showTitle":true,"linkLabel":true,"arrow":"arrow"} /-->
-	<!-- wp:post-navigation-link {"label":"<?php echo esc_html_x( 'Next: ', 'Label before the title of the next post. There is a space after the colon.', 'hemingway-blocks' ); ?>","showTitle":true,"linkLabel":true,"arrow":"arrow"} /-->
+<!-- wp:group {"tagName":"nav","ariaLabel":"<?php esc_attr_e( 'Posts', 'hemingway-blocks' ); ?>","style":{"border":{"top":{"color":"var:preset|color|base-2","width":"4px"},"bottom":{"color":"var:preset|color|base-2","width":"4px"}},"spacing":{"padding":{"top":"0","bottom":"0"},"blockGap":"var:preset|spacing|50"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"top"}} -->
+<nav class="wp-block-group" style="border-top-color:var(--wp--preset--color--base-2);border-top-width:4px;border-bottom-color:var(--wp--preset--color--base-2);border-bottom-width:4px;padding-top:0;padding-bottom:0" aria-label="<?php esc_attr_e( 'Posts', 'hemingway-blocks' ); ?>">
+	<!-- wp:post-navigation-link {"type":"previous","label":"<?php echo esc_html_x( 'Previous post', 'Label above the title of the previous post', 'hemingway-blocks' ); ?>","showTitle":true,"linkLabel":true,"className":"is-style-hemingway-blocks-post-navigation-link","fontSize":"small"} /-->
+
+	<!-- wp:post-navigation-link {"textAlign":"right","label":"<?php echo esc_html_x( 'Next post', 'Label above the title of the next post', 'hemingway-blocks' ); ?>","showTitle":true,"linkLabel":true,"className":"is-style-hemingway-blocks-post-navigation-link","fontSize":"small"} /-->
 </nav>
 <!-- /wp:group -->

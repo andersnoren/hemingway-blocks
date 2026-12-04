@@ -1,14 +1,37 @@
 /* BLOCK STYLE: Hemingway */
 
+/* Label above the title, like the classic Hemingway post navigation. */
+
+.wp-block-post-navigation-link.is-style-hemingway-blocks-post-navigation-link {
+	flex: 1 1 0;
+	max-width: 49%;
+}
+
+.wp-block-post-navigation-link.post-navigation-link-next.is-style-hemingway-blocks-post-navigation-link {
+	margin-left: auto;
+}
+
+.is-style-hemingway-blocks-post-navigation-link a {
+	color: var( --wp--preset--color--contrast-2 );
+	display: block;
+	padding: var( --wp--preset--spacing--50 ) 0;
+}
+
+.is-style-hemingway-blocks-post-navigation-link a:hover,
+.is-style-hemingway-blocks-post-navigation-link a:focus-visible {
+	color: var( --wp--preset--color--accent-1 );
+}
+
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label,
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__title {
 	display: block;
 }
 
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label {
+	color: var( --wp--preset--color--contrast-3 );
 	font-size: var( --wp--preset--font-size--xx-small );
-	letter-spacing: 0.05em;
+	font-weight: 700;
+	letter-spacing: 0.07em;
 	margin-bottom: 0.5em;
 	text-transform: uppercase;
-	font-weight: 700;
 }
