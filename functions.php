@@ -62,6 +62,14 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/categories',
+			array(
+				'name'	=> 'hemingway-blocks-list-separated',
+				'label'	=> __( 'Separate each item with a border', 'hemingway-blocks' )
+			)
+		);
+
+		register_block_style(
 			'core/latest-comments',
 			array(
 				'name'	=> 'hemingway-blocks-list-separated',
@@ -158,6 +166,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		/* BLOCK STYLES */
 
 		$hemingway_blocks_block_style_list_separated_blocks = array( 
+			'core/categories'       => 'categories',
 			'core/latest-comments'  => 'latest-comments',
 			'core/latest-posts'     => 'latest-posts',
 		);
@@ -177,3 +186,46 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 endif;
 
 add_action( 'init', 'hemingway_blocks_block_stylesheets' );
+
+
+/**
+ * Get the copyright text for the footer, with the current year.
+ *
+ * @since Hemingway Blocks 1.0
+ * @return string
+ */
+function hemingway_blocks_get_copyright() {
+	/* translators: %s: Current year. */
+	return sprintf( _x( '© %s', 'Copyright notice in the footer', 'hemingway-blocks' ), wp_date( 'Y' ) );
+}
+
+
+/**
+ * Register a block bindings source for the copyright text, so the year in the footer stays current after the footer is edited.
+ *
+ * @since Hemingway Blocks 1.0
+ * @return void
+ */
+function hemingway_blocks_register_block_bindings() {
+	register_block_bindings_source(
+		'hemingway-blocks/copyright',
+		array(
+			'label'              => __( 'Copyright', 'hemingway-blocks' ),
+			'get_value_callback' => 'hemingway_blocks_get_copyright',
+		)
+	);
+}
+add_action( 'init', 'hemingway_blocks_register_block_bindings' );
+
+
+/**
+ * Enqueue the script that shows the theme's block bindings values in the editor.
+ *
+ * @since Hemingway Blocks 1.0
+ * @return void
+ */
+function hemingway_blocks_enqueue_block_bindings_script() {
+	wp_enqueue_script( 'hemingway-blocks-block-bindings', get_template_directory_uri() . '/assets/js/block-bindings.js', array( 'wp-blocks' ), wp_get_theme( 'hemingway-blocks' )->get( 'Version' ), true );
+	wp_add_inline_script( 'hemingway-blocks-block-bindings', 'window.hemingwayBlocksBindings = ' . wp_json_encode( array( 'copyright' => hemingway_blocks_get_copyright() ) ) . ';', 'before' );
+}
+add_action( 'enqueue_block_editor_assets', 'hemingway_blocks_enqueue_block_bindings_script' );
