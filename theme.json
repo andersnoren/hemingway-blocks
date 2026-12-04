@@ -424,6 +424,7 @@
 							"text": "var(--wp--preset--color--accent-1)"
 						},
 						"typography": {
+							"fontFamily": "var(--wp--preset--font-family--accent)",
 							"textDecoration": "none"
 						},
 						":hover": {
@@ -447,6 +448,7 @@
 							"text": "var(--wp--preset--color--accent-1)"
 						},
 						"typography": {
+							"fontFamily": "var(--wp--preset--font-family--accent)",
 							"textDecoration": "none"
 						},
 						":hover": {
@@ -915,6 +917,7 @@
 			"h6": {
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--heading-6)",
+					"fontWeight": "700",
 					"letterSpacing": "var(--wp--custom--letter-spacing--uppercase)",
 					"textTransform": "uppercase"
 				}
