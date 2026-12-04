@@ -22,6 +22,8 @@
 
 /* BLOCK STYLE: Style Links as Tags */
 
+/* span:not([class]) is the placeholder the editor shows when editing the template, where there is no post (“Tags”). */
+
 .wp-block-post-terms.is-style-hemingway-blocks-post-terms-styled-tags {
 	display: flex;
 	flex-wrap: wrap;
@@ -33,7 +35,7 @@
 	display: none;
 }
 
-.is-style-hemingway-blocks-post-terms-styled-tags a {
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ) {
 	background-color: var( --wp--preset--color--contrast-3 );
 	border-radius: 0 2px 2px 0;
 	color: var( --wp--preset--color--base );
@@ -48,7 +50,7 @@
 }
 
 /* The pointed end. */
-.is-style-hemingway-blocks-post-terms-styled-tags a::after {
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) )::after {
 	border-bottom: 1em solid transparent;
 	border-right: 1em solid var( --wp--preset--color--contrast-3 );
 	border-top: 1em solid transparent;
@@ -59,7 +61,7 @@
 }
 
 /* The hole. */
-.is-style-hemingway-blocks-post-terms-styled-tags a::before {
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) )::before {
 	background-color: var( --wp--preset--color--base );
 	border-radius: 50%;
 	content: "";
@@ -72,13 +74,13 @@
 	z-index: 1;
 }
 
-.is-style-hemingway-blocks-post-terms-styled-tags a:hover,
-.is-style-hemingway-blocks-post-terms-styled-tags a:focus-visible {
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ):hover,
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ):focus-visible {
 	background-color: var( --wp--preset--color--accent-1 );
 	color: var( --wp--preset--color--base );
 }
 
-.is-style-hemingway-blocks-post-terms-styled-tags a:hover::after,
-.is-style-hemingway-blocks-post-terms-styled-tags a:focus-visible::after {
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ):hover::after,
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ):focus-visible::after {
 	border-right-color: var( --wp--preset--color--accent-1 );
 }
