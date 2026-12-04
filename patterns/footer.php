@@ -47,7 +47,13 @@
 							</div>
 							<!-- /wp:group -->
 
-							<!-- wp:post-title {"level":0,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}} /-->
+							<!-- wp:group {"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+							<div class="wp-block-group">
+								<!-- wp:post-title {"level":0,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}} /-->
+
+								<!-- wp:post-date {"textColor":"contrast-4","fontSize":"x-small"} /-->
+							</div>
+							<!-- /wp:group -->
 						</div>
 						<!-- /wp:group -->
 					<!-- /wp:post-template -->
