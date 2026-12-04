@@ -17,9 +17,10 @@
 	background-color: currentColor;
 	content: "";
 	display: inline-block;
-	height: .75em;
+	height: 1em;
 	mask: url(../../icons/arrow-right.svg) center / contain no-repeat;
-	width: .75em;
+	vertical-align: calc((1cap - 1em) / 2);
+	width: 1em;
 }
 
 .wp-block-query-pagination-previous:not(:has(.wp-block-query-pagination-previous-arrow))::before {

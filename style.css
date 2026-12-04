@@ -69,10 +69,11 @@ a:is( :hover, :focus-visible ),
 	background-color: currentColor;
 	content: "";
 	display: inline-block;
-	height: .75em;
+	height: 1em;
 	margin-inline-start: .4em;
 	mask: url(assets/icons/arrow-up.svg) center / contain no-repeat;
-	width: .75em;
+	vertical-align: calc((1cap - 1em) / 2);
+	width: 1em;
 }
 
 /*
