@@ -1,0 +1,56 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Across the River and Into the Trees",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#f3f5f8",
+					"name": "Base 1",
+					"slug": "base"
+				},
+				{
+					"color": "#e5eaf0",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#17222e",
+					"name": "Contrast 1",
+					"slug": "contrast"
+				},
+				{
+					"color": "#334150",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#586676",
+					"name": "Contrast 3",
+					"slug": "contrast-3"
+				},
+				{
+					"color": "#a3b2c3",
+					"name": "Contrast 4",
+					"slug": "contrast-4"
+				},
+				{
+					"color": "#d6dde6",
+					"name": "Contrast 5",
+					"slug": "contrast-5"
+				},
+				{
+					"color": "#2c5d8f",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#8dbbe6",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				}
+			]
+		}
+	}
+}
