@@ -340,6 +340,11 @@ function hemingway_blocks_heading_font_size_styles() {
 		if ( ! empty( $styles['css'] ) ) {
 			$css .= $styles['css'];
 		}
+
+		// The post navigation label follows the Heading 6 weight, which style variations can change.
+		if ( 6 === $level && ! empty( $typography['fontWeight'] ) ) {
+			$css .= ':root :where(.is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label, .is-style-hemingway-blocks-post-navigation-link > a.block-editor-rich-text__editable){font-weight:' . esc_attr( $typography['fontWeight'] ) . ';}';
+		}
 	}
 
 	if ( ! $css ) {
