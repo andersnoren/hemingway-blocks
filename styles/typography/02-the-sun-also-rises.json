@@ -131,6 +131,11 @@
 				"typography": {
 					"letterSpacing": "0.02em"
 				}
+			},
+			"h6": {
+				"typography": {
+					"fontWeight": "600"
+				}
 			}
 		},
 		"typography": {
