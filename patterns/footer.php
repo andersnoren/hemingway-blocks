@@ -22,7 +22,7 @@
 				<h2 class="wp-block-heading has-base-color has-text-color has-heading-6-font-size"><?php echo esc_html_x( 'Categories', 'Footer heading', 'hemingway-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:categories {"className":"is-style-hemingway-blocks-list-separated"} /-->
+				<!-- wp:categories {"className":"is-style-hemingway-blocks-list-separated","style":{"elements":{"link":{"color":{"text":"var:preset|color|base"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}}} /-->
 			</div>
 			<!-- /wp:group -->
 		</div>
@@ -49,7 +49,7 @@
 
 							<!-- wp:group {"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 							<div class="wp-block-group">
-								<!-- wp:post-title {"level":0,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}} /-->
+								<!-- wp:post-title {"level":0,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|base"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}}} /-->
 
 								<!-- wp:post-date {"textColor":"contrast-4","fontSize":"x-small"} /-->
 							</div>
@@ -72,7 +72,7 @@
 				<h2 class="wp-block-heading has-base-color has-text-color has-heading-6-font-size"><?php echo esc_html_x( 'Latest Comments', 'Footer heading', 'hemingway-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:latest-comments {"displayAvatar":true,"displayDate":false,"displayExcerpt":false} /-->
+				<!-- wp:latest-comments {"displayAvatar":true,"displayDate":false,"displayExcerpt":false,"style":{"elements":{"link":{"color":{"text":"var:preset|color|base"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}}} /-->
 			</div>
 			<!-- /wp:group -->
 		</div>
