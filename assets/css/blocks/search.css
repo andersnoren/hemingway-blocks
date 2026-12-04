@@ -3,15 +3,9 @@
 	margin-bottom: .5em;
 }
 
-:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper),
-.wp-block-search__input {
+:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) {
 	border-color: var(--wp--preset--color--contrast-3);
 	border-radius: var(--wp--custom--border-radius--button);
-}
-
-.wp-block-search__input {
-	color: inherit;
-	padding: .75em 1em;
 }
 
 .wp-block-search__button {

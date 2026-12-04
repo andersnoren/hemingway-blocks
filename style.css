@@ -77,18 +77,6 @@ label {
 	font-size: var(--wp--preset--font-size--x-small);
 }
 
-:where(input, textarea, select) {
-	background-color: var(--wp--preset--color--base-2);
-	border: 1px solid var(--wp--preset--color--contrast-3);
-	border-radius: 4px;
-	color: inherit;
-	font-family: inherit;
-	font-size: var(--wp--preset--font-size--small);
-	line-height: 1.5;
-	margin: 0;
-	padding: .75em 1em;
-}
-
 textarea {
 	height: 5lh;
 }

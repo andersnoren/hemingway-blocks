@@ -13,11 +13,6 @@
 	display: none;
 }
 
-:root .wp-block-post-comments-form input:not([type=submit]), 
-:root .wp-block-post-comments-form textarea {
-	border-color: var( --wp--preset--color--contrast-3 );
-}
-
 :root .wp-block-post-comments-form .comment-form-cookies-consent {
 	align-items: center;
 	gap: var( --wp--preset--spacing--30 );
