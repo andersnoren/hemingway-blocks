@@ -19,7 +19,7 @@
 
 .wp-block-latest-posts__featured-image img {
 	aspect-ratio: 1;
-	border-radius: var(--wp--custom--border-radius--button);
+	border-radius: var(--wp--preset--border-radius--small);
 	height: 3.125em;
 	object-fit: cover;
 	width: 3.125em;
