@@ -1,15 +1,9 @@
 /* BLOCK STYLE: Pill */
 
+/* The colors, shape, padding and typography are set in theme.json. */
 .wp-block-term-count.is-style-hemingway-blocks-term-count-pill {
-	background-color: color-mix( in srgb, currentColor 15%, transparent );
-	border-radius: var(--wp--preset--border-radius--large);
 	flex-shrink: 0;
-	font-family: var(--wp--preset--font-family--accent);
-	font-size: var(--wp--preset--font-size--x-small);
 	font-variant-numeric: lining-nums tabular-nums;
-	font-weight: 600;
-	line-height: 1.5;
 	min-width: 2em;
-	padding: 0 .5em;
 	text-align: center;
 }

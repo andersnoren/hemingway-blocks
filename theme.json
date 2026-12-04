@@ -967,6 +967,32 @@
 					"fontSize": "var(--wp--preset--font-size--small)"
 				}
 			},
+			"core/term-count": {
+				"variations": {
+					"hemingway-blocks-term-count-pill": {
+						"border": {
+							"radius": "var(--wp--preset--border-radius--large)"
+						},
+						"color": {
+							"background": "color-mix(in srgb, currentColor 15%, transparent)"
+						},
+						"spacing": {
+							"padding": {
+								"bottom": "0",
+								"left": "0.5em",
+								"right": "0.5em",
+								"top": "0"
+							}
+						},
+						"typography": {
+							"fontFamily": "var(--wp--preset--font-family--accent)",
+							"fontSize": "var(--wp--preset--font-size--x-small)",
+							"fontWeight": "600",
+							"lineHeight": "1.5"
+						}
+					}
+				}
+			},
 			"core/video": {
 				"spacing": {
 					"margin": {
