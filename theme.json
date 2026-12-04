@@ -433,6 +433,13 @@
 							}
 						}
 					}
+				},
+				"typography": {
+					"fontSize": { "ref": "styles.elements.h6.typography.fontSize" },
+					"fontWeight": { "ref": "styles.elements.h6.typography.fontWeight" },
+					"letterSpacing": { "ref": "styles.elements.h6.typography.letterSpacing" },
+					"lineHeight": { "ref": "styles.elements.heading.typography.lineHeight" },
+					"textTransform": { "ref": "styles.elements.h6.typography.textTransform" }
 				}
 			},
 			"core/comment-reply-link": {
@@ -451,6 +458,13 @@
 							}
 						}
 					}
+				},
+				"typography": {
+					"fontSize": { "ref": "styles.elements.h6.typography.fontSize" },
+					"fontWeight": { "ref": "styles.elements.h6.typography.fontWeight" },
+					"letterSpacing": { "ref": "styles.elements.h6.typography.letterSpacing" },
+					"lineHeight": { "ref": "styles.elements.heading.typography.lineHeight" },
+					"textTransform": { "ref": "styles.elements.h6.typography.textTransform" }
 				}
 			},
 			"core/comments-pagination": {
@@ -687,6 +701,13 @@
 						"bottom": "var(--wp--preset--spacing--40)",
 						"top": "var(--wp--preset--spacing--40)"
 					}
+				},
+				"typography": {
+					"fontSize": { "ref": "styles.elements.h6.typography.fontSize" },
+					"fontWeight": { "ref": "styles.elements.h6.typography.fontWeight" },
+					"letterSpacing": { "ref": "styles.elements.h6.typography.letterSpacing" },
+					"lineHeight": { "ref": "styles.elements.heading.typography.lineHeight" },
+					"textTransform": { "ref": "styles.elements.h6.typography.textTransform" }
 				}
 			},
 			"core/quote": {

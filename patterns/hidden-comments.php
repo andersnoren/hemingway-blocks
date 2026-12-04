@@ -26,8 +26,8 @@
 		<!-- wp:comment-content /-->
 		<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 		<div class="wp-block-group">
-			<!-- wp:comment-edit-link {"fontSize":"heading-6"} /-->
-			<!-- wp:comment-reply-link {"fontSize":"heading-6"} /-->
+			<!-- wp:comment-edit-link /-->
+			<!-- wp:comment-reply-link /-->
 		</div>
 		<!-- /wp:group -->
 	</div>
