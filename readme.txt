@@ -12,7 +12,7 @@ A clean and beautiful two-column block theme for bloggers.
 
 == Description ==
 
-Hemingway Blocks is a block theme version of Hemingway, a clean and beautiful two-column theme for bloggers. It keeps the boxed site title over a full-width header image, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor. It comes with five color schemes and six font pairings, named after Hemingway’s stories and novels.
+Hemingway Blocks is a clean and beautiful two-column block theme for bloggers, built on the classic Hemingway theme. It keeps the boxed site title over a full-width header image with a parallax effect, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor. It comes with five color schemes and six font pairings, named after Hemingway’s stories and novels.
 
 == Installation ==
 
