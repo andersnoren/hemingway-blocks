@@ -52,7 +52,6 @@ Source: https://fonts.google.com/specimen/Raleway
 Default header image (assets/images/header.webp)
 Photo by Philipp Reiner, “Brown bare trees near gray wooden house”
 License: CC0 Public Domain (published on Unsplash in December 2013, before the 2017 change to the Unsplash license, when its photos were released under CC0)
-Source: https://unsplash.com/photos/brown-bare-trees-near-gray-wooden-house-qPJ6eRAMmCM
 
 === Images in screenshot.jpg ===
 
@@ -61,7 +60,6 @@ Header image: the default header image, credited above.
 Post image
 Photo by Alejandro Escamilla, “MacBook Air near mug on table”
 License: CC0 Public Domain (published on Unsplash in May 2013, before the 2017 change to the Unsplash license, when its photos were released under CC0)
-Source: https://unsplash.com/photos/macbook-air-near-mug-on-table-yC-Yzbqy7PY
 
 == Changelog ==
 
