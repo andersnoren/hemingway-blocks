@@ -593,6 +593,56 @@
 				}
 			},
 			"core/post-content": {
+				"elements": {
+					"h1": {
+						"spacing": {
+							"margin": {
+								"bottom": { "ref": "styles.elements.heading.spacing.margin.bottom" },
+								"top": { "ref": "styles.elements.heading.spacing.margin.top" }
+							}
+						}
+					},
+					"h2": {
+						"spacing": {
+							"margin": {
+								"bottom": { "ref": "styles.elements.heading.spacing.margin.bottom" },
+								"top": { "ref": "styles.elements.heading.spacing.margin.top" }
+							}
+						}
+					},
+					"h3": {
+						"spacing": {
+							"margin": {
+								"bottom": { "ref": "styles.elements.heading.spacing.margin.bottom" },
+								"top": { "ref": "styles.elements.heading.spacing.margin.top" }
+							}
+						}
+					},
+					"h4": {
+						"spacing": {
+							"margin": {
+								"bottom": { "ref": "styles.elements.heading.spacing.margin.bottom" },
+								"top": { "ref": "styles.elements.heading.spacing.margin.top" }
+							}
+						}
+					},
+					"h5": {
+						"spacing": {
+							"margin": {
+								"bottom": { "ref": "styles.elements.heading.spacing.margin.bottom" },
+								"top": { "ref": "styles.elements.heading.spacing.margin.top" }
+							}
+						}
+					},
+					"h6": {
+						"spacing": {
+							"margin": {
+								"bottom": { "ref": "styles.elements.heading.spacing.margin.bottom" },
+								"top": { "ref": "styles.elements.heading.spacing.margin.top" }
+							}
+						}
+					}
+				},
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--medium)"
 				}
