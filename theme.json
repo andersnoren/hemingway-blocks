@@ -468,14 +468,15 @@
 						}
 					}
 				},
-				"typography": {
-					"fontSize": "var(--wp--preset--font-size--x-small)"
-				},
 				"spacing": {
 					"margin": {
 						"top": "0px",
 						"bottom": "0px"
 					}
+				},
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--x-small)",
+					"lineHeight": "1.4"
 				}
 			},
 			"core/comment-edit-link": {
