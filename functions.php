@@ -293,18 +293,6 @@ function hemingway_blocks_heading_font_size_styles() {
 		if ( ! empty( $styles['css'] ) ) {
 			$css .= $styles['css'];
 		}
-
-		// Form labels share the Heading 6 label style, except for the font family, which is set in style.css.
-		if ( 6 === $level ) {
-			unset( $typography['fontFamily'] );
-			$label_styles = wp_style_engine_get_styles(
-				array( 'typography' => $typography ),
-				array( 'selector' => ':root :where(label:not(:where(input[type=checkbox], input[type=radio]) + label, :has(> input[type=checkbox], > input[type=radio])))' )
-			);
-			if ( ! empty( $label_styles['css'] ) ) {
-				$css .= $label_styles['css'];
-			}
-		}
 	}
 
 	if ( ! $css ) {
