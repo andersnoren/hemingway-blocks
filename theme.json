@@ -57,9 +57,11 @@
 			"border-radius": {
 				"button": "4px"
 			},
-			"letter-spacing": {
-				"site-title": "0.125em",
-				"uppercase": "0.05em"
+			"typography": {
+				"letter-spacing": {
+					"site-title": "0.125em",
+					"uppercase": "0.05em"
+				}
 			}
 		},
 		"layout": {
@@ -881,7 +883,7 @@
 					"fontSize": "var(--wp--preset--font-size--small)",
 					"fontStyle": "normal",
 					"fontWeight": "700",
-					"letterSpacing": "var(--wp--custom--letter-spacing--uppercase)",
+					"letterSpacing": "var(--wp--custom--typography--letter-spacing--uppercase)",
 					"lineHeight": "1",
 					"textTransform": "uppercase"
 				}
@@ -920,7 +922,7 @@
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--heading-6)",
 					"fontWeight": "700",
-					"letterSpacing": "var(--wp--custom--letter-spacing--uppercase)",
+					"letterSpacing": "var(--wp--custom--typography--letter-spacing--uppercase)",
 					"textTransform": "uppercase"
 				}
 			},
