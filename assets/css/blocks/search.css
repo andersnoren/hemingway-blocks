@@ -21,20 +21,46 @@
 /* BLOCK STYLE: Navigation bar */
 
 /*
- * For a button-only Search block in a navigation bar. The field uses the text
- * color of its surroundings, so it works on both dark and light bars.
+ * For a button-only Search block in a navigation bar, like the header. The button
+ * is a plain icon, and the field opens as a full-width band beneath the bar, over
+ * the content below it, like in classic Hemingway. Colors come from the bar, so it
+ * works on both dark and light bars.
  */
 
+/* The group that holds the search block positions the band, and passes on the bar's background. */
+.wp-block-group:has( > .wp-block-search.is-style-hemingway-blocks-search-navigation-bar ) {
+	background-color: inherit;
+	position: relative;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar,
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__inside-wrapper {
-	align-items: center;
+	background-color: inherit;
 }
 
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
-	background-color: transparent;
-	border: 1px solid color-mix( in srgb, currentColor 40%, transparent );
+	background-color: inherit;
+	border: none;
+	border-radius: 0;
+	border-top: 1px solid color-mix( in srgb, currentColor 25%, transparent );
+	box-sizing: border-box;
 	color: inherit;
-	font-size: var( --wp--preset--font-size--small );
-	padding: .5em .75em;
+	font-size: var( --wp--preset--font-size--medium );
+	left: calc( 50% - 50vw );
+	outline-offset: -2px;
+	padding-block: 1em;
+	/* Line the text up with the content of the bar. Percentages are relative to the group's width. */
+	padding-inline: calc( 50vw - 50% );
+	position: absolute;
+	top: 100%;
+	width: 100vw;
+	z-index: 10;
+}
+
+/* Not visibility: hidden, which would stop the block from moving focus to the field when it opens. */
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden .wp-block-search__input {
+	opacity: 0;
+	pointer-events: none;
 }
 
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input::placeholder {
@@ -52,7 +78,7 @@
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button {
 	background-color: transparent;
 	color: inherit;
-	margin-left: .75em;
+	margin-left: 0;
 	padding-left: 0;
 	padding-right: 0;
 }
