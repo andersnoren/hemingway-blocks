@@ -51,6 +51,11 @@ a, .wp-element-button {
 	padding-left: 1.5em;
 }
 
+/* A sticky block directly inside a template part, like the navigation bar in the header, sticks to the template part, which ends right below it. Pass the template part's children through to the page, so the block sticks to the page instead. */
+.wp-block-template-part:has(> .is-position-sticky) {
+	display: contents;
+}
+
 /* Drop cap in the Accent font, at the weight of the paragraph instead of the thin weight from WordPress. */
 .has-drop-cap:not(:focus)::first-letter {
 	font-family: var(--wp--preset--font-family--accent);
