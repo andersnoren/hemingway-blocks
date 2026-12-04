@@ -4,6 +4,119 @@
 	"title": "A Moveable Feast",
 	"settings": {
 		"typography": {
+			"fontSizes": [
+				{
+					"fluid": false,
+					"name": "XX-Small",
+					"size": "13px",
+					"slug": "xx-small"
+				},
+				{
+					"fluid": false,
+					"name": "X-Small",
+					"size": "14px",
+					"slug": "x-small"
+				},
+				{
+					"fluid": {
+						"min": "14px",
+						"max": "16px"
+					},
+					"name": "Small",
+					"size": "16px",
+					"slug": "small"
+				},
+				{
+					"fluid": {
+						"min": "16px",
+						"max": "19px"
+					},
+					"name": "Medium",
+					"size": "19px",
+					"slug": "medium"
+				},
+				{
+					"fluid": {
+						"min": "19px",
+						"max": "21px"
+					},
+					"name": "Large",
+					"size": "21px",
+					"slug": "large"
+				},
+				{
+					"fluid": {
+						"min": "21px",
+						"max": "24px"
+					},
+					"name": "Extra Large",
+					"size": "24.0px",
+					"slug": "x-large"
+				},
+				{
+					"fluid": {
+						"min": "24px",
+						"max": "32px"
+					},
+					"name": "Extra Extra Large",
+					"size": "32.0px",
+					"slug": "xx-large"
+				},
+				{
+					"fluid": {
+						"min": "36px",
+						"max": "42px"
+					},
+					"name": "Heading 1",
+					"size": "42px",
+					"slug": "heading-1"
+				},
+				{
+					"fluid": {
+						"min": "32px",
+						"max": "36px"
+					},
+					"name": "Heading 2",
+					"size": "36px",
+					"slug": "heading-2"
+				},
+				{
+					"fluid": {
+						"min": "28px",
+						"max": "32px"
+					},
+					"name": "Heading 3",
+					"size": "32px",
+					"slug": "heading-3"
+				},
+				{
+					"fluid": {
+						"min": "24px",
+						"max": "28px"
+					},
+					"name": "Heading 4",
+					"size": "28px",
+					"slug": "heading-4"
+				},
+				{
+					"fluid": {
+						"min": "21px",
+						"max": "24px"
+					},
+					"name": "Heading 5",
+					"size": "24px",
+					"slug": "heading-5"
+				},
+				{
+					"fluid": {
+						"min": "14px",
+						"max": "16px"
+					},
+					"name": "Heading 6",
+					"size": "16px",
+					"slug": "heading-6"
+				}
+			],
 			"fontFamilies": [
 				{
 					"fontFace": [
