@@ -55,13 +55,11 @@
 	line-height: 1.2;
 }
 
-/* The weight follows Heading 6, and is set in functions.php. */
+/* The weight, letter spacing and case follow Heading 6, and are set in functions.php. */
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label,
 .is-style-hemingway-blocks-post-navigation-link > a.block-editor-rich-text__editable {
 	color: var( --wp--preset--color--contrast-3 );
 	font-family: var( --wp--preset--font-family--accent );
 	font-size: var( --wp--preset--font-size--heading-6 );
-	letter-spacing: var( --wp--custom--typography--letter-spacing--uppercase );
 	margin-bottom: 0.5em;
-	text-transform: uppercase;
 }

@@ -312,9 +312,16 @@ function hemingway_blocks_heading_font_size_styles() {
 			$css .= $styles['css'];
 		}
 
-		// The post navigation label follows the Heading 6 weight, which style variations can change.
-		if ( 6 === $level && ! empty( $typography['fontWeight'] ) ) {
-			$css .= ':root :where(.is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label, .is-style-hemingway-blocks-post-navigation-link > a.block-editor-rich-text__editable){font-weight:' . esc_attr( $typography['fontWeight'] ) . ';}';
+		// The post navigation label follows the Heading 6 weight, letter spacing and case, which style variations can change.
+		if ( 6 === $level ) {
+			$label_styles = wp_style_engine_get_styles(
+				array( 'typography' => array_intersect_key( $typography, array_flip( array( 'fontWeight', 'letterSpacing', 'textTransform' ) ) ) ),
+				array( 'selector' => ':root :where(.is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label, .is-style-hemingway-blocks-post-navigation-link > a.block-editor-rich-text__editable)' )
+			);
+
+			if ( ! empty( $label_styles['css'] ) ) {
+				$css .= $label_styles['css'];
+			}
 		}
 	}
 
