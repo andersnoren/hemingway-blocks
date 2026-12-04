@@ -128,11 +128,18 @@
 	border-bottom: 1px solid var(--wp--preset--color--contrast-2);
 	box-sizing: border-box;
 	display: block;
-	padding: var(--wp--preset--spacing--40) 0;
+	padding: var(--wp--preset--spacing--40) 0 var(--wp--preset--spacing--40) var(--hemingway-blocks-menu-indent, 0px);
 	width: 100%;
 }
 
-.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: var(--wp--preset--spacing--50); }
-.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 2 ); }
-.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 3 ); }
-.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 4 ); }
+/*
+ * Indent the links one step further for each sub menu level. Each sub menu adds a step to the indent
+ * of the level above, which its items pass on to the sub menus inside them.
+ */
+.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container {
+	--hemingway-blocks-menu-indent: calc( var(--hemingway-blocks-menu-parent-indent, 0px) + var(--wp--preset--spacing--50) );
+}
+
+.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container > .wp-block-navigation-item {
+	--hemingway-blocks-menu-parent-indent: var(--hemingway-blocks-menu-indent);
+}
