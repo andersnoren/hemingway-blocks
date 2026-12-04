@@ -54,6 +54,14 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/cover',
+			array(
+				'name'	=> 'hemingway-blocks-cover-parallax',
+				'label'	=> __( 'Parallax and fade on scroll', 'hemingway-blocks' )
+			)
+		);
+
+		register_block_style(
 			'core/categories',
 			array(
 				'name'	=> 'hemingway-blocks-list-separated',
@@ -133,6 +141,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		
 		$hemingway_blocks_styled_blocks = array(
 			'core/comments'             => 'comments',
+			'core/cover'                => 'cover',
 			'core/latest-comments'      => 'latest-comments',
 			'core/latest-posts'         => 'latest-posts',
 			'core/navigation'           => 'navigation',
