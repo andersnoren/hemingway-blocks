@@ -976,6 +976,9 @@
 						"color": {
 							"background": "color-mix(in srgb, currentColor 15%, transparent)"
 						},
+						"dimensions": {
+							"minWidth": "2em"
+						},
 						"spacing": {
 							"padding": {
 								"bottom": "0",
