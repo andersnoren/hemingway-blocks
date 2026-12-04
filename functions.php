@@ -78,6 +78,22 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/group',
+			array(
+				'name'	=> 'hemingway-blocks-lines-above-below',
+				'label'	=> __( 'Lines above and below', 'hemingway-blocks' )
+			)
+		);
+
+		register_block_style(
+			'core/query-title',
+			array(
+				'name'	=> 'hemingway-blocks-line-below',
+				'label'	=> __( 'Line below', 'hemingway-blocks' )
+			)
+		);
+
+		register_block_style(
 			'core/term-template',
 			array(
 				'name'	=> 'hemingway-blocks-terms-separated-clickable',
@@ -220,6 +236,19 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 					'handle' => 'hemingway-blocks-list-separated',
 					'src'    => get_template_directory_uri() . '/assets/css/block-styles/list-separated.css',
 					'path'   => get_template_directory() . '/assets/css/block-styles/list-separated.css',
+					'ver'    => $theme_version,
+				)
+			);
+		}
+
+
+		foreach ( array( 'core/group', 'core/query-title' ) as $block_name_with_namespace ) {
+			wp_enqueue_block_style(
+				$block_name_with_namespace,
+				array(
+					'handle' => 'hemingway-blocks-lines',
+					'src'    => get_template_directory_uri() . '/assets/css/block-styles/lines.css',
+					'path'   => get_template_directory() . '/assets/css/block-styles/lines.css',
 					'ver'    => $theme_version,
 				)
 			);

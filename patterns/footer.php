@@ -92,8 +92,12 @@
 	</div>
 	<!-- /wp:columns -->
 
-	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Credits', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"align":"wide","style":{"border":{"radius":"2px","top":{"color":"var:preset|color|contrast-2","width":"4px"}},"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|70"}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-4"},"typography":{"textDecoration":"underline"},":hover":{"color":{"text":"var:preset|color|base"}}}}},"textColor":"contrast-4","fontSize":"heading-6","fontFamily":"accent","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
-	<div class="wp-block-group alignwide has-contrast-4-color has-text-color has-link-color has-heading-6-font-size has-accent-font-family" style="border-radius:2px;border-top-color:var(--wp--preset--color--contrast-2);border-top-width:4px;padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--70)">
+	<!-- wp:separator {"align":"wide","className":"is-style-wide","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"backgroundColor":"contrast-2"} -->
+	<hr class="wp-block-separator alignwide has-text-color has-contrast-2-color has-alpha-channel-opacity has-contrast-2-background-color has-background is-style-wide" style="margin-top:0;margin-bottom:0"/>
+	<!-- /wp:separator -->
+
+	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Credits', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"align":"wide","style":{"spacing":{"margin":{"top":"0"},"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|70"}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-4"},"typography":{"textDecoration":"underline"},":hover":{"color":{"text":"var:preset|color|base"}}}}},"textColor":"contrast-4","fontSize":"heading-6","fontFamily":"accent","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
+	<div class="wp-block-group alignwide has-contrast-4-color has-text-color has-link-color has-heading-6-font-size has-accent-font-family" style="margin-top:0;padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--70)">
 
 		<!-- wp:group {"style":{"spacing":{"blockGap":"0.3em"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 		<div class="wp-block-group">

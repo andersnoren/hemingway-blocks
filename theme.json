@@ -678,18 +678,6 @@
 				}
 			},
 			"core/query-pagination": {
-				"border": {
-					"bottom": {
-						"color": "var(--wp--preset--color--base-2)",
-						"style": "solid",
-						"width": "4px"
-					},
-					"top": {
-						"color": "var(--wp--preset--color--base-2)",
-						"style": "solid",
-						"width": "4px"
-					}
-				},
 				"color": {
 					"text": "var(--wp--preset--color--contrast-2)"
 				},
@@ -710,8 +698,8 @@
 				},
 				"spacing": {
 					"padding": {
-						"bottom": "var(--wp--preset--spacing--40)",
-						"top": "var(--wp--preset--spacing--40)"
+						"bottom": "calc(var(--wp--preset--spacing--40) + 4px)",
+						"top": "calc(var(--wp--preset--spacing--40) + 4px)"
 					}
 				},
 				"typography": {
