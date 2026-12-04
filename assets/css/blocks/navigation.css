@@ -14,11 +14,11 @@
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item + .wp-block-navigation-item::before {
 	background-color: currentColor;
 	content: "";
-	height: .75em;
+	height: 1em;
 	margin: 0 var(--wp--preset--spacing--40);
 	mask: url(../../icons/slash.svg) center / contain no-repeat;
 	opacity: .25;
-	width: .375em;
+	width: .5em;
 }
 
 /*
