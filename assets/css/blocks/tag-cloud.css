@@ -15,6 +15,6 @@
 }
 
 .wp-block-tag-cloud.is-style-outline a:hover {
-	background-color: var( --wp--preset--color--accent );
+	background-color: var( --wp--preset--color--accent-1 );
 	color: var(--wp--preset--color--base);
 }
