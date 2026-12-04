@@ -98,14 +98,6 @@ a, .wp-element-button {
 	}
 }
 
-/* Labels are styled in theme.json. In the editor, the labels of the Categories and Search blocks are editable text rather than label elements. */
-
-:where(.wp-block-categories__label, .wp-block-search__label) {
-	font-family: var(--wp--preset--font-family--accent);
-	font-size: var(--wp--preset--font-size--small);
-	font-weight: 600;
-}
-
 textarea {
 	height: 5lh;
 }
