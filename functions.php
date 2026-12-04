@@ -176,6 +176,7 @@ if ( ! function_exists( 'hemingway_blocks_icons' ) ) :
 			'arrow-left'  => __( 'Arrow left', 'hemingway-blocks' ),
 			'arrow-right' => __( 'Arrow right', 'hemingway-blocks' ),
 			'arrow-up'    => __( 'Arrow up', 'hemingway-blocks' ),
+			'folder'      => __( 'Folder', 'hemingway-blocks' ),
 			'slash'       => __( 'Slash', 'hemingway-blocks' ),
 		);
 
