@@ -37,7 +37,7 @@ Hemingway Blocks bundles the following third-party resources:
 
 Lato font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://github.com/productiontype/Lato
+Source: https://fonts.google.com/specimen/Lato
 
 === Images in screenshot.png ===
 
