@@ -1,10 +1,8 @@
 <?php
 /**
- * Title: List of posts, 1 column
- * Slug: hemingway-blocks/template-query-loop
- * Categories: query
- * Block Types: core/query
- * Description: A list of posts, 1 column, separated with a border, with pagination.
+ * Title: Query loop
+ * Slug: hemingway-blocks/hidden-query-loop
+ * Inserter: no
  */
 ?>
 
