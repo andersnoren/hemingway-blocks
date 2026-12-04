@@ -31,27 +31,33 @@
 /* BLOCK STYLE: Separate each comment with a border */
 
 /*
- * A line above each comment and below the last one, running the full width of the list, also above
+ * A line between comments and below the last one, running the full width of the list, also above
  * replies, like classic Hemingway. Replies are indented with padding on the comment instead of the
  * list, so the line stays full width. Each reply list adds a step to the indent of the comment above,
- * which passes it on to the reply lists inside it. The :not() leaves lists in the comment text alone.
+ * which passes it on to the reply lists inside it. The :not() leaves lists in the comment text alone, and the :where() around it keeps the specificity low.
  */
 
 .is-style-hemingway-blocks-comments-separated {
 	border-bottom: 1px solid var(--wp--preset--color--contrast-5);
 }
 
-.is-style-hemingway-blocks-comments-separated li:not(.wp-block-comment-content li) {
+.is-style-hemingway-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) {
 	--hemingway-blocks-comment-parent-indent: var(--hemingway-blocks-comment-indent, 0px);
 }
 
-.is-style-hemingway-blocks-comments-separated li:not(.wp-block-comment-content li) > ol {
+.is-style-hemingway-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) > ol {
 	--hemingway-blocks-comment-indent: calc( var(--hemingway-blocks-comment-parent-indent) + min( 2.75rem, 7.2vw ) );
 	padding-left: 0;
 }
 
-.is-style-hemingway-blocks-comments-separated li:not(.wp-block-comment-content li) > :first-child {
+.is-style-hemingway-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) > :first-child {
 	border-top: 1px solid var(--wp--preset--color--contrast-5);
 	padding-left: var(--hemingway-blocks-comment-indent, 0px);
 	padding-top: var(--wp--preset--spacing--60);
+}
+
+/* The list starts right under the comments title, without a line above the first comment. */
+.is-style-hemingway-blocks-comments-separated > li:first-child > :first-child {
+	border-top: none;
+	padding-top: 0;
 }
