@@ -1,8 +1,8 @@
 === Hemingway Blocks ===
 Contributors: Anlino
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
-Requires at least: 7.1
-Tested up to: 7.1
+Requires at least: 7.2
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: trunk
 License: GPLv2 or later
@@ -16,7 +16,7 @@ Hemingway Blocks is a block theme version of Hemingway, a clean and beautiful tw
 
 == Installation ==
 
-1. Make sure you’re running WordPress 7.1 or later.
+1. Make sure you’re running WordPress 7.2 or later.
 2. Upload the theme.
 3. Activate the theme.
 
