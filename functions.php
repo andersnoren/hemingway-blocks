@@ -78,6 +78,22 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/term-template',
+			array(
+				'name'	=> 'hemingway-blocks-list-separated',
+				'label'	=> __( 'Separate each item with a border', 'hemingway-blocks' )
+			)
+		);
+
+		register_block_style(
+			'core/term-count',
+			array(
+				'name'	=> 'hemingway-blocks-term-count-pill',
+				'label'	=> __( 'Pill', 'hemingway-blocks' )
+			)
+		);
+
+		register_block_style(
 			'core/navigation',
 			array(
 				'name'	=> 'hemingway-blocks-navigation-slash-separator',
@@ -161,6 +177,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/search'               => 'search',
 			'core/separator'            => 'separator',
 			'core/tag-cloud'            => 'tag-cloud',
+			'core/term-count'           => 'term-count',
 		);
 
 		foreach ( $hemingway_blocks_styled_blocks as $block_name_with_namespace => $block_name ) {
@@ -193,6 +210,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 
 		$hemingway_blocks_block_style_list_separated_blocks = array( 
 			'core/categories'       => 'categories',
+			'core/term-template'    => 'term-template',
 		);
 
 		foreach ( $hemingway_blocks_block_style_list_separated_blocks as $block_name_with_namespace => $block_name ) {

@@ -22,7 +22,18 @@
 				<h2 class="wp-block-heading has-base-color has-text-color has-accent-font-family has-heading-6-font-size"><?php echo esc_html_x( 'Categories', 'Footer heading', 'hemingway-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:categories {"className":"is-style-hemingway-blocks-list-separated","style":{"elements":{"link":{"color":{"text":"var:preset|color|base"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}}} /-->
+				<!-- wp:terms-query {"termQuery":{"perPage":8,"taxonomy":"category","order":"desc","orderBy":"count","include":[],"hideEmpty":true,"showNested":false,"inherit":false},"metadata":{"name":"<?php echo esc_attr_x( 'Categories', 'Block name in the editor', 'hemingway-blocks' ); ?>"}} -->
+				<div class="wp-block-terms-query">
+					<!-- wp:term-template {"className":"is-style-hemingway-blocks-list-separated"} -->
+						<!-- wp:group {"style":{"spacing":{"blockGap":"0.5em"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+						<div class="wp-block-group">
+							<!-- wp:term-name {"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|base"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}}} /-->
+							<!-- wp:term-count {"bracketType":"none","className":"is-style-hemingway-blocks-term-count-pill"} /-->
+						</div>
+						<!-- /wp:group -->
+					<!-- /wp:term-template -->
+				</div>
+				<!-- /wp:terms-query -->
 			</div>
 			<!-- /wp:group -->
 		</div>

@@ -1,0 +1,14 @@
+/* BLOCK STYLE: Pill */
+
+.wp-block-term-count.is-style-hemingway-blocks-term-count-pill {
+	background-color: color-mix( in srgb, currentColor 15%, transparent );
+	border-radius: var(--wp--preset--border-radius--large);
+	flex-shrink: 0;
+	font-size: var(--wp--preset--font-size--x-small);
+	font-variant-numeric: tabular-nums;
+	font-weight: 600;
+	line-height: 1.5;
+	min-width: 2em;
+	padding: 0 .5em;
+	text-align: center;
+}
