@@ -95,9 +95,10 @@ a, .wp-element-button {
 	}
 }
 
-/* Labels use the Accent font. */
+/* Labels use the Accent font. Also matches the label of the Categories block in the editor, which is editable text rather than a label element. */
 
-label {
+label,
+.wp-block-categories__label {
 	font-family: var(--wp--preset--font-family--accent);
 	font-size: var(--wp--preset--font-size--small);
 	font-weight: 600;
