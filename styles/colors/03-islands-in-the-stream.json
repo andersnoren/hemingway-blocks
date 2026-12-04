@@ -1,0 +1,56 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Islands in the Stream",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#f4f1e6",
+					"name": "Base 1",
+					"slug": "base"
+				},
+				{
+					"color": "#e9e4d2",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#1e2a20",
+					"name": "Contrast 1",
+					"slug": "contrast"
+				},
+				{
+					"color": "#3c4639",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#5c6455",
+					"name": "Contrast 3",
+					"slug": "contrast-3"
+				},
+				{
+					"color": "#b3bba6",
+					"name": "Contrast 4",
+					"slug": "contrast-4"
+				},
+				{
+					"color": "#dcd7c3",
+					"name": "Contrast 5",
+					"slug": "contrast-5"
+				},
+				{
+					"color": "#4f6926",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#d3b04c",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,56 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "The Old Man and the Sea",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#f7f2e8",
+					"name": "Base 1",
+					"slug": "base"
+				},
+				{
+					"color": "#ece4d3",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#12303a",
+					"name": "Contrast 1",
+					"slug": "contrast"
+				},
+				{
+					"color": "#34444b",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#59666a",
+					"name": "Contrast 3",
+					"slug": "contrast-3"
+				},
+				{
+					"color": "#a7b7ba",
+					"name": "Contrast 4",
+					"slug": "contrast-4"
+				},
+				{
+					"color": "#ddd4c2",
+					"name": "Contrast 5",
+					"slug": "contrast-5"
+				},
+				{
+					"color": "#1b6a80",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#6cc5d8",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				}
+			]
+		}
+	}
+}
