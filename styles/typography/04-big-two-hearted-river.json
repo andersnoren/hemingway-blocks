@@ -1,0 +1,137 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Big Two-Hearted River",
+	"settings": {
+		"typography": {
+			"fontFamilies": [
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Mona Sans",
+							"fontStretch": "100%",
+							"fontStyle": "normal",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/mona-sans/mona-sans.woff2"
+							]
+						},
+						{
+							"fontFamily": "Mona Sans",
+							"fontStretch": "100%",
+							"fontStyle": "italic",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/mona-sans/mona-sans-italic.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Mona Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+					"name": "Mona Sans",
+					"slug": "body"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Mona Sans",
+							"fontStretch": "100%",
+							"fontStyle": "normal",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/mona-sans/mona-sans.woff2"
+							]
+						},
+						{
+							"fontFamily": "Mona Sans",
+							"fontStretch": "100%",
+							"fontStyle": "italic",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/mona-sans/mona-sans-italic.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Mona Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+					"name": "Mona Sans",
+					"slug": "accent"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Mona Sans Condensed",
+							"fontStretch": "75%",
+							"fontStyle": "normal",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/mona-sans/mona-sans.woff2"
+							],
+							"sizeAdjust": "115%"
+						},
+						{
+							"fontFamily": "Mona Sans Condensed",
+							"fontStretch": "75%",
+							"fontStyle": "italic",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/mona-sans/mona-sans-italic.woff2"
+							],
+							"sizeAdjust": "115%"
+						}
+					],
+					"fontFamily": "\"Mona Sans Condensed\", \"Mona Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+					"name": "Mona Sans Condensed",
+					"slug": "heading"
+				}
+			]
+		},
+		"custom": {
+			"typography": {
+				"letter-spacing": {
+					"uppercase": "0.05em"
+				}
+			}
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)",
+					"textTransform": "uppercase"
+				}
+			},
+			"h1": {
+				"typography": {
+					"letterSpacing": "0.02em"
+				}
+			},
+			"h2": {
+				"typography": {
+					"letterSpacing": "0.02em"
+				}
+			},
+			"h3": {
+				"typography": {
+					"letterSpacing": "0.02em"
+				}
+			},
+			"h4": {
+				"typography": {
+					"letterSpacing": "0.02em"
+				}
+			},
+			"h5": {
+				"typography": {
+					"letterSpacing": "0.02em"
+				}
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)"
+				}
+			}
+		}
+	}
+}

@@ -12,7 +12,7 @@ A clean and beautiful two-column block theme for bloggers.
 
 == Description ==
 
-Hemingway Blocks is a block theme version of Hemingway, a clean and beautiful two-column theme for bloggers. It keeps the boxed site title over a full-width header image, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor.
+Hemingway Blocks is a block theme version of Hemingway, a clean and beautiful two-column theme for bloggers. It keeps the boxed site title over a full-width header image, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor. It comes with four color schemes and five font pairings, named after Hemingway’s stories and novels.
 
 == Installation ==
 
@@ -48,6 +48,30 @@ Source: https://fonts.google.com/specimen/Lato
 Raleway font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Raleway
+
+Geist Mono font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Geist+Mono
+
+Jost font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Jost
+
+Lora font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Lora
+
+Mona Sans font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Mona+Sans
+
+Source Sans 3 font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Source+Sans+3
+
+Source Serif 4 font (instanced at the 20pt optical size)
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Source+Serif+4
 
 Default header image (assets/images/header.webp)
 Photo by Philipp Reiner, “Brown bare trees near gray wooden house”

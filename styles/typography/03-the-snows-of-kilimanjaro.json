@@ -1,0 +1,65 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "The Snows of Kilimanjaro",
+	"settings": {
+		"typography": {
+			"fontFamilies": [
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Source Serif 4 Text",
+							"fontStyle": "normal",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/source-serif-4/source-serif-4-text.woff2"
+							]
+						},
+						{
+							"fontFamily": "Source Serif 4 Text",
+							"fontStyle": "italic",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/source-serif-4/source-serif-4-text-italic.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Source Serif 4 Text\", Georgia, \"Times New Roman\", serif",
+					"name": "Source Serif 4 Text",
+					"slug": "body"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Geist Mono",
+							"fontStyle": "normal",
+							"fontWeight": "100 900",
+							"src": [
+								"file:./assets/fonts/geist-mono/geist-mono.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Geist Mono\", \"Courier New\", Courier, monospace",
+					"name": "Geist Mono",
+					"slug": "accent"
+				}
+			]
+		},
+		"custom": {
+			"typography": {
+				"letter-spacing": {
+					"uppercase": "0.025em"
+				}
+			}
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)"
+				}
+			}
+		}
+	}
+}
