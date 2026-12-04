@@ -13,8 +13,8 @@
 	flex: 1 1 0;
 }
 
+/* The link colors are set in theme.json. */
 .is-style-hemingway-blocks-post-navigation-link > a {
-	color: var( --wp--preset--color--contrast-2 );
 	display: block;
 }
 
@@ -30,11 +30,6 @@
 
 .is-style-hemingway-blocks-post-navigation-link > a[href="#post-navigation-pseudo-link"] {
 	padding-bottom: var( --wp--preset--spacing--50 );
-}
-
-.is-style-hemingway-blocks-post-navigation-link > a:hover,
-.is-style-hemingway-blocks-post-navigation-link > a:focus-visible {
-	color: var( --wp--preset--color--accent-1 );
 }
 
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label,
