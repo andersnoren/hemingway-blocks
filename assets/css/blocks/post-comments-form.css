@@ -2,7 +2,7 @@
 .logged-in-as {
 	color: var( --wp--preset--color--contrast-3 );
 	font-size: var(--wp--preset--font-size--medium);
-	margin: var( --wp--preset--spacing--40 ) 0 var( --wp--preset--spacing--70 )
+	margin: var( --wp--preset--spacing--40 ) 0 var( --wp--preset--spacing--60 )
 }
 
 .comment-reply-title {
