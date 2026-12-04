@@ -1,11 +1,11 @@
 /* BLOCK STYLE: Hemingway */
 
-.is-style-hemingway-post-navigation-link .post-navigation-link__label,
-.is-style-hemingway-post-navigation-link .post-navigation-link__title {
+.is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label,
+.is-style-hemingway-blocks-post-navigation-link .post-navigation-link__title {
 	display: block;
 }
 
-.is-style-hemingway-post-navigation-link .post-navigation-link__label {
+.is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label {
 	font-size: var( --wp--preset--font-size--xx-small );
 	letter-spacing: 0.05em;
 	margin-bottom: 0.5em;
