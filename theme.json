@@ -251,10 +251,10 @@
 				{
 					"fluid": {
 						"min": "36px",
-						"max": "45px"
+						"max": "42px"
 					},
 					"name": "Heading 1",
-					"size": "45px",
+					"size": "42px",
 					"slug": "heading-1"
 				},
 				{
@@ -889,8 +889,7 @@
 			"h1": {
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--heading-1)",
-					"letterSpacing": "-0.01em",
-					"lineHeight": "1.1"
+					"letterSpacing": "-0.01em"
 				}
 			},
 			"h2": {
