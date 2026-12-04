@@ -51,9 +51,10 @@ a, .wp-element-button {
 	padding-left: 1.5em;
 }
 
-/* Drop cap in the Accent font. */
+/* Drop cap in the Accent font, at the weight of the paragraph instead of the thin weight from WordPress. */
 .has-drop-cap:not(:focus)::first-letter {
 	font-family: var(--wp--preset--font-family--accent);
+	font-weight: inherit;
 }
 
 /*
