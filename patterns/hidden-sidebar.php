@@ -14,8 +14,8 @@
 <!-- /wp:separator -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:heading {"fontSize":"heading-6"} -->
-<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'Recent Posts', 'Sidebar heading', 'hemingway-blocks' ); ?></h2>
+<div class="wp-block-group"><!-- wp:heading {"fontSize":"heading-6","fontFamily":"accent"} -->
+<h2 class="wp-block-heading has-accent-font-family has-heading-6-font-size"><?php echo esc_html_x( 'Recent Posts', 'Sidebar heading', 'hemingway-blocks' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:query {"query":{"perPage":5,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"ignore","inherit":false,"excludeCurrent":true},"metadata":{"name":"<?php echo esc_attr_x( 'Recent Posts', 'Block name in the editor', 'hemingway-blocks' ); ?>"}} -->
@@ -48,8 +48,8 @@
 <!-- /wp:separator -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:heading {"fontSize":"heading-6"} -->
-<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'Recent Comments', 'Sidebar heading', 'hemingway-blocks' ); ?></h2>
+<div class="wp-block-group"><!-- wp:heading {"fontSize":"heading-6","fontFamily":"accent"} -->
+<h2 class="wp-block-heading has-accent-font-family has-heading-6-font-size"><?php echo esc_html_x( 'Recent Comments', 'Sidebar heading', 'hemingway-blocks' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:latest-comments {"displayAvatar":true,"displayDate":false,"displayExcerpt":false,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}}},"textColor":"contrast-3"} /--></div>
@@ -60,8 +60,8 @@
 <!-- /wp:separator -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"},"typography":{"fontSize":"0.9em"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="font-size:0.9em"><!-- wp:heading {"fontSize":"heading-6"} -->
-<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'Tags', 'Sidebar heading', 'hemingway-blocks' ); ?></h2>
+<div class="wp-block-group" style="font-size:0.9em"><!-- wp:heading {"fontSize":"heading-6","fontFamily":"accent"} -->
+<h2 class="wp-block-heading has-accent-font-family has-heading-6-font-size"><?php echo esc_html_x( 'Tags', 'Sidebar heading', 'hemingway-blocks' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:tag-cloud {"numberOfTags":100,"smallestFontSize":"0.9em","largestFontSize":"0.9em","className":"is-style-outline"} /--></div>
