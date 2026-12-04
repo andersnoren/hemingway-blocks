@@ -955,13 +955,13 @@
 			},
 			"select": {
 				"border": {
-					"color": "var(--wp--preset--color--contrast-3)",
+					"color": "color-mix(in srgb, currentColor 60%, var(--wp--preset--color--base))",
 					"radius": "var(--wp--custom--border-radius--button)",
 					"style": "solid",
 					"width": "1px"
 				},
 				"color": {
-					"background": "var(--wp--preset--color--base-2)",
+					"background": "var(--wp--preset--color--base)",
 					"text": "inherit"
 				},
 				"spacing": {
@@ -986,13 +986,13 @@
 			},
 			"textInput": {
 				"border": {
-					"color": "var(--wp--preset--color--contrast-3)",
+					"color": "color-mix(in srgb, currentColor 60%, var(--wp--preset--color--base))",
 					"radius": "var(--wp--custom--border-radius--button)",
 					"style": "solid",
 					"width": "1px"
 				},
 				"color": {
-					"background": "var(--wp--preset--color--base-2)",
+					"background": "var(--wp--preset--color--base)",
 					"text": "inherit"
 				},
 				"spacing": {

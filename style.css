@@ -72,7 +72,37 @@ a, .wp-element-button {
 	color: var(--wp--preset--color--contrast-2);
 }
 
+/* Hover and focus states for the text inputs and selects styled in theme.json, which only supports states for links and buttons. */
+
+:root :where(textarea, select, input:where([type=email],[type=number],[type=password],[type=search],[type=text],[type=tel],[type=url])) {
+	transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+:root :where(textarea, select, input:where([type=email],[type=number],[type=password],[type=search],[type=text],[type=tel],[type=url])):hover {
+	border-color: currentColor;
+}
+
+:root :where(textarea, select, input:where([type=email],[type=number],[type=password],[type=search],[type=text],[type=tel],[type=url])):focus {
+	border-color: var(--wp--preset--color--accent-1);
+	box-shadow: 0 0 0 3px color-mix( in srgb, var(--wp--preset--color--accent-1) 25%, transparent );
+	outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	:root :where(textarea, select, input) {
+		transition: none;
+	}
+}
+
+/* Labels use the Heading 6 label style (set in functions.php), in the Accent font. Labels next to checkboxes and radio buttons are sentences, so they keep the body font. */
+
 label {
+	font-family: var(--wp--preset--font-family--accent);
+	font-size: var(--wp--preset--font-size--heading-6);
+}
+
+:where(input[type=checkbox], input[type=radio]) + label,
+label:has(> input[type=checkbox], > input[type=radio]) {
 	font-family: inherit;
 	font-size: var(--wp--preset--font-size--x-small);
 }
