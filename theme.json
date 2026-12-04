@@ -170,13 +170,13 @@
 							"fontFamily": "Raleway",
 							"fontStyle": "normal",
 							"fontWeight": "100 900",
-							"src": ["file:./assets/fonts/raleway/Raleway-VariableFont_wght.ttf"]
+							"src": ["file:./assets/fonts/raleway/raleway.woff2"]
 						},
 						{
 							"fontFamily": "Raleway",
 							"fontStyle": "italic",
 							"fontWeight": "100 900",
-							"src": ["file:./assets/fonts/raleway/Raleway-Italic-VariableFont_wght.ttf"]
+							"src": ["file:./assets/fonts/raleway/raleway-italic.woff2"]
 						}
 					],
 					"fontFamily": "Raleway, -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",

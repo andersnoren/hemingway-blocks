@@ -39,6 +39,10 @@ Lato font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Lato
 
+Raleway font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Raleway
+
 Default header image (assets/images/header.webp)
 Photo by Philipp Reiner, “Brown bare trees near gray wooden house”
 License: CC0 Public Domain (published on Unsplash in December 2013, before the 2017 change to the Unsplash license, when its photos were released under CC0)
