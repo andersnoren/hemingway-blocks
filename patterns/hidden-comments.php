@@ -26,8 +26,8 @@
 			<!-- /wp:group -->
 		</div>
 		<!-- /wp:group -->
-		<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}}} -->
-		<div class="wp-block-group">
+		<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50","padding":{"left":"66px"}},"@tablet":{"spacing":{"padding":{"left":"0"}}},"@mobile":{"spacing":{"padding":{"left":"0"}}}}} -->
+		<div class="wp-block-group" style="padding-left:66px">
 			<!-- wp:comment-content /-->
 			<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 			<div class="wp-block-group">
