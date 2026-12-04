@@ -15,11 +15,30 @@
 	margin: 0 var(--wp--preset--spacing--40);
 }
 
+/*
+ * Center the arrow on the capital letters rather than the line box, so it lines up the same in every
+ * font. The button gets the same font and line height as the link next to it, so their baselines
+ * line up, and a line of text of its own (a zero-width space). The icon sits in that line, raised
+ * from the baseline so that its middle is at half the cap height.
+ */
 .wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon {
-	height: .9em;
+	font: inherit;
+	height: auto;
+	line-height: inherit;
 	margin-left: .4em;
 	position: relative;
-	transform: translateY( -5% );
+	width: .9em;
+}
+
+.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon::before {
+	content: "\200b";
+}
+
+.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon svg {
+	display: inline-block;
+	height: .9em;
+	margin-top: 0;
+	vertical-align: calc( .5cap - .45em );
 	width: .9em;
 }
 
