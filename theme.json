@@ -1123,11 +1123,6 @@
 					},
 					"shadow": "0 0 0 3px color-mix(in srgb, var(--wp--preset--color--accent-1) 25%, transparent)"
 				},
-				":hover": {
-					"border": {
-						"color": "currentColor"
-					}
-				},
 				"border": {
 					"color": "color-mix(in srgb, currentColor 59%, var(--wp--preset--color--base))",
 					"radius": "var(--wp--preset--border-radius--small)",

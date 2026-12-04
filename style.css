@@ -92,21 +92,15 @@ a, .wp-element-button {
 	opacity: 1;
 }
 
-/* Hover state for the text inputs styled in theme.json, which supports focus states for text inputs, but not hover. Not while focused, so the focus border from theme.json stays. */
-
-:root :where(textarea, input:where([type=email],[type=number],[type=password],[type=search],[type=text],[type=tel],[type=url])):where(:hover:not(:focus)) {
-	border-color: currentColor;
-}
-
 @media (prefers-reduced-motion: no-preference) {
 	:root :where(textarea, select, input:where([type=email],[type=number],[type=password],[type=search],[type=text],[type=tel],[type=url])) {
 		transition: border-color .15s ease, box-shadow .15s ease;
 	}
 }
 
-/* Labels are styled in theme.json. In the editor, the label of the Categories block is editable text rather than a label element. */
+/* Labels are styled in theme.json. In the editor, the labels of the Categories and Search blocks are editable text rather than label elements. */
 
-.wp-block-categories__label {
+:where(.wp-block-categories__label, .wp-block-search__label) {
 	font-family: var(--wp--preset--font-family--accent);
 	font-size: var(--wp--preset--font-size--small);
 	font-weight: 600;

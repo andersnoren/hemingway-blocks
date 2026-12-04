@@ -9,7 +9,7 @@
 
 /* BUTTON INSIDE */
 
-/* The wrapper is the visible field, with the same border, hover and focus styles as the inputs. The field and the button sit inside it. */
+/* The wrapper is the visible field, with the same border and focus styles as the inputs. The field and the button sit inside it. */
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper {
 	background-color: var(--wp--preset--color--base);
@@ -17,10 +17,6 @@
 	border-radius: var(--wp--preset--border-radius--small);
 	padding: 4px;
 	transition: border-color .15s ease, box-shadow .15s ease;
-}
-
-.wp-block-search__button-inside .wp-block-search__inside-wrapper:hover {
-	border-color: var(--wp--preset--color--contrast-2);
 }
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper:focus-within {
