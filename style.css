@@ -88,6 +88,18 @@ textarea {
 	height: 5lh;
 }
 /*
+ * Footer
+ */
+
+.hemingway-blocks-credits a {
+	text-decoration-color: var(--wp--preset--color--contrast-2);
+}
+
+.hemingway-blocks-credits a:hover {
+	text-decoration-color: currentColor;
+}
+
+/*
  * Editor
  */
 
