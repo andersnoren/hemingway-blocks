@@ -79,7 +79,15 @@
 /* MOBILE STYLES */
 
 .wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container-open {
-	padding: var(--wp--preset--spacing--40);
+	padding: var(--wp--preset--spacing--40) 0;
+	position: relative;
+}
+
+/* A larger tap target, while the icon stays lined up with the content. */
+.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container-open::before {
+	content: "";
+	inset: 0 calc( -1 * var(--wp--preset--spacing--40) );
+	position: absolute;
 }
 
 /* Mobile menu list: full width items with a border below each link, and nested levels indented, like classic Hemingway. */

@@ -44,6 +44,12 @@
 	background-color: inherit;
 }
 
+/* Visible overflow, also when closed, so the button's larger tap target isn't cut off. */
+.wp-block-search.wp-block-search__button-only.is-style-hemingway-blocks-search-navigation-bar,
+.wp-block-search.wp-block-search__button-only.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__inside-wrapper {
+	overflow: visible;
+}
+
 /* The band: the bar's background, slightly tinted with its text color. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar::after {
 	background-color: inherit;
@@ -113,13 +119,21 @@
 	appearance: none;
 }
 
-/* A plain icon in the text color, with the same padding as the menu button on the other side of the bar. */
+/* A plain icon in the text color, lined up with the content like the menu button on the other side of the bar. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button {
 	background-color: transparent;
 	color: inherit;
 	margin-left: 0;
-	padding-left: var( --wp--preset--spacing--40 );
-	padding-right: var( --wp--preset--spacing--40 );
+	padding-left: 0;
+	padding-right: 0;
+	position: relative;
+}
+
+/* A larger tap target, while the icon stays lined up with the content. */
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button::before {
+	content: "";
+	inset: 0 calc( -1 * var( --wp--preset--spacing--40 ) );
+	position: absolute;
 }
 
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button:is( :hover, :focus-visible ) {
