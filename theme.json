@@ -1079,6 +1079,7 @@
 				"typography": {
 					"fontFamily": "inherit",
 					"fontSize": "var(--wp--preset--font-size--small)",
+					"fontWeight": "inherit",
 					"lineHeight": "1.5"
 				}
 			},
@@ -1110,6 +1111,7 @@
 				"typography": {
 					"fontFamily": "inherit",
 					"fontSize": "var(--wp--preset--font-size--small)",
+					"fontWeight": "inherit",
 					"lineHeight": "1.5"
 				}
 			}
