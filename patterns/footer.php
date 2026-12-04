@@ -24,7 +24,7 @@
 
 				<!-- wp:terms-query {"termQuery":{"perPage":8,"taxonomy":"category","order":"desc","orderBy":"count","include":[],"hideEmpty":true,"showNested":false,"inherit":false},"metadata":{"name":"<?php echo esc_attr_x( 'Topics', 'Block name in the editor', 'hemingway-blocks' ); ?>"}} -->
 				<div class="wp-block-terms-query">
-					<!-- wp:term-template {"className":"is-style-hemingway-blocks-list-separated"} -->
+					<!-- wp:term-template {"className":"is-style-hemingway-blocks-terms-separated-clickable"} -->
 						<!-- wp:group {"style":{"spacing":{"blockGap":"0.5em"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 						<div class="wp-block-group">
 							<!-- wp:term-name {"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|base"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}}} /-->
