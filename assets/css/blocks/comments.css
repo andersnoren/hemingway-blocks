@@ -11,6 +11,13 @@
 	padding-left: 1.5em;
 }
 
+/* The reply form, when it moves into the comment list. WordPress sets its margins inline, so !important is needed to override them. */
+
+.wp-block-comment-template .comment-respond {
+	margin-bottom: var(--wp--preset--spacing--70) !important;
+	margin-top: var(--wp--preset--spacing--70) !important;
+}
+
 .wp-block-comment-content > *:first-child { margin-top: 0; }
 .wp-block-comment-content > *:last-child { margin-bottom: 0; }
 
