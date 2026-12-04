@@ -1,16 +1,23 @@
-/* Shared by the front end (ul.wp-block-navigation__container) and the editor (div.wp-block-navigation__container). */
+/*
+ * BLOCK STYLE: Separate desktop menu items with slash
+ *
+ * The desktop rules only apply when the menu isn't open as the mobile overlay, and the overlay rules only when it is.
+ * Top level items sit directly in the menu container (ul on the front end, div in the editor), or in a Page List block in it.
+ */
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :is( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item {
+/* DESKTOP */
+
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item {
 	padding: 1.6em 0;
 }
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :is( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item + .wp-block-navigation-item:before {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item + .wp-block-navigation-item::before {
 	content: "/";
 	display: block;
 	font-size: 1.25em;
 	font-weight: 400;
-	opacity: .25;
 	margin: 0 var(--wp--preset--spacing--40);
+	opacity: .25;
 }
 
 /*
@@ -19,7 +26,7 @@
  * line up, and a line of text of its own (a zero-width space). The icon sits in that line, raised
  * from the baseline so that its middle is at half the cap height.
  */
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon {
 	font: inherit;
 	height: auto;
 	line-height: inherit;
@@ -28,11 +35,11 @@
 	width: .9em;
 }
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon::before {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon::before {
 	content: "\200b";
 }
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon svg {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon svg {
 	display: inline-block;
 	height: .9em;
 	margin-top: 0;
@@ -40,100 +47,92 @@
 	width: .9em;
 }
 
-/* SUB MENUS */
+/* Sub menus */
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__submenu-container {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container {
 	border: none;
 	left: var(--wp--preset--spacing--40);
 }
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
 	left: 100%;
 	top: 0;
 }
 
 /* Open the sub menus of the last top level item to the left, so they stay on screen. */
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator :is( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .has-child:last-child > .wp-block-navigation__submenu-container {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .has-child:last-child > .wp-block-navigation__submenu-container {
 	left: auto;
 	right: var(--wp--preset--spacing--40);
 }
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator :is( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
 	left: auto;
 	right: 100%;
 }
 
 /* Core sets min-width: 200px on open sub menus with more specific selectors, so the minimum width is set on the items instead. */
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .has-child .wp-block-navigation__submenu-container > .wp-block-navigation-item {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item {
 	box-sizing: border-box;
 	min-width: 240px;
-}
-
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .has-child .wp-block-navigation__submenu-container > .wp-block-navigation-item {
 	padding: 0 var(--wp--preset--spacing--40);
 }
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .has-child .wp-block-navigation__submenu-container > .wp-block-navigation-item > .wp-block-navigation-item__content {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item > .wp-block-navigation-item__content {
 	padding: var(--wp--preset--spacing--40) 0;
 	position: relative;
 }
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .has-child .wp-block-navigation__submenu-container > .wp-block-navigation-item > .wp-block-navigation-item__content:before {
+/* The whole item is clickable, including the padding around the link. */
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item > .wp-block-navigation-item__content::before {
 	content: "";
 	display: block;
-	position: absolute;
 	inset: 0 calc( var(--wp--preset--spacing--40) * -1 );
+	position: absolute;
 }
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .has-child .wp-block-navigation__submenu-container > .wp-block-navigation-item + .wp-block-navigation-item > .wp-block-navigation-item__content {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item + .wp-block-navigation-item > .wp-block-navigation-item__content {
 	border-top: 1px solid var(--wp--preset--color--contrast-2);
 }
 
-/* MOBILE STYLES */
+/* MOBILE */
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container-open {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container-open {
 	padding: var(--wp--preset--spacing--40) 0;
 	position: relative;
 }
 
 /* A larger tap target, while the icon stays lined up with the content. */
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container-open::before {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container-open::before {
 	content: "";
 	inset: 0 calc( -1 * var(--wp--preset--spacing--40) );
 	position: absolute;
 }
 
-/* Mobile menu list: full width items with a border below each link, and nested levels indented, like classic Hemingway. */
+/* Overlay: full width items with a border below each link, and nested levels indented, like classic Hemingway. */
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content :is( .wp-block-navigation__container, .wp-block-page-list, .wp-block-navigation__submenu-container ) {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content :is( .wp-block-navigation__container, .wp-block-page-list, .has-child .wp-block-navigation__submenu-container ) {
 	align-items: stretch;
 	gap: 0;
 	padding: 0;
 	width: 100%;
 }
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item {
 	align-items: stretch;
-	padding: 0;
 	width: 100%;
 }
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item .wp-block-navigation-item__content {
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item > .wp-block-navigation-item__content {
 	border-bottom: 1px solid var(--wp--preset--color--contrast-2);
-	border-top: none;
 	box-sizing: border-box;
 	display: block;
 	padding: var(--wp--preset--spacing--40) 0;
 	width: 100%;
 }
 
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item .wp-block-navigation-item__content:before {
-	content: none;
-}
-
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__submenu-container .wp-block-navigation-item .wp-block-navigation-item__content { padding-left: var(--wp--preset--spacing--50); }
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 2 ); }
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 3 ); }
-.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 4 ); }
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: var(--wp--preset--spacing--50); }
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 2 ); }
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 3 ); }
+.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 4 ); }
