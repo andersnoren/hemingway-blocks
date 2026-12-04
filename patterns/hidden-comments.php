@@ -15,7 +15,7 @@
 		<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"},"style":{"spacing":{"blockGap":"0.75em"}}} -->
 		<div class="wp-block-group">
 			<!-- wp:avatar {"size":50} /-->
-			<!-- wp:group -->
+			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}}} -->
 			<div class="wp-block-group">
 				<!-- wp:comment-author-name /-->
 				<!-- wp:comment-date /-->
