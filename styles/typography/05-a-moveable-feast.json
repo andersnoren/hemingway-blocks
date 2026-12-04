@@ -206,7 +206,7 @@
 			"h6": {
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--accent)",
-					"fontWeight": "500",
+					"fontWeight": "600",
 					"letterSpacing": "0",
 					"textTransform": "none"
 				}
