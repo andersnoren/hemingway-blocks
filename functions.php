@@ -223,3 +223,53 @@ function hemingway_blocks_enqueue_block_bindings_script() {
 	wp_add_inline_script( 'hemingway-blocks-block-bindings', 'window.hemingwayBlocksBindings = ' . wp_json_encode( array( 'copyright' => hemingway_blocks_get_copyright() ) ) . ';', 'before' );
 }
 add_action( 'enqueue_block_editor_assets', 'hemingway_blocks_enqueue_block_bindings_script' );
+
+
+/**
+ * Give the heading font size classes the typography of the matching heading level.
+ *
+ * Elements with a .has-heading-{level}-font-size class get the typography of that heading level from the
+ * global styles (theme.json merged with changes made in the Site Editor), except the font size, which the
+ * class sets. The styles are generated, so they stay in sync when the heading styles change.
+ *
+ * @since Hemingway Blocks 1.0
+ * @return void
+ */
+function hemingway_blocks_heading_font_size_styles() {
+
+	$css = '';
+
+	foreach ( range( 1, 6 ) as $level ) {
+
+		// The shared heading styles, overridden by the styles for this level.
+		$typography = array_merge(
+			(array) wp_get_global_styles( array( 'elements', 'heading', 'typography' ) ),
+			(array) wp_get_global_styles( array( 'elements', 'h' . $level, 'typography' ) )
+		);
+
+		// The class sets the font size.
+		unset( $typography['fontSize'] );
+
+		if ( ! $typography ) {
+			continue;
+		}
+
+		$styles = wp_style_engine_get_styles(
+			array( 'typography' => $typography ),
+			array( 'selector' => ':root :where(.has-heading-' . $level . '-font-size)' )
+		);
+
+		if ( ! empty( $styles['css'] ) ) {
+			$css .= $styles['css'];
+		}
+	}
+
+	if ( ! $css ) {
+		return;
+	}
+
+	wp_register_style( 'hemingway-blocks-heading-font-sizes', false, array(), wp_get_theme( 'hemingway-blocks' )->get( 'Version' ) );
+	wp_add_inline_style( 'hemingway-blocks-heading-font-sizes', $css );
+	wp_enqueue_style( 'hemingway-blocks-heading-font-sizes' );
+}
+add_action( 'enqueue_block_assets', 'hemingway_blocks_heading_font_size_styles' );
