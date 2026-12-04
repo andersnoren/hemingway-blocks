@@ -190,13 +190,6 @@
 		}
 	},
 	"styles": {
-		"blocks": {
-			"core/site-tagline": {
-				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--heading)"
-				}
-			}
-		},
 		"elements": {
 			"heading": {
 				"typography": {
