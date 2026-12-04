@@ -36,7 +36,7 @@
 				<h2 class="wp-block-heading has-base-color has-text-color has-heading-6-font-size"><?php echo esc_html_x( 'Latest Posts', 'Footer heading', 'hemingway-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:query {"query":{"perPage":5,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"ignore","inherit":false},"metadata":{"name":"<?php echo esc_attr_x( 'Latest Posts', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"className":"is-style-hemingway-blocks-latest-posts"} -->
+				<!-- wp:query {"query":{"perPage":5,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"ignore","inherit":false,"excludeCurrent":true},"metadata":{"name":"<?php echo esc_attr_x( 'Latest Posts', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"className":"is-style-hemingway-blocks-latest-posts"} -->
 				<div class="wp-block-query">
 					<!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->
 						<!-- wp:group {"style":{"spacing":{"blockGap":"0.75em"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
