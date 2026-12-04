@@ -385,12 +385,6 @@
 			"core/comment-content": {
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--medium)"
-				},
-				"spacing": {
-					"margin": {
-						"top": "var(--wp--preset--spacing--20)",
-						"bottom": "var(--wp--preset--spacing--20)"
-					}
 				}
 			},
 			"core/comment-date": {
