@@ -98,19 +98,28 @@
 	}
 }
 
+/*
+ * No focus outline on the field: it's only visible while it or the search button has focus, and the
+ * button has its own outline. A darker border marks the focused field instead.
+ */
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input:focus-visible {
+	border-color: var( --wp--preset--color--contrast-2 );
+	outline: none;
+}
+
 /* Hide the browser's clear button, which uses its own colors. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input::-webkit-search-cancel-button {
 	-webkit-appearance: none;
 	appearance: none;
 }
 
-/* A plain icon in the text color, aligned with the edge of the bar like the menu button on the other side. */
+/* A plain icon in the text color, with the same padding as the menu button on the other side of the bar. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button {
 	background-color: transparent;
 	color: inherit;
 	margin-left: 0;
-	padding-left: 0;
-	padding-right: 0;
+	padding-left: var( --wp--preset--spacing--40 );
+	padding-right: var( --wp--preset--spacing--40 );
 }
 
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button:is( :hover, :focus-visible ) {
