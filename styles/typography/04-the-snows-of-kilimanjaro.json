@@ -49,6 +49,29 @@
 					],
 					"fontFamily": "\"Source Serif 4 Text\", Georgia, \"Times New Roman\", serif",
 					"name": "Source Serif 4 Text",
+					"slug": "heading"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Source Serif 4 Text",
+							"fontStyle": "normal",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/source-serif-4/source-serif-4-text.woff2"
+							]
+						},
+						{
+							"fontFamily": "Source Serif 4 Text",
+							"fontStyle": "italic",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/source-serif-4/source-serif-4-text-italic.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Source Serif 4 Text\", Georgia, \"Times New Roman\", serif",
+					"name": "Source Serif 4 Text",
 					"slug": "accent"
 				}
 			]

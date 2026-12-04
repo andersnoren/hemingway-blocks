@@ -33,31 +33,6 @@
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Mona Sans",
-							"fontStretch": "100%",
-							"fontStyle": "normal",
-							"fontWeight": "200 900",
-							"src": [
-								"file:./assets/fonts/mona-sans/mona-sans.woff2"
-							]
-						},
-						{
-							"fontFamily": "Mona Sans",
-							"fontStretch": "100%",
-							"fontStyle": "italic",
-							"fontWeight": "200 900",
-							"src": [
-								"file:./assets/fonts/mona-sans/mona-sans-italic.woff2"
-							]
-						}
-					],
-					"fontFamily": "\"Mona Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
-					"name": "Mona Sans",
-					"slug": "accent"
-				},
-				{
-					"fontFace": [
-						{
 							"fontFamily": "Mona Sans Condensed",
 							"fontStretch": "75%",
 							"fontStyle": "normal",
@@ -81,6 +56,31 @@
 					"fontFamily": "\"Mona Sans Condensed\", \"Mona Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
 					"name": "Mona Sans Condensed",
 					"slug": "heading"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Mona Sans",
+							"fontStretch": "100%",
+							"fontStyle": "normal",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/mona-sans/mona-sans.woff2"
+							]
+						},
+						{
+							"fontFamily": "Mona Sans",
+							"fontStretch": "100%",
+							"fontStyle": "italic",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/mona-sans/mona-sans-italic.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Mona Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+					"name": "Mona Sans",
+					"slug": "accent"
 				}
 			]
 		},
@@ -104,7 +104,6 @@
 		"elements": {
 			"heading": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--heading)",
 					"textTransform": "uppercase"
 				}
 			},

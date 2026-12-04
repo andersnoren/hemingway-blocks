@@ -41,6 +41,21 @@
 					],
 					"fontFamily": "\"Geist Mono\", \"Courier New\", Courier, monospace",
 					"name": "Geist Mono",
+					"slug": "heading"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Geist Mono",
+							"fontStyle": "normal",
+							"fontWeight": "100 900",
+							"src": [
+								"file:./assets/fonts/geist-mono/geist-mono.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Geist Mono\", \"Courier New\", Courier, monospace",
+					"name": "Geist Mono",
 					"slug": "accent"
 				}
 			]
@@ -57,7 +72,6 @@
 		"elements": {
 			"heading": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--accent)",
 					"fontWeight": "500"
 				}
 			},
