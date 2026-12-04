@@ -26,7 +26,7 @@ body {
 
 a {
 	text-decoration-thickness: 1px;
-	text-underline-offset: .2em;
+	text-underline-offset: .25em;
 }
 
 a, .wp-element-button {

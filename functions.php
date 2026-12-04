@@ -81,7 +81,7 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 			'core/post-template',
 			array(
 				'name'	=> 'hemingway-blocks-posts-separated',
-				'label'	=> __( 'Separate each post with a border', 'hemingway-blocks' )
+				'label'	=> __( 'Separate each item with a border', 'hemingway-blocks' )
 			)
 		);
 
