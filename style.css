@@ -17,6 +17,7 @@ Tested up to: 6.6
 body {
 	-moz-osx-font-smoothing: grayscale;
 	-webkit-font-smoothing: antialiased;
+	font-variant-numeric: lining-nums; /* Raleway defaults to old-style figures. */
 }
 
 :root :where(.wp-site-blocks) > * {
