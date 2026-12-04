@@ -956,7 +956,7 @@
 			},
 			"select": {
 				"border": {
-					"color": "color-mix(in srgb, currentColor 60%, var(--wp--preset--color--base))",
+					"color": "color-mix(in srgb, currentColor 59%, var(--wp--preset--color--base))",
 					"radius": "var(--wp--custom--border-radius--button)",
 					"style": "solid",
 					"width": "1px"
@@ -987,7 +987,7 @@
 			},
 			"textInput": {
 				"border": {
-					"color": "color-mix(in srgb, currentColor 60%, var(--wp--preset--color--base))",
+					"color": "color-mix(in srgb, currentColor 59%, var(--wp--preset--color--base))",
 					"radius": "var(--wp--custom--border-radius--button)",
 					"style": "solid",
 					"width": "1px"
