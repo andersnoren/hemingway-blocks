@@ -1,9 +1,8 @@
 /* BLOCK STYLE: Pill */
 
-/* The colors, shape, padding and typography are set in theme.json. */
+/* The colors, shape, padding, typography and text alignment are set in theme.json. */
 .wp-block-term-count.is-style-hemingway-blocks-term-count-pill {
 	flex-shrink: 0;
 	font-variant-numeric: lining-nums tabular-nums;
 	min-width: 2em;
-	text-align: center;
 }
