@@ -926,13 +926,13 @@
 			},
 			"cite": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--body)",
-					"fontSize": "var(--wp--preset--font-size--small)",
+					"fontFamily": "var(--wp--preset--font-family--accent)",
+					"fontSize": { "ref": "styles.elements.h6.typography.fontSize" },
 					"fontStyle": "normal",
-					"fontWeight": "700",
-					"letterSpacing": "var(--wp--custom--typography--letter-spacing--uppercase)",
-					"lineHeight": "1",
-					"textTransform": "uppercase"
+					"fontWeight": { "ref": "styles.elements.h6.typography.fontWeight" },
+					"letterSpacing": { "ref": "styles.elements.h6.typography.letterSpacing" },
+					"lineHeight": { "ref": "styles.elements.heading.typography.lineHeight" },
+					"textTransform": { "ref": "styles.elements.h6.typography.textTransform" }
 				}
 			},
 			"h1": {
