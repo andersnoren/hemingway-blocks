@@ -53,17 +53,5 @@
 <!-- /wp:heading -->
 
 <!-- wp:latest-comments {"displayAvatar":true,"displayDate":false,"displayExcerpt":false,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},":hover":{"color":{"text":"var:preset|color|accent-1"}}}}},"textColor":"contrast-3"} /--></div>
-<!-- /wp:group -->
-
-<!-- wp:separator {"className":"is-style-wide"} -->
-<hr class="wp-block-separator has-alpha-channel-opacity is-style-wide"/>
-<!-- /wp:separator -->
-
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"},"typography":{"fontSize":"0.9em"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="font-size:0.9em"><!-- wp:heading {"fontSize":"heading-6","fontFamily":"accent"} -->
-<h2 class="wp-block-heading has-accent-font-family has-heading-6-font-size"><?php echo esc_html_x( 'Tags', 'Sidebar heading', 'hemingway-blocks' ); ?></h2>
-<!-- /wp:heading -->
-
-<!-- wp:tag-cloud {"numberOfTags":100,"smallestFontSize":"0.9em","largestFontSize":"0.9em","className":"is-style-outline"} /--></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
