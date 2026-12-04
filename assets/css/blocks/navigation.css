@@ -12,11 +12,13 @@
 }
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item + .wp-block-navigation-item::before {
-	content: "/";
-	font-size: 1.25em;
-	font-weight: 400;
+	background-color: currentColor;
+	content: "";
+	height: .75em;
 	margin: 0 var(--wp--preset--spacing--40);
+	mask: var(--wp--custom--icon--slash) center / contain no-repeat;
 	opacity: .25;
+	width: .375em;
 }
 
 /*

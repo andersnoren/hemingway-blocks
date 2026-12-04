@@ -101,6 +101,14 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/group',
+			array(
+				'name'  => 'hemingway-blocks-slash-separated',
+				'label' => __( 'Separate items with slashes', 'hemingway-blocks' ),
+			)
+		);
+
+		register_block_style(
 			'core/navigation',
 			array(
 				'name'  => 'hemingway-blocks-navigation-slash-separator',
@@ -172,6 +180,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		$hemingway_blocks_styled_blocks = array(
 			'core/button'               => 'button',
 			'core/comments'             => 'comments',
+			'core/comments-pagination'  => 'comments-pagination',
 			'core/cover'                => 'cover',
 			'core/latest-comments'      => 'latest-comments',
 			'core/navigation'           => 'navigation',
@@ -213,6 +222,16 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		}
 
 		/* BLOCK STYLES */
+
+		wp_enqueue_block_style(
+			'core/group',
+			array(
+				'handle' => 'hemingway-blocks-slash-separated',
+				'src'    => get_template_directory_uri() . '/assets/css/block-styles/slash-separated.css',
+				'path'   => get_template_directory() . '/assets/css/block-styles/slash-separated.css',
+				'ver'    => $theme_version,
+			)
+		);
 
 		foreach ( array( 'core/query-pagination', 'core/query-title' ) as $block_name_with_namespace ) {
 			wp_enqueue_block_style(

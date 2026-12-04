@@ -1,0 +1,19 @@
+/* Line arrows, unless the block shows the arrows from WordPress. */
+.wp-block-comments-pagination-previous:not(:has(.wp-block-comments-pagination-previous-arrow))::before,
+.wp-block-comments-pagination-next:not(:has(.wp-block-comments-pagination-next-arrow))::after {
+	background-color: currentColor;
+	content: "";
+	display: inline-block;
+	height: .75em;
+	mask: var(--wp--custom--icon--arrow) center / contain no-repeat;
+	width: .75em;
+}
+
+.wp-block-comments-pagination-previous:not(:has(.wp-block-comments-pagination-previous-arrow))::before {
+	margin-inline-end: .5em;
+	transform: scaleX(-1);
+}
+
+.wp-block-comments-pagination-next:not(:has(.wp-block-comments-pagination-next-arrow))::after {
+	margin-inline-start: .5em;
+}
