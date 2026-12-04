@@ -68,8 +68,9 @@ a, .wp-element-button {
  * Inputs
  */
  
-::placeholder { 
-	color: var(--wp--preset--color--contrast-2);
+::placeholder {
+	color: var(--wp--preset--color--contrast-3);
+	opacity: 1;
 }
 
 /* Hover and focus states for the text inputs and selects styled in theme.json, which only supports states for links and buttons. */
