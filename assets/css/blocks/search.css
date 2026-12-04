@@ -48,7 +48,6 @@
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar::after {
 	background-color: inherit;
 	background-image: linear-gradient( color-mix( in srgb, currentColor 6%, transparent ), color-mix( in srgb, currentColor 6%, transparent ) );
-	clip-path: inset( 0 );
 	content: "";
 	height: var( --hemingway-blocks-search-band-height );
 	left: calc( 50% - 50vw );
@@ -63,7 +62,6 @@
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
 	background-color: var( --wp--preset--color--base );
 	box-sizing: border-box;
-	clip-path: inset( -4px );
 	color: var( --wp--preset--color--contrast-2 );
 	height: var( --hemingway-blocks-search-field-height );
 	left: 0;
@@ -75,30 +73,28 @@
 }
 
 /*
- * Closed: slide the band and the field up behind the bottom edge of the bar, instead of collapsing
- * the field's width like the block does. Not visibility: hidden, which would stop the block from
- * moving focus to the field when it opens. The !important overrides the block's own hidden styles.
+ * Closed: fade out the band and the field, instead of collapsing the field's width like the block
+ * does. Not visibility: hidden, which would stop the block from moving focus to the field when it
+ * opens. The !important overrides the block's own hidden styles.
  */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden::after {
-	clip-path: inset( 100% 0 0 0 );
-	transform: translateY( -100% );
+	opacity: 0;
 }
 
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden .wp-block-search__input {
 	border-left-width: 1px !important;
 	border-right-width: 1px !important;
-	clip-path: inset( calc( var( --hemingway-blocks-search-band-height ) - var( --hemingway-blocks-search-band-padding ) ) -4px -4px -4px );
+	opacity: 0;
 	padding-left: 1em !important;
 	padding-right: 1em !important;
 	pointer-events: none;
-	transform: translateY( calc( -1 * var( --hemingway-blocks-search-band-height ) ) );
 	width: 100% !important;
 }
 
 @media ( prefers-reduced-motion: no-preference ) {
 	.wp-block-search.is-style-hemingway-blocks-search-navigation-bar::after,
 	.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
-		transition: clip-path .25s ease-out, transform .25s ease-out;
+		transition: opacity .2s linear;
 	}
 }
 
