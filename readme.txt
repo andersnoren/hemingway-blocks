@@ -12,7 +12,7 @@ A clean and beautiful two-column block theme for bloggers.
 
 == Description ==
 
-Hemingway Blocks is a clean and beautiful two-column block theme for bloggers, built on the classic Hemingway theme. It keeps the boxed site title over a full-width header image with a parallax effect, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor. It comes with five color schemes and six font pairings, named after Hemingway’s stories and novels.
+Hemingway Blocks is a clean and beautiful two-column block theme for bloggers, built on the classic Hemingway theme. It keeps the boxed site title over a full-width header image with a parallax effect, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor. It comes with five color schemes and five font pairings, named after Hemingway’s stories and novels.
 
 == Installation ==
 
@@ -72,10 +72,6 @@ Source: https://fonts.google.com/specimen/Literata
 Lora font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Lora
-
-Mona Sans font
-License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://fonts.google.com/specimen/Mona+Sans
 
 Source Sans 3 font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
