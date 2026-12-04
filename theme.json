@@ -742,6 +742,9 @@
 				}
 			},
 			"core/quote": {
+				"border": {
+					"radius": "var(--wp--preset--border-radius--medium)"
+				},
 				"color": {
 					"background": "var(--wp--preset--color--base-2)"
 				},
