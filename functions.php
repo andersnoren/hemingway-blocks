@@ -327,3 +327,30 @@ function hemingway_blocks_heading_font_size_styles() {
 	wp_enqueue_style( 'hemingway-blocks-heading-font-sizes' );
 }
 add_action( 'enqueue_block_assets', 'hemingway_blocks_heading_font_size_styles' );
+
+
+/**
+ * Render the site title as a paragraph instead of a heading on all pages except the front page and the blog index.
+ *
+ * On other pages, the page has its own main heading, like the post title or the archive title. Only applies when the
+ * Site Title block uses its default heading level (H1), so a level chosen in the editor is respected.
+ *
+ * @since Hemingway Blocks 1.0
+ *
+ * @param string $block_content The block content.
+ * @param array  $block         The full block, including name and attributes.
+ * @return string The filtered block content.
+ */
+function hemingway_blocks_site_title_tag( $block_content, $block ) {
+
+	if ( is_front_page() || is_home() ) {
+		return $block_content;
+	}
+
+	if ( isset( $block['attrs']['level'] ) && 1 !== (int) $block['attrs']['level'] ) {
+		return $block_content;
+	}
+
+	return preg_replace( array( '/^(\s*)<h1\b/', '/<\/h1>(\s*)$/' ), array( '$1<p', '</p>$1' ), $block_content );
+}
+add_filter( 'render_block_core/site-title', 'hemingway_blocks_site_title_tag', 10, 2 );
