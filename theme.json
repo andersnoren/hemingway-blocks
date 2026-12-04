@@ -881,6 +881,16 @@
 					}
 				}
 			},
+			"core/site-tagline": {
+				"color": {
+					"text": "var(--wp--preset--color--contrast-4)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)",
+					"fontSize": "var(--wp--preset--font-size--medium)",
+					"textAlign": "center"
+				}
+			},
 			"core/site-title": {
 				"elements": {
 					"link": {

@@ -17,7 +17,7 @@
 <hr class="wp-block-separator has-text-color has-contrast-2-color has-alpha-channel-opacity has-contrast-2-background-color has-background is-style-default" style="margin-top:24px;margin-bottom:24px"/>
 <!-- /wp:separator -->
 
-<!-- wp:site-tagline {"textAlign":"center","style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-4"}}}},"textColor":"contrast-4","fontSize":"medium","fontFamily":"accent"} /--></div>
+<!-- wp:site-tagline /--></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div></div>
 <!-- /wp:cover -->
