@@ -3,7 +3,10 @@
  * Title: Header
  * Slug: hemingway-blocks/hidden-header
  * Inserter: no
+ *
+ * @package Hemingway_Blocks
  */
+
 ?>
 <!-- wp:cover {"url":"<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/header.webp","dimRatio":0,"overlayColor":"contrast","isUserOverlayColor":true,"minHeight":50,"contentPosition":"center center","className":"is-style-hemingway-blocks-cover-parallax","style":{"spacing":{"padding":{"right":"var:preset|spacing|50","left":"var:preset|spacing|50","top":"var:preset|spacing|hero-padding","bottom":"var:preset|spacing|hero-padding"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-cover is-style-hemingway-blocks-cover-parallax" style="padding-top:var(--wp--preset--spacing--hero-padding);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--hero-padding);padding-left:var(--wp--preset--spacing--50);margin-top:0;margin-bottom:0;min-height:50px"><span aria-hidden="true" class="wp-block-cover__background has-contrast-background-color has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/header.webp" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->

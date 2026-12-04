@@ -3,7 +3,10 @@
  * Title: Post navigation
  * Slug: hemingway-blocks/hidden-post-navigation
  * Inserter: no
+ *
+ * @package Hemingway_Blocks
  */
+
 ?>
 
 <!-- wp:group {"tagName":"nav","ariaLabel":"<?php esc_attr_e( 'Posts', 'hemingway-blocks' ); ?>","className":"is-style-hemingway-blocks-lines-above-below","style":{"spacing":{"margin":{"top":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|50"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"top"}} -->

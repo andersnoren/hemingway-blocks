@@ -5,7 +5,10 @@
  * Categories: footer
  * Block Types: core/template-part/footer
  * Description: A dark footer with three columns (the most used categories, latest posts and latest comments) and a credit line.
+ *
+ * @package Hemingway_Blocks
  */
+
 ?>
 
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Footer', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|90","bottom":"0"},"margin":{"top":"0","bottom":"0"}},"elements":{"link":{"color":{"text":"var:preset|color|accent-2"},":hover":{"color":{"text":"var:preset|color|base"}}}}},"backgroundColor":"contrast","textColor":"contrast-4","fontSize":"small","layout":{"type":"constrained"}} -->
@@ -110,10 +113,7 @@
 		<!-- /wp:group -->
 
 		<!-- wp:paragraph -->
-		<p><?php
-			/* translators: %s: Link to the theme author's website. */
-			printf( esc_html__( 'Theme by %s', 'hemingway-blocks' ), '<a href="https://andersnoren.se">Anders Norén</a>' );
-		?> <span class="has-contrast-2-color" style="margin:0 .4em">/</span> <a href="#" title="<?php echo esc_attr__( 'To the top', 'hemingway-blocks' ); ?>"><?php echo esc_html__( 'Up', 'hemingway-blocks' ); ?> &uarr;</a></p>
+		<p><?php /* translators: %s: Link to the theme author's website. */ printf( esc_html__( 'Theme by %s', 'hemingway-blocks' ), '<a href="https://andersnoren.se">Anders Norén</a>' ); ?> <span class="has-contrast-2-color" style="margin:0 .4em">/</span> <a href="#" title="<?php echo esc_attr__( 'To the top', 'hemingway-blocks' ); ?>"><?php echo esc_html__( 'Up', 'hemingway-blocks' ); ?> &uarr;</a></p>
 		<!-- /wp:paragraph -->
 
 	</div>

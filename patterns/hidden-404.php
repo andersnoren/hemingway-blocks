@@ -3,7 +3,10 @@
  * Title: 404
  * Slug: hemingway-blocks/hidden-404
  * Inserter: no
+ *
+ * @package Hemingway_Blocks
  */
+
 ?>
 
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( '404', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|60"}},"layout":{"type":"default"}} -->

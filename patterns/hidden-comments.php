@@ -3,7 +3,10 @@
  * Title: Comments
  * Slug: hemingway-blocks/hidden-comments
  * Inserter: no
+ *
+ * @package Hemingway_Blocks
  */
+
 ?>
 
 <!-- wp:comments {"className":"wp-block-comments-query-loop"} -->

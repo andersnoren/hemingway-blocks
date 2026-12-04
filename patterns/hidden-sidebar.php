@@ -3,7 +3,10 @@
  * Title: Sidebar
  * Slug: hemingway-blocks/hidden-sidebar
  * Inserter: no
+ *
+ * @package Hemingway_Blocks
  */
+
 ?>
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|70","padding":{"right":"0","left":"0"}}},"layout":{"type":"default"}} -->

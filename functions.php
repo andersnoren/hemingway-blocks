@@ -4,10 +4,9 @@
  *
  * @link https://developer.wordpress.org/themes/basics/theme-functions/
  *
- * @package Hemingway Blocks
+ * @package Hemingway_Blocks
  * @since Hemingway Blocks 1.0
  */
-
 
 /**
  * Declare theme supports.
@@ -44,119 +43,118 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 	 * @return void
 	 */
 	function hemingway_blocks_block_styles() {
-		
+
 		register_block_style(
 			'core/comment-template',
 			array(
-				'name'	=> 'hemingway-blocks-comments-separated',
-				'label'	=> __( 'Separate each comment with a border', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-comments-separated',
+				'label' => __( 'Separate each comment with a border', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/cover',
 			array(
-				'name'	=> 'hemingway-blocks-cover-parallax',
-				'label'	=> __( 'Parallax and fade on scroll', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-cover-parallax',
+				'label' => __( 'Parallax and fade on scroll', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/search',
 			array(
-				'name'	=> 'hemingway-blocks-search-navigation-bar',
-				'label'	=> __( 'Navigation bar', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-search-navigation-bar',
+				'label' => __( 'Navigation bar', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/categories',
 			array(
-				'name'	=> 'hemingway-blocks-list-separated',
-				'label'	=> __( 'Separate each item with a border', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-list-separated',
+				'label' => __( 'Separate each item with a border', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/group',
 			array(
-				'name'	=> 'hemingway-blocks-lines-above-below',
-				'label'	=> __( 'Lines above and below', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-lines-above-below',
+				'label' => __( 'Lines above and below', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/query-title',
 			array(
-				'name'	=> 'hemingway-blocks-line-below',
-				'label'	=> __( 'Line below', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-line-below',
+				'label' => __( 'Line below', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/term-template',
 			array(
-				'name'	=> 'hemingway-blocks-terms-separated-clickable',
-				'label'	=> __( 'Separated, clickable items', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-terms-separated-clickable',
+				'label' => __( 'Separated, clickable items', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/term-count',
 			array(
-				'name'	=> 'hemingway-blocks-term-count-pill',
-				'label'	=> __( 'Pill', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-term-count-pill',
+				'label' => __( 'Pill', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/navigation',
 			array(
-				'name'	=> 'hemingway-blocks-navigation-slash-separator',
-				'label'	=> __( 'Separate desktop menu items with slash', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-navigation-slash-separator',
+				'label' => __( 'Separate desktop menu items with slash', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-navigation-link',
 			array(
-				'name'	=> 'hemingway-blocks-post-navigation-link',
-				'label'	=> __( 'Hemingway style', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-post-navigation-link',
+				'label' => __( 'Hemingway style', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-template',
 			array(
-				'name'	=> 'hemingway-blocks-posts-separated',
-				'label'	=> __( 'Separate each item with a border', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-posts-separated',
+				'label' => __( 'Separate each item with a border', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-template',
 			array(
-				'name'	=> 'hemingway-blocks-clickable-posts',
-				'label'	=> __( 'Make each post clickable', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-clickable-posts',
+				'label' => __( 'Make each post clickable', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-terms',
 			array(
-				'name'	=> 'hemingway-blocks-post-terms-category-icon',
-				'label'	=> __( 'Prepend category icon', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-post-terms-category-icon',
+				'label' => __( 'Prepend category icon', 'hemingway-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-terms',
 			array(
-				'name'	=> 'hemingway-blocks-post-terms-styled-tags',
-				'label'	=> __( 'Style links as tags', 'hemingway-blocks' )
+				'name'  => 'hemingway-blocks-post-terms-styled-tags',
+				'label' => __( 'Style links as tags', 'hemingway-blocks' ),
 			)
 		);
-
 	}
 endif;
 
@@ -178,7 +176,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		$theme_version = wp_get_theme( 'hemingway-blocks' )->get( 'Version' );
 
 		/* BLOCKS */
-		
+
 		$hemingway_blocks_styled_blocks = array(
 			'core/comments'             => 'comments',
 			'core/cover'                => 'cover',
@@ -225,8 +223,8 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 
 		/* BLOCK STYLES */
 
-		$hemingway_blocks_block_style_list_separated_blocks = array( 
-			'core/categories'       => 'categories',
+		$hemingway_blocks_block_style_list_separated_blocks = array(
+			'core/categories' => 'categories',
 		);
 
 		foreach ( $hemingway_blocks_block_style_list_separated_blocks as $block_name_with_namespace => $block_name ) {
@@ -241,7 +239,6 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			);
 		}
 
-
 		foreach ( array( 'core/group', 'core/query-title' ) as $block_name_with_namespace ) {
 			wp_enqueue_block_style(
 				$block_name_with_namespace,
@@ -253,7 +250,6 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 				)
 			);
 		}
-
 	}
 endif;
 
@@ -356,4 +352,3 @@ function hemingway_blocks_heading_font_size_styles() {
 	wp_enqueue_style( 'hemingway-blocks-heading-font-sizes' );
 }
 add_action( 'enqueue_block_assets', 'hemingway_blocks_heading_font_size_styles' );
-
