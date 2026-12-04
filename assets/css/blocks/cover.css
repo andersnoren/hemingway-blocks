@@ -13,6 +13,8 @@
 
 		body:not(.editor-styles-wrapper) .wp-block-cover.is-style-hemingway-blocks-cover-parallax {
 			view-timeline: --hemingway-blocks-cover block;
+			/* The admin bar sets scroll-padding-top, which the default inset (auto) includes, and Safari applies differently. */
+			view-timeline-inset: 0;
 		}
 
 		body:not(.editor-styles-wrapper) .is-style-hemingway-blocks-cover-parallax > :is( .wp-block-cover__image-background, .wp-block-cover__video-background ) {
