@@ -9,12 +9,6 @@
 	position: relative;
 }
 
-/* Room for the lines. Without specificity, so padding set on the block or in theme.json wins. */
-:where(.is-style-hemingway-blocks-lines-above-below) {
-	padding-bottom: 4px;
-	padding-top: 4px;
-}
-
 .wp-block-query-title.is-style-hemingway-blocks-line-below {
 	padding-bottom: calc( .4em + 4px );
 }
