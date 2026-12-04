@@ -291,18 +291,3 @@ function hemingway_blocks_heading_font_size_styles() {
 }
 add_action( 'enqueue_block_assets', 'hemingway_blocks_heading_font_size_styles' );
 
-
-/**
- * Hide the no results message on search results pages
- *
- * The search header already shows the number of results, so the no results message
- * in the shared query loop pattern would repeat it. Archives and the blog keep it.
- *
- * @since Hemingway Blocks 1.0
- * @param string $block_content The block content.
- * @return string The block content, or an empty string on search results pages.
- */
-function hemingway_blocks_hide_search_no_results( $block_content ) {
-	return is_search() ? '' : $block_content;
-}
-add_filter( 'render_block_core/query-no-results', 'hemingway_blocks_hide_search_no_results' );
