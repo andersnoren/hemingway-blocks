@@ -8,13 +8,9 @@
  * - Editor: a.block-editor-rich-text__editable (the label) + a[href="#post-navigation-pseudo-link"] (the title)
  */
 
+/* Equal halves. Core renders an empty block when there is no previous or next post, so a single link stays on its own side. */
 .wp-block-post-navigation-link.is-style-hemingway-blocks-post-navigation-link {
 	flex: 1 1 0;
-	max-width: 49%;
-}
-
-.wp-block-post-navigation-link.post-navigation-link-next.is-style-hemingway-blocks-post-navigation-link {
-	margin-left: auto;
 }
 
 .is-style-hemingway-blocks-post-navigation-link > a {
