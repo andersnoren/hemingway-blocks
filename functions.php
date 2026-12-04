@@ -181,7 +181,6 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/comments'             => 'comments',
 			'core/cover'                => 'cover',
 			'core/latest-comments'      => 'latest-comments',
-			'core/latest-posts'         => 'latest-posts',
 			'core/navigation'           => 'navigation',
 			'core/post-comments-form'   => 'post-comments-form',
 			'core/post-navigation-link' => 'post-navigation-link',
