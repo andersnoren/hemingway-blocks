@@ -93,9 +93,22 @@ License: CC0 Public Domain (published on Unsplash in December 2013, before the 2
 
 Header image: the default header image, credited above.
 
-Post image
-Photo by Alejandro Escamilla, “MacBook Air near mug on table”
-License: CC0 Public Domain (published on Unsplash in May 2013, before the 2017 change to the Unsplash license, when its photos were released under CC0)
+The images below are from the Twenty Twenty-Five theme, where they are credited as free public domain CC0 images.
+License: CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Post image (cropped)
+Person typing on a typewriter
+https://www.rawpixel.com/image/12240004/photo-image-face-person-technology
+
+Recent posts thumbnails
+Parthenon op de Akropolis in Athene (westzijde) (c. 1880 - c. 1890) by Rhomaides Frères
+https://www.rawpixel.com/image/13759051
+
+Near East Dallas Creek, 05/1972, by Boyd Norton
+https://www.rawpixel.com/image/8802688
+
+Marshland birds at the Lake Havasu National Wildlife Refuge
+https://www.rawpixel.com/image/8799403
 
 == Changelog ==
 
