@@ -323,6 +323,14 @@
 	},
 	"styles": {
 		"blocks": {
+			"core/audio": {
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--70)",
+						"top": "var(--wp--preset--spacing--70)"
+					}
+				}
+			},
 			"core/avatar": {
 				"border": {
 					"radius": "var(--wp--preset--border-radius--small)"
@@ -496,6 +504,22 @@
 					"fontSize": "var(--wp--preset--font-size--small)"
 				}
 			},
+			"core/cover": {
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--70)",
+						"top": "var(--wp--preset--spacing--70)"
+					}
+				}
+			},
+			"core/embed": {
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--70)",
+						"top": "var(--wp--preset--spacing--70)"
+					}
+				}
+			},
 			"core/footnotes": {
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--small)"
@@ -504,13 +528,20 @@
 			"core/gallery": {
 				"spacing": {
 					"margin": {
-						"bottom": "var(--wp--preset--spacing--50)"
+						"bottom": "var(--wp--preset--spacing--70)",
+						"top": "var(--wp--preset--spacing--70)"
 					}
 				}
 			},
 			"core/image": {
 				"border": {
 					"radius": "var(--wp--preset--border-radius--small)"
+				},
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--70)",
+						"top": "var(--wp--preset--spacing--70)"
+					}
 				},
 				"variations": {
 					"rounded": {
@@ -655,8 +686,8 @@
 				},
 				"spacing": {
 					"margin": {
-						"bottom": "var(--wp--preset--spacing--60)",
-						"top": "var(--wp--preset--spacing--60)"
+						"bottom": "var(--wp--preset--spacing--70)",
+						"top": "var(--wp--preset--spacing--70)"
 					},
 					"padding": {
 						"bottom": "var(--wp--preset--spacing--40)",
@@ -792,8 +823,8 @@
 				},
 				"spacing": {
 					"margin": {
-						"bottom": "var(--wp--preset--spacing--60)",
-						"top": "var(--wp--preset--spacing--60)"
+						"bottom": "var(--wp--preset--spacing--70)",
+						"top": "var(--wp--preset--spacing--70)"
 					}
 				}
 			},
@@ -812,6 +843,22 @@
 				},
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--accent)"
+				}
+			},
+			"core/table": {
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--70)",
+						"top": "var(--wp--preset--spacing--70)"
+					}
+				}
+			},
+			"core/video": {
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--70)",
+						"top": "var(--wp--preset--spacing--70)"
+					}
 				}
 			}
 		},
