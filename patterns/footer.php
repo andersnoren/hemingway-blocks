@@ -1,10 +1,10 @@
 <?php
 /**
- * Title: Footer with categories, latest posts and latest comments
+ * Title: Footer with topics, latest posts and latest comments
  * Slug: hemingway-blocks/footer
  * Categories: footer
  * Block Types: core/template-part/footer
- * Description: A dark footer with three columns (categories, latest posts and latest comments) and a credit line.
+ * Description: A dark footer with three columns (the most used categories, latest posts and latest comments) and a credit line.
  */
 ?>
 
@@ -19,10 +19,10 @@
 			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
 				<!-- wp:heading {"textColor":"base","fontSize":"heading-6","fontFamily":"accent"} -->
-				<h2 class="wp-block-heading has-base-color has-text-color has-accent-font-family has-heading-6-font-size"><?php echo esc_html_x( 'Categories', 'Footer heading', 'hemingway-blocks' ); ?></h2>
+				<h2 class="wp-block-heading has-base-color has-text-color has-accent-font-family has-heading-6-font-size"><?php echo esc_html_x( 'Topics', 'Footer heading', 'hemingway-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:terms-query {"termQuery":{"perPage":8,"taxonomy":"category","order":"desc","orderBy":"count","include":[],"hideEmpty":true,"showNested":false,"inherit":false},"metadata":{"name":"<?php echo esc_attr_x( 'Categories', 'Block name in the editor', 'hemingway-blocks' ); ?>"}} -->
+				<!-- wp:terms-query {"termQuery":{"perPage":8,"taxonomy":"category","order":"desc","orderBy":"count","include":[],"hideEmpty":true,"showNested":false,"inherit":false},"metadata":{"name":"<?php echo esc_attr_x( 'Topics', 'Block name in the editor', 'hemingway-blocks' ); ?>"}} -->
 				<div class="wp-block-terms-query">
 					<!-- wp:term-template {"className":"is-style-hemingway-blocks-list-separated"} -->
 						<!-- wp:group {"style":{"spacing":{"blockGap":"0.5em"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
