@@ -112,19 +112,19 @@
 
 /* Overlay: full width items with a border below each link, and nested levels indented, like classic Hemingway. */
 
-.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content :is( .wp-block-navigation__container, .wp-block-page-list, .has-child .wp-block-navigation__submenu-container ) {
+.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__responsive-container-content :is( .wp-block-navigation__container, .wp-block-page-list, .has-child .wp-block-navigation__submenu-container ) {
 	align-items: stretch;
 	gap: 0;
 	padding: 0;
 	width: 100%;
 }
 
-.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item {
+.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item {
 	align-items: stretch;
 	width: 100%;
 }
 
-.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item > .wp-block-navigation-item__content {
+.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item > .wp-block-navigation-item__content {
 	border-bottom: 1px solid var(--wp--preset--color--contrast-2);
 	box-sizing: border-box;
 	display: block;
@@ -132,7 +132,7 @@
 	width: 100%;
 }
 
-.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: var(--wp--preset--spacing--50); }
-.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 2 ); }
-.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 3 ); }
-.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 4 ); }
+.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: var(--wp--preset--spacing--50); }
+.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 2 ); }
+.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 3 ); }
+.is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container .wp-block-navigation-item > .wp-block-navigation-item__content { padding-left: calc( var(--wp--preset--spacing--50) * 4 ); }
