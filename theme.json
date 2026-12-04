@@ -795,11 +795,12 @@
 			"core/separator": {
 				"border": {
 					"color": "currentColor",
+					"radius": "2px",
 					"style": "solid",
 					"width": "0 0 4px 0"
 				},
 				"color": {
-					"text": "var(--wp--preset--color--base-2)"
+					"text": "var(--wp--preset--color--contrast-5)"
 				},
 				"spacing": {
 					"margin": {
