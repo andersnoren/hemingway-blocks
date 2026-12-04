@@ -1,52 +1,52 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 3,
-	"title": "Across the River and Into the Trees",
+	"title": "The Old Man and the Sea",
 	"settings": {
 		"color": {
 			"palette": [
 				{
-					"color": "#f3f5f8",
+					"color": "#f8f1e4",
 					"name": "Base 1",
 					"slug": "base"
 				},
 				{
-					"color": "#e5eaf0",
+					"color": "#efe3cf",
 					"name": "Base 2",
 					"slug": "base-2"
 				},
 				{
-					"color": "#17222e",
+					"color": "#2b1d16",
 					"name": "Contrast 1",
 					"slug": "contrast"
 				},
 				{
-					"color": "#334150",
+					"color": "#4a3a31",
 					"name": "Contrast 2",
 					"slug": "contrast-2"
 				},
 				{
-					"color": "#586676",
+					"color": "#6f5f54",
 					"name": "Contrast 3",
 					"slug": "contrast-3"
 				},
 				{
-					"color": "#a3b2c3",
+					"color": "#c2ae9c",
 					"name": "Contrast 4",
 					"slug": "contrast-4"
 				},
 				{
-					"color": "#d6dde6",
+					"color": "#e3d5bf",
 					"name": "Contrast 5",
 					"slug": "contrast-5"
 				},
 				{
-					"color": "#2c5d8f",
+					"color": "#a33d1c",
 					"name": "Accent 1",
 					"slug": "accent-1"
 				},
 				{
-					"color": "#8dbbe6",
+					"color": "#ee9a63",
 					"name": "Accent 2",
 					"slug": "accent-2"
 				}

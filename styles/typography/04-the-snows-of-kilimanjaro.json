@@ -31,16 +31,24 @@
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Geist Mono",
+							"fontFamily": "Source Serif 4 Text",
 							"fontStyle": "normal",
-							"fontWeight": "100 900",
+							"fontWeight": "200 900",
 							"src": [
-								"file:./assets/fonts/geist-mono/geist-mono.woff2"
+								"file:./assets/fonts/source-serif-4/source-serif-4-text.woff2"
+							]
+						},
+						{
+							"fontFamily": "Source Serif 4 Text",
+							"fontStyle": "italic",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/source-serif-4/source-serif-4-text-italic.woff2"
 							]
 						}
 					],
-					"fontFamily": "\"Geist Mono\", \"Courier New\", Courier, monospace",
-					"name": "Geist Mono",
+					"fontFamily": "\"Source Serif 4 Text\", Georgia, \"Times New Roman\", serif",
+					"name": "Source Serif 4 Text",
 					"slug": "accent"
 				}
 			]
@@ -48,7 +56,7 @@
 		"custom": {
 			"typography": {
 				"letter-spacing": {
-					"uppercase": "0.025em"
+					"uppercase": "0.1em"
 				}
 			}
 		}
@@ -57,7 +65,12 @@
 		"elements": {
 			"heading": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--accent)"
+					"fontWeight": "600"
+				}
+			},
+			"h6": {
+				"typography": {
+					"fontWeight": "600"
 				}
 			}
 		}

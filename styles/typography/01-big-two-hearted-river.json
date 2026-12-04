@@ -1,7 +1,7 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 3,
-	"title": "For Whom the Bell Tolls",
+	"title": "Big Two-Hearted River",
 	"settings": {
 		"typography": {
 			"fontFamilies": [
