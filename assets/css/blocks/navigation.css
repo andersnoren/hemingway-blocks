@@ -16,7 +16,7 @@
 	content: "";
 	height: .75em;
 	margin: 0 var(--wp--preset--spacing--40);
-	mask: var(--wp--custom--icon--slash) center / contain no-repeat;
+	mask: url(../../icons/slash.svg) center / contain no-repeat;
 	opacity: .25;
 	width: .375em;
 }

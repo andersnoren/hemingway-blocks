@@ -71,8 +71,7 @@ a:is( :hover, :focus-visible ),
 	display: inline-block;
 	height: .75em;
 	margin-inline-start: .4em;
-	mask: var(--wp--custom--icon--arrow) center / contain no-repeat;
-	transform: rotate(-90deg);
+	mask: url(assets/icons/arrow-up.svg) center / contain no-repeat;
 	width: .75em;
 }
 

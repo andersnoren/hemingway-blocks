@@ -101,14 +101,6 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/group',
-			array(
-				'name'  => 'hemingway-blocks-slash-separated',
-				'label' => __( 'Separate items with slashes', 'hemingway-blocks' ),
-			)
-		);
-
-		register_block_style(
 			'core/navigation',
 			array(
 				'name'  => 'hemingway-blocks-navigation-slash-separator',
@@ -159,6 +151,47 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 endif;
 
 add_action( 'init', 'hemingway_blocks_block_styles' );
+
+
+/**
+ * Register icons.
+ */
+if ( ! function_exists( 'hemingway_blocks_icons' ) ) :
+	/**
+	 * Register the theme's icons in their own collection, for the Icon block. The stylesheets use the same files as masks.
+	 *
+	 * @since Hemingway Blocks 1.0
+	 * @return void
+	 */
+	function hemingway_blocks_icons() {
+
+		wp_register_icon_collection(
+			'hemingway-blocks',
+			array(
+				'label' => __( 'Hemingway Blocks', 'hemingway-blocks' ),
+			)
+		);
+
+		$hemingway_blocks_icons = array(
+			'arrow-left'  => __( 'Arrow left', 'hemingway-blocks' ),
+			'arrow-right' => __( 'Arrow right', 'hemingway-blocks' ),
+			'arrow-up'    => __( 'Arrow up', 'hemingway-blocks' ),
+			'slash'       => __( 'Slash', 'hemingway-blocks' ),
+		);
+
+		foreach ( $hemingway_blocks_icons as $icon_name => $label ) {
+			wp_register_icon(
+				'hemingway-blocks/' . $icon_name,
+				array(
+					'label'     => $label,
+					'file_path' => get_template_directory() . '/assets/icons/' . $icon_name . '.svg',
+				)
+			);
+		}
+	}
+endif;
+
+add_action( 'init', 'hemingway_blocks_icons' );
 
 
 /**
@@ -222,16 +255,6 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		}
 
 		/* BLOCK STYLES */
-
-		wp_enqueue_block_style(
-			'core/group',
-			array(
-				'handle' => 'hemingway-blocks-slash-separated',
-				'src'    => get_template_directory_uri() . '/assets/css/block-styles/slash-separated.css',
-				'path'   => get_template_directory() . '/assets/css/block-styles/slash-separated.css',
-				'ver'    => $theme_version,
-			)
-		);
 
 		foreach ( array( 'core/query-pagination', 'core/query-title' ) as $block_name_with_namespace ) {
 			wp_enqueue_block_style(
