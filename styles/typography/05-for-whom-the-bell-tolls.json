@@ -8,24 +8,24 @@
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Source Serif 4 Text",
+							"fontFamily": "Literata",
 							"fontStyle": "normal",
 							"fontWeight": "200 900",
 							"src": [
-								"file:./assets/fonts/source-serif-4/source-serif-4-text.woff2"
+								"file:./assets/fonts/literata/literata.woff2"
 							]
 						},
 						{
-							"fontFamily": "Source Serif 4 Text",
+							"fontFamily": "Literata",
 							"fontStyle": "italic",
 							"fontWeight": "200 900",
 							"src": [
-								"file:./assets/fonts/source-serif-4/source-serif-4-text-italic.woff2"
+								"file:./assets/fonts/literata/literata-italic.woff2"
 							]
 						}
 					],
-					"fontFamily": "\"Source Serif 4 Text\", Georgia, \"Times New Roman\", serif",
-					"name": "Source Serif 4 Text",
+					"fontFamily": "Literata, Georgia, serif",
+					"name": "Literata",
 					"slug": "body"
 				},
 				{
