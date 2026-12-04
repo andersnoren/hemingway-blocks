@@ -5,7 +5,7 @@
 
 :where(.wp-block-search__button-inside .wp-block-search__inside-wrapper),
 .wp-block-search__input {
-	border-color: var(--wp--preset--color--contrast-5);
+	border-color: var(--wp--preset--color--contrast-3);
 	border-radius: var(--wp--custom--border-radius--button);
 }
 

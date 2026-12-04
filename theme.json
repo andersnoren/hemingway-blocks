@@ -27,7 +27,7 @@
 					"slug": "contrast-2"
 				},
 				{
-					"color": "#767676",
+					"color": "#6e6e6e",
 					"name": "Contrast / Three",
 					"slug": "contrast-3"
 				},
@@ -37,14 +37,9 @@
 					"slug": "contrast-4"
 				},
 				{
-					"color": "#e1e1e3",
+					"color": "#e1e1e1",
 					"name": "Contrast / Five",
 					"slug": "contrast-5"
-				},
-				{
-					"color": "#f1f1f3",
-					"name": "Contrast / Six",
-					"slug": "contrast-6"
 				},
 				{
 					"color": "#117d68",
@@ -680,12 +675,12 @@
 			"core/query-pagination": {
 				"border": {
 					"bottom": {
-						"color": "var(--wp--preset--color--contrast-6)",
+						"color": "var(--wp--preset--color--base-2)",
 						"style": "solid",
 						"width": "4px"
 					},
 					"top": {
-						"color": "var(--wp--preset--color--contrast-6)",
+						"color": "var(--wp--preset--color--base-2)",
 						"style": "solid",
 						"width": "4px"
 					}
@@ -798,7 +793,7 @@
 					"width": "0 0 4px 0"
 				},
 				"color": {
-					"text": "var(--wp--preset--color--contrast-6)"
+					"text": "var(--wp--preset--color--base-2)"
 				},
 				"spacing": {
 					"margin": {

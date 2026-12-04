@@ -47,6 +47,19 @@ a, .wp-element-button {
 }
 
 /*
+ * Focus
+ */
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent-1);
+	outline-offset: 2px;
+}
+
+:where(.has-contrast-background-color) :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+	outline-color: var(--wp--preset--color--accent-2);
+}
+
+/*
  * Inputs
  */
  
@@ -61,7 +74,7 @@ label {
 
 :where(input, textarea, select) {
 	background-color: var(--wp--preset--color--base-2);
-	border: 1px solid var(--wp--preset--color--contrast-5);
+	border: 1px solid var(--wp--preset--color--contrast-3);
 	border-radius: 4px;
 	color: inherit;
 	font-family: inherit;
