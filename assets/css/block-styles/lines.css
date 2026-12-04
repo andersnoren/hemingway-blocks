@@ -1,5 +1,5 @@
 /*
- * BLOCK STYLES: Lines above and below (Group, Query Pagination), Line below (Query Title)
+ * BLOCK STYLES: Lines above and below (Query Pagination), Line below (Query Title)
  *
  * 4px lines with rounded ends, like the Separator block. Drawn with pseudo elements, since a border on a block can't have rounded ends without rounding the block's corners.
  */
