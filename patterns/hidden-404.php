@@ -16,6 +16,6 @@
 	<p class="has-medium-font-size"><?php echo esc_html_x( 'It seems like you have tried to open a page that doesn’t exist. It could have been deleted, moved, or it never existed at all. You are welcome to search for what you are looking for with the form below.', 'Message explaining that a page could not be found', 'hemingway-blocks' ); ?></p>
 	<!-- /wp:paragraph -->
 
-	<!-- wp:search {"label":"<?php echo esc_attr_x( 'Search', 'Search form label', 'hemingway-blocks' ); ?>","showLabel":false,"placeholder":"<?php echo esc_attr_x( 'Search…', 'Search form placeholder', 'hemingway-blocks' ); ?>","buttonText":"<?php echo esc_attr_x( 'Search', 'Search button text', 'hemingway-blocks' ); ?>","width":338,"widthUnit":"px","buttonUseIcon":true} /-->
+	<!-- wp:search {"label":"<?php echo esc_attr_x( 'Search', 'Search form label', 'hemingway-blocks' ); ?>","showLabel":false,"placeholder":"<?php echo esc_attr_x( 'Search…', 'Search form placeholder', 'hemingway-blocks' ); ?>","buttonText":"<?php echo esc_attr_x( 'Search', 'Search button text', 'hemingway-blocks' ); ?>","width":480,"widthUnit":"px","buttonUseIcon":true} /-->
 </div>
 <!-- /wp:group -->
