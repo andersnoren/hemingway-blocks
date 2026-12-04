@@ -309,7 +309,7 @@
 		"blocks": {
 			"core/avatar": {
 				"border": {
-					"radius": "90px"
+					"radius": "var(--wp--custom--border-radius--button)"
 				}
 			},
 			"core/button": {
