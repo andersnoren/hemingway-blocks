@@ -72,7 +72,7 @@
 				<h2 class="wp-block-heading has-base-color has-text-color has-accent-font-family has-heading-6-font-size"><?php echo esc_html_x( 'Latest Comments', 'Footer heading', 'hemingway-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:latest-comments {"displayAvatar":true,"displayDate":false,"displayExcerpt":false,"style":{"elements":{"link":{"color":{"text":"var:preset|color|base"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}}} /-->
+				<!-- wp:latest-comments {"displayAvatar":true,"displayDate":false,"displayExcerpt":false,"style":{"elements":{"link":{"color":{"text":"var:preset|color|base"},"typography":{"textDecoration":"underline 1px var(--wp--preset--color--contrast-3)"},":hover":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline 1px currentColor"}}}}}} /-->
 			</div>
 			<!-- /wp:group -->
 		</div>

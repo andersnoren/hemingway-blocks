@@ -52,7 +52,7 @@
 <h2 class="wp-block-heading has-accent-font-family has-heading-6-font-size"><?php echo esc_html_x( 'Recent Comments', 'Sidebar heading', 'hemingway-blocks' ); ?></h2>
 <!-- /wp:heading -->
 
-<!-- wp:latest-comments {"displayAvatar":true,"displayDate":false,"displayExcerpt":false,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}}},"textColor":"contrast-3"} /--></div>
+<!-- wp:latest-comments {"displayAvatar":true,"displayDate":false,"displayExcerpt":false,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},"typography":{"textDecoration":"underline 1px var(--wp--preset--color--contrast-4)"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline 1px currentColor"}}}}},"textColor":"contrast-3"} /--></div>
 <!-- /wp:group -->
 
 <!-- wp:separator {"className":"is-style-wide"} -->
