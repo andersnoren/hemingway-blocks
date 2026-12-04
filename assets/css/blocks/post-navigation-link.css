@@ -70,7 +70,7 @@
 	font-family: var( --wp--preset--font-family--accent );
 	font-size: var( --wp--preset--font-size--xx-small );
 	font-weight: 700;
-	letter-spacing: 0.07em;
+	letter-spacing: var( --wp--custom--letter-spacing--uppercase );
 	margin-bottom: 0.5em;
 	text-transform: uppercase;
 }
