@@ -11,10 +11,10 @@
 }
 
 .wp-block-comments-pagination-previous:not(:has(.wp-block-comments-pagination-previous-arrow))::before {
-	margin-inline-end: .75em;
+	margin-inline-end: 1em;
 	mask-image: url(../../icons/arrow-left.svg);
 }
 
 .wp-block-comments-pagination-next:not(:has(.wp-block-comments-pagination-next-arrow))::after {
-	margin-inline-start: .75em;
+	margin-inline-start: 1em;
 }
