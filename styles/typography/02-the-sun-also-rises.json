@@ -104,32 +104,8 @@
 		"elements": {
 			"heading": {
 				"typography": {
+					"letterSpacing": "0.02em",
 					"textTransform": "uppercase"
-				}
-			},
-			"h1": {
-				"typography": {
-					"letterSpacing": "0.02em"
-				}
-			},
-			"h2": {
-				"typography": {
-					"letterSpacing": "0.02em"
-				}
-			},
-			"h3": {
-				"typography": {
-					"letterSpacing": "0.02em"
-				}
-			},
-			"h4": {
-				"typography": {
-					"letterSpacing": "0.02em"
-				}
-			},
-			"h5": {
-				"typography": {
-					"letterSpacing": "0.02em"
 				}
 			},
 			"h6": {
