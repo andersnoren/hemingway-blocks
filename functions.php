@@ -175,6 +175,20 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			);
 		}
 
+		/* DROPDOWNS */
+
+		foreach ( array( 'core/archives', 'core/categories' ) as $block_name_with_namespace ) {
+			wp_enqueue_block_style(
+				$block_name_with_namespace,
+				array(
+					'handle' => 'hemingway-blocks-dropdown',
+					'src'    => get_template_directory_uri() . '/assets/css/dropdown.css',
+					'path'   => get_template_directory() . '/assets/css/dropdown.css',
+					'ver'    => $theme_version,
+				)
+			);
+		}
+
 		/* BLOCK STYLES */
 
 		$hemingway_blocks_block_style_list_separated_blocks = array( 
