@@ -44,6 +44,14 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 	 * @return void
 	 */
 	function hemingway_blocks_block_styles() {
+		
+		register_block_style(
+			'core/comment-template',
+			array(
+				'name'	=> 'hemingway-blocks-comments-separated',
+				'label'	=> __( 'Separate each comment with a border', 'hemingway-blocks' )
+			)
+		);
 
 		register_block_style(
 			'core/latest-posts',
@@ -62,6 +70,22 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/navigation',
+			array(
+				'name'	=> 'hemingway-blocks-navigation-slash-separator',
+				'label'	=> __( 'Separate desktop menu items with slash', 'hemingway-blocks' )
+			)
+		);
+
+		register_block_style(
+			'core/post-navigation-link',
+			array(
+				'name'	=> 'hemingway-post-navigation-link',
+				'label'	=> __( 'Hemingway style', 'hemingway-blocks' )
+			)
+		);
+
+		register_block_style(
 			'core/post-template',
 			array(
 				'name'	=> 'hemingway-blocks-posts-separated',
@@ -70,10 +94,18 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/navigation',
+			'core/post-terms',
 			array(
-				'name'	=> 'hemingway-blocks-navigation-slash-separator',
-				'label'	=> __( 'Separate desktop menu items with slash', 'hemingway-blocks' )
+				'name'	=> 'hemingway-post-terms-category-icon',
+				'label'	=> __( 'Prepend category icon', 'hemingway-blocks' )
+			)
+		);
+
+		register_block_style(
+			'core/post-terms',
+			array(
+				'name'	=> 'hemingway-post-terms-styled-tags',
+				'label'	=> __( 'Style links as tags', 'hemingway-blocks' )
 			)
 		);
 
@@ -98,14 +130,18 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		/* BLOCKS */
 		
 		$hemingway_blocks_styled_blocks = array(
-			'core/latest-comments'  => 'latest-comments',
-			'core/latest-posts'     => 'latest-posts',
-			'core/navigation'       => 'navigation',
-			'core/post-template'    => 'post-template',
-			'core/query-pagination' => 'query-pagination',
-			'core/search'           => 'search',
-			'core/separator'        => 'separator',
-			'core/tag-cloud'        => 'tag-cloud',
+			'core/comments'             => 'comments',
+			'core/latest-comments'      => 'latest-comments',
+			'core/latest-posts'         => 'latest-posts',
+			'core/navigation'           => 'navigation',
+			'core/post-comments-form'   => 'post-comments-form',
+			'core/post-navigation-link' => 'post-navigation-link',
+			'core/post-template'        => 'post-template',
+			'core/post-terms'           => 'post-terms',
+			'core/query-pagination'     => 'query-pagination',
+			'core/search'               => 'search',
+			'core/separator'            => 'separator',
+			'core/tag-cloud'            => 'tag-cloud',
 		);
 
 		foreach ( $hemingway_blocks_styled_blocks as $block_name_with_namespace => $block_name ) {

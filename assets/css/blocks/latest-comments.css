@@ -1,7 +1,5 @@
-.wp-block-latest-comments__comment:after {
-	clear: both;
-	content: "";
-	display: block;
+.has-avatars .wp-block-latest-comments__comment article {
+	min-height: 2.5em;
 }
 
 :where(.wp-block-latest-comments:not([style*=line-height] .wp-block-latest-comments__comment-excerpt p)) {

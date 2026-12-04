@@ -8,9 +8,6 @@
 
 <!-- wp:comments {"className":"wp-block-comments-query-loop"} -->
 <div class="wp-block-comments wp-block-comments-query-loop">
-	<!-- wp:heading -->
-	<h2><?php esc_html_e( 'Comments', 'hemingway-blocks' ); ?></h2>
-	<!-- /wp:heading -->
 	<!-- wp:comments-title {"level":3} /-->
 	<!-- wp:comment-template -->
 	<!-- wp:group {"style":{"spacing":{"margin":{"top":"0","bottom":"var:preset|spacing|30"}}}} -->
@@ -41,6 +38,10 @@
 	<!-- wp:comments-pagination-previous /-->
 	<!-- wp:comments-pagination-next /-->
 	<!-- /wp:comments-pagination -->
+
+	<!-- wp:separator {"className":"is-style-wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}}} -->
+	<hr class="wp-block-separator has-alpha-channel-opacity is-style-wide" style="margin-top:var(--wp--preset--spacing--80);margin-bottom:var(--wp--preset--spacing--80)" />
+	<!-- /wp:separator -->
 
 	<!-- wp:post-comments-form {"style":{"spacing":{"padding":{"top":"var:preset|spacing|20","bottom":"var:preset|spacing|20"}}}} /-->
 </div>

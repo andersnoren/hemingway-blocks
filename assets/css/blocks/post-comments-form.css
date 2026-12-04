@@ -1,0 +1,28 @@
+.comment-notes,
+.logged-in-as {
+	color: var( --wp--preset--color--contrast-3 );
+	font-size: var(--wp--preset--font-size--medium);
+	margin: var( --wp--preset--spacing--40 ) 0 var( --wp--preset--spacing--70 )
+}
+
+.comment-reply-title {
+	margin-top: 0;
+}
+
+.comment-reply-title small:has(#cancel-comment-reply-link[style*="display:"][style*="none"]) {
+	display: none;
+}
+
+:root .wp-block-post-comments-form input:not([type=submit]), 
+:root .wp-block-post-comments-form textarea {
+	border-color: var( --wp--preset--color--contrast-5 );
+}
+
+:root .wp-block-post-comments-form .comment-form-cookies-consent {
+	align-items: center;
+	gap: var( --wp--preset--spacing--30 );
+}
+
+.wp-block-post-comments-form .comment-form-cookies-consent #wp-comment-cookies-consent {
+	margin: 0;
+}

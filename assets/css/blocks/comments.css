@@ -1,0 +1,16 @@
+.wp-block-comment-template ol {
+	padding-left: min( 2.75rem, 7.2vw );
+}
+
+.wp-block-comment-content > *:first-child { margin-top: 0; }
+.wp-block-comment-content > *:last-child { margin-bottom: 0; }
+
+/* BLOCK STYLE: SEPARATED */
+
+.is-style-hemingway-blocks-comments-separated {
+	border-bottom: 1px solid var( --wp--preset--color--contrast-5 );
+}
+
+.is-style-hemingway-blocks-comments-separated li {
+	border-top: 1px solid var( --wp--preset--color--contrast-5 );
+}
