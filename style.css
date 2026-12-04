@@ -92,7 +92,7 @@ textarea {
  */
 
 .hemingway-blocks-credits a {
-	text-decoration-color: var(--wp--preset--color--contrast-2);
+	text-decoration-color: var(--wp--preset--color--contrast-3);
 }
 
 .hemingway-blocks-credits a:hover {
