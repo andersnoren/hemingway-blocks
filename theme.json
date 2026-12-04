@@ -894,27 +894,32 @@
 			},
 			"h1": {
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--heading-1)"
+					"fontSize": "var(--wp--preset--font-size--heading-1)",
+					"letterSpacing": "-0.01em"
 				}
 			},
 			"h2": {
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--heading-2)"
+					"fontSize": "var(--wp--preset--font-size--heading-2)",
+					"letterSpacing": "-0.01em"
 				}
 			},
 			"h3": {
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--heading-3)"
+					"fontSize": "var(--wp--preset--font-size--heading-3)",
+					"letterSpacing": "-0.01em"
 				}
 			},
 			"h4": {
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--heading-4)"
+					"fontSize": "var(--wp--preset--font-size--heading-4)",
+					"letterSpacing": "-0.01em"
 				}
 			},
 			"h5": {
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--heading-5)"
+					"fontSize": "var(--wp--preset--font-size--heading-5)",
+					"letterSpacing": "-0.01em"
 				}
 			},
 			"h6": {
