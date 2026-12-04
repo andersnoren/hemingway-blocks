@@ -17,7 +17,7 @@
 			<!-- wp:avatar {"size":50} /-->
 			<!-- wp:group -->
 			<div class="wp-block-group">
-				<!-- wp:comment-author-name {"style":{"typography":{"fontStyle":"normal","fontWeight":"700"}}} /-->
+				<!-- wp:comment-author-name /-->
 				<!-- wp:comment-date /-->
 			</div>
 			<!-- /wp:group -->

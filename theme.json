@@ -384,8 +384,7 @@
 				},
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--medium)",
-					"fontStyle": "italic",
-					"fontWeight": "700"
+					"fontWeight": "400"
 				}
 			},
 			"core/comment-content": {
