@@ -35,6 +35,27 @@
 	top: 0;
 }
 
+/* Open the sub menus of the last top level item to the left, so they stay on screen. */
+
+.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__container > .has-child:last-child > .wp-block-navigation__submenu-container,
+.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__container > .wp-block-page-list > .has-child:last-child > .wp-block-navigation__submenu-container {
+	left: auto;
+	right: var(--wp--preset--spacing--40);
+}
+
+.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__container > .has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container,
+.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__container > .wp-block-page-list > .has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
+	left: auto;
+	right: 100%;
+}
+
+/* Core sets min-width: 200px on open sub menus with more specific selectors, so the minimum width is set on the items instead. */
+
+.wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .has-child .wp-block-navigation__submenu-container > .wp-block-navigation-item {
+	box-sizing: border-box;
+	min-width: 240px;
+}
+
 .wp-block-navigation.is-style-hemingway-blocks-navigation-slash-separator .has-child .wp-block-navigation__submenu-container > .wp-block-navigation-item {
 	padding: 0 var(--wp--preset--spacing--40);
 }
