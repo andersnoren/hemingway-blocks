@@ -46,6 +46,14 @@
 	display: block;
 }
 
+/* A tighter line height than the body text, like the classic theme. */
+.is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label,
+.is-style-hemingway-blocks-post-navigation-link .post-navigation-link__title,
+.is-style-hemingway-blocks-post-navigation-link > a.block-editor-rich-text__editable,
+.is-style-hemingway-blocks-post-navigation-link > a[href="#post-navigation-pseudo-link"] {
+	line-height: 1.2;
+}
+
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label,
 .is-style-hemingway-blocks-post-navigation-link > a.block-editor-rich-text__editable {
 	color: var( --wp--preset--color--contrast-3 );
