@@ -43,8 +43,10 @@ a:is( :hover, :focus-visible ),
 	text-decoration-color: currentColor;
 }
 
-a, .wp-element-button {
-	transition: color .1s linear, background-color .1s linear, border-color .1s linear, opacity .1s linear;
+@media (prefers-reduced-motion: no-preference) {
+	a, .wp-element-button {
+		transition: color .1s linear, background-color .1s linear, border-color .1s linear, opacity .1s linear;
+	}
 }
 
 :where( ul, ol ) {
