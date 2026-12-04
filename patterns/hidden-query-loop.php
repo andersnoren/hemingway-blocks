@@ -14,7 +14,7 @@
 			<!-- wp:template-part {"slug":"post-list-item"} /-->
 		<!-- /wp:post-template -->
 
-		<!-- wp:query-pagination {"paginationArrow":"arrow","layout":{"type":"flex","justifyContent":"space-between"}} -->
+		<!-- wp:query-pagination {"paginationArrow":"arrow","fontFamily":"accent","layout":{"type":"flex","justifyContent":"space-between"}} -->
 			<!-- wp:query-pagination-previous /-->
 
 			<!-- wp:query-pagination-next /-->

@@ -67,6 +67,7 @@
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label,
 .is-style-hemingway-blocks-post-navigation-link > a.block-editor-rich-text__editable {
 	color: var( --wp--preset--color--contrast-3 );
+	font-family: var( --wp--preset--font-family--accent );
 	font-size: var( --wp--preset--font-size--xx-small );
 	font-weight: 700;
 	letter-spacing: 0.07em;
