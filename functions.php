@@ -62,6 +62,14 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/search',
+			array(
+				'name'	=> 'hemingway-blocks-search-navigation-bar',
+				'label'	=> __( 'Navigation bar', 'hemingway-blocks' )
+			)
+		);
+
+		register_block_style(
 			'core/categories',
 			array(
 				'name'	=> 'hemingway-blocks-list-separated',

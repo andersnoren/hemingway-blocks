@@ -17,3 +17,47 @@
 .wp-block-search__button {
 	margin-left: .5em;
 }
+
+/* BLOCK STYLE: Navigation bar */
+
+/*
+ * For a button-only Search block in a navigation bar. The field uses the text
+ * color of its surroundings, so it works on both dark and light bars.
+ */
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__inside-wrapper {
+	align-items: center;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
+	background-color: transparent;
+	border: 1px solid color-mix( in srgb, currentColor 40%, transparent );
+	color: inherit;
+	font-size: var( --wp--preset--font-size--small );
+	padding: .5em .75em;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input::placeholder {
+	color: color-mix( in srgb, currentColor 75%, transparent );
+	opacity: 1;
+}
+
+/* Hide the browser's clear button, which uses its own colors. */
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input::-webkit-search-cancel-button {
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+/* A plain icon in the text color, aligned with the edge of the bar like the menu button on the other side. */
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button {
+	background-color: transparent;
+	color: inherit;
+	margin-left: .75em;
+	padding-left: 0;
+	padding-right: 0;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button:is( :hover, :focus-visible ) {
+	background-color: transparent;
+	color: var( --wp--preset--color--base );
+}
