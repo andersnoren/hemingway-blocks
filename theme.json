@@ -936,7 +936,8 @@
 					}
 				},
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--accent)"
+					"fontFamily": "var(--wp--preset--font-family--accent)",
+					"lineHeight": "1"
 				}
 			},
 			"core/table": {
