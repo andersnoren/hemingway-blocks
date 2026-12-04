@@ -90,7 +90,7 @@
 			<p><?php echo esc_html( hemingway_blocks_get_copyright() ); ?></p>
 			<!-- /wp:paragraph -->
 
-			<!-- wp:site-title {"level":0,"style":{"typography":{"fontSize":"inherit","fontWeight":"inherit","letterSpacing":"inherit","textTransform":"inherit"}}} /-->
+			<!-- wp:site-title {"level":0,"style":{"typography":{"fontFamily":"inherit","fontSize":"inherit","fontWeight":"inherit","letterSpacing":"inherit","textTransform":"inherit"}}} /-->
 		</div>
 		<!-- /wp:group -->
 
