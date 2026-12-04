@@ -113,7 +113,7 @@
 		<p><?php
 			/* translators: %s: Link to the theme author's website. */
 			printf( esc_html__( 'Theme by %s', 'hemingway-blocks' ), '<a href="https://andersnoren.se">Anders Norén</a>' );
-		?> <span class="has-contrast-2-color">/</span> <a href="#" title="<?php echo esc_attr__( 'To the top', 'hemingway-blocks' ); ?>"><?php echo esc_html__( 'Up', 'hemingway-blocks' ); ?> &uarr;</a></p>
+		?> <span class="has-contrast-2-color" style="margin:0 .4em">/</span> <a href="#" title="<?php echo esc_attr__( 'To the top', 'hemingway-blocks' ); ?>"><?php echo esc_html__( 'Up', 'hemingway-blocks' ); ?> &uarr;</a></p>
 		<!-- /wp:paragraph -->
 
 	</div>
