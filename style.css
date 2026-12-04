@@ -29,6 +29,20 @@ a {
 	text-underline-offset: .25em;
 }
 
+/*
+ * Underlines use a faded version of the link color, and the full color on hover.
+ * The second selector outranks the text-decoration shorthand in link styles set on blocks, which resets the color.
+ */
+a,
+:root .has-link-color a {
+	text-decoration-color: color-mix( in srgb, currentColor 40%, transparent );
+}
+
+a:is( :hover, :focus-visible ),
+:root .has-link-color a:is( :hover, :focus-visible ) {
+	text-decoration-color: currentColor;
+}
+
 a, .wp-element-button {
 	transition: color .1s linear, background-color .1s linear, border-color .1s linear, opacity .1s linear;
 }
