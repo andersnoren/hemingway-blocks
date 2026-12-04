@@ -57,7 +57,13 @@
 		"elements": {
 			"heading": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--accent)"
+					"fontFamily": "var(--wp--preset--font-family--accent)",
+					"fontWeight": "500"
+				}
+			},
+			"h6": {
+				"typography": {
+					"fontWeight": "500"
 				}
 			}
 		}
