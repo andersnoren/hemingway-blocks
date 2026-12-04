@@ -47,7 +47,7 @@
 					"slug": "contrast-6"
 				},
 				{
-					"color": "#1abc9c",
+					"color": "#117d68",
 					"name": "Accent",
 					"slug": "accent"
 				}
@@ -774,7 +774,8 @@
 				"elements": {
 					"button": {
 						"color": {
-							"background": "var(--wp--preset--color--accent)"
+							"background": "var(--wp--preset--color--accent)",
+							"text": "var(--wp--preset--color--base)"
 						},
 						"border": {
 							"radius": { "ref": "styles.elements.button.border.radius" }
