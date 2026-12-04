@@ -13,7 +13,7 @@
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper {
 	background-color: var(--wp--preset--color--base);
-	border: 1px solid color-mix(in srgb, var(--wp--preset--color--contrast-2) 59%, var(--wp--preset--color--base));
+	border: 1px solid color-mix(in srgb, currentColor 59%, var(--wp--preset--color--base));
 	border-radius: var(--wp--preset--border-radius--small);
 	padding: 4px;
 }
