@@ -433,12 +433,6 @@
 							}
 						}
 					}
-				},
-				"typography": {
-					"fontSize": "var(--wp--preset--font-size--xx-small)",
-					"fontWeight": "700",
-					"letterSpacing": "var(--wp--custom--letter-spacing--uppercase)",
-					"textTransform": "uppercase"
 				}
 			},
 			"core/comment-reply-link": {
@@ -457,12 +451,6 @@
 							}
 						}
 					}
-				},
-				"typography": {
-					"fontSize": "var(--wp--preset--font-size--xx-small)",
-					"fontWeight": "700",
-					"letterSpacing": "var(--wp--custom--letter-spacing--uppercase)",
-					"textTransform": "uppercase"
 				}
 			},
 			"core/comments-pagination": {
@@ -699,12 +687,6 @@
 						"bottom": "var(--wp--preset--spacing--40)",
 						"top": "var(--wp--preset--spacing--40)"
 					}
-				},
-				"typography": {
-					"fontSize": "0.9em",
-					"fontWeight": "700",
-					"letterSpacing": "var(--wp--custom--letter-spacing--uppercase)",
-					"textTransform": "uppercase"
 				}
 			},
 			"core/quote": {
