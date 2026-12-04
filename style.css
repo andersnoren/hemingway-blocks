@@ -95,19 +95,12 @@ a, .wp-element-button {
 	}
 }
 
-/* Labels use the Accent font. Labels next to checkboxes and radio buttons are sentences, so they keep the body font, smaller and regular weight. */
+/* Labels use the Accent font. */
 
 label {
 	font-family: var(--wp--preset--font-family--accent);
 	font-size: var(--wp--preset--font-size--small);
 	font-weight: 600;
-}
-
-:where(input[type=checkbox], input[type=radio]) + label,
-label:has(> input[type=checkbox], > input[type=radio]) {
-	font-family: inherit;
-	font-size: var(--wp--preset--font-size--x-small);
-	font-weight: inherit;
 }
 
 textarea {
