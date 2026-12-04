@@ -13,7 +13,6 @@
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item + .wp-block-navigation-item::before {
 	content: "/";
-	display: block;
 	font-size: 1.25em;
 	font-weight: 400;
 	margin: 0 var(--wp--preset--spacing--40);
@@ -29,9 +28,7 @@
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon {
 	font: inherit;
 	height: auto;
-	line-height: inherit;
 	margin-left: .4em;
-	position: relative;
 	width: .9em;
 }
 
@@ -87,7 +84,6 @@
 /* The whole item is clickable, including the padding around the link. */
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item > .wp-block-navigation-item__content::before {
 	content: "";
-	display: block;
 	inset: 0 calc( var(--wp--preset--spacing--40) * -1 );
 	position: absolute;
 }
@@ -121,15 +117,12 @@
 
 .is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item {
 	align-items: stretch;
-	width: 100%;
 }
 
 .is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item > .wp-block-navigation-item__content {
 	border-bottom: 1px solid var(--wp--preset--color--contrast-2);
-	box-sizing: border-box;
 	display: block;
 	padding: var(--wp--preset--spacing--40) 0 var(--wp--preset--spacing--40) var(--hemingway-blocks-menu-indent, 0px);
-	width: 100%;
 }
 
 /*
