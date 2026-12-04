@@ -443,7 +443,7 @@
 				},
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--medium)",
-					"fontWeight": "400",
+					"fontWeight": "700",
 					"lineHeight": "1.4"
 				}
 			},
