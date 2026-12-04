@@ -518,6 +518,9 @@
 					"padding": {
 						"left": "0"
 					}
+				},
+				"typography": {
+					"lineHeight": "1.4"
 				}
 			},
 			"core/navigation": {
