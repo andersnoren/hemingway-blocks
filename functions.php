@@ -77,7 +77,7 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/group',
+			array( 'core/group', 'core/query-pagination' ),
 			array(
 				'name'  => 'hemingway-blocks-lines-above-below',
 				'label' => __( 'Lines above and below', 'hemingway-blocks' ),
@@ -238,7 +238,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			);
 		}
 
-		foreach ( array( 'core/group', 'core/query-title' ) as $block_name_with_namespace ) {
+		foreach ( array( 'core/group', 'core/query-pagination', 'core/query-title' ) as $block_name_with_namespace ) {
 			wp_enqueue_block_style(
 				$block_name_with_namespace,
 				array(

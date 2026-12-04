@@ -10,27 +10,3 @@
 	flex-wrap: wrap;
 	gap: .5em;
 }
-/* 4px lines above and below, with rounded ends like the Separator block. Drawn with pseudo elements, since borders can't have rounded ends. */
-
-.wp-block-query-pagination {
-	position: relative;
-}
-
-.wp-block-query-pagination::before,
-.wp-block-query-pagination::after {
-	background-color: var( --wp--preset--color--contrast-5 );
-	border-radius: 2px;
-	content: "";
-	height: 4px;
-	left: 0;
-	position: absolute;
-	right: 0;
-}
-
-.wp-block-query-pagination::before {
-	top: 0;
-}
-
-.wp-block-query-pagination::after {
-	bottom: 0;
-}
