@@ -13,17 +13,13 @@
 		display: block;
 		height: 1.5em;
 		margin: 0 auto var( --wp--preset--spacing--30 ) auto;
-			-webkit-mask-image: url("data:image/svg+xml,%3Csvg width='27' height='20' viewBox='0 0 27 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 18.5V1.5C0 0.947715 0.447715 0.5 1 0.5H11C11.5523 0.5 12 0.947715 12 1.5V2.5C12 3.05228 12.4477 3.5 13 3.5H21.5C22.0523 3.5 22.5 3.94772 22.5 4.5V7.5H8.14394C7.35966 7.5 6.64775 7.95841 6.32321 8.67239L2.2323 17.6724C1.94646 18.3012 2.01468 18.9705 2.32094 19.5H1C0.447715 19.5 0 19.0523 0 18.5Z' fill='%23D9D9D9'/%3E%3Cpath d='M4.053 19.5H21.8561C22.2482 19.5 22.6042 19.2708 22.7665 18.9138L26.8574 9.9138C27.1583 9.25171 26.6743 8.5 25.947 8.5H8.14391C7.75177 8.5 7.39582 8.7292 7.23355 9.0862L3.14264 18.0862C2.84168 18.7483 3.32572 19.5 4.053 19.5Z' fill='%23D9D9D9'/%3E%3C/svg%3E%0A");
 		mask-image: url("data:image/svg+xml,%3Csvg width='27' height='20' viewBox='0 0 27 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 18.5V1.5C0 0.947715 0.447715 0.5 1 0.5H11C11.5523 0.5 12 0.947715 12 1.5V2.5C12 3.05228 12.4477 3.5 13 3.5H21.5C22.0523 3.5 22.5 3.94772 22.5 4.5V7.5H8.14394C7.35966 7.5 6.64775 7.95841 6.32321 8.67239L2.2323 17.6724C1.94646 18.3012 2.01468 18.9705 2.32094 19.5H1C0.447715 19.5 0 19.0523 0 18.5Z' fill='%23D9D9D9'/%3E%3Cpath d='M4.053 19.5H21.8561C22.2482 19.5 22.6042 19.2708 22.7665 18.9138L26.8574 9.9138C27.1583 9.25171 26.6743 8.5 25.947 8.5H8.14391C7.75177 8.5 7.39582 8.7292 7.23355 9.0862L3.14264 18.0862C2.84168 18.7483 3.32572 19.5 4.053 19.5Z' fill='%23D9D9D9'/%3E%3C/svg%3E%0A");
-			-webkit-mask-position: center;
 		mask-position: center;
-			-webkit-mask-repeat: no-repeat;
 		mask-repeat: no-repeat;
-			-webkit-mask-size: contain;;
-		mask-size: contain;;
+		mask-size: contain;
 		position: absolute;
-			left: 0;
-			top: 50%;
+		left: 0;
+		top: 50%;
 		transform: translateY( -50% );
 		width: 1.5em;
 	}
@@ -32,3 +28,63 @@
 
 /* BLOCK STYLE: Style Links as Tags */
 
+.wp-block-post-terms.is-style-hemingway-blocks-post-terms-styled-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .5em 1.75em;
+	padding-left: 1em;
+}
+
+.is-style-hemingway-blocks-post-terms-styled-tags .wp-block-post-terms__separator {
+	display: none;
+}
+
+.is-style-hemingway-blocks-post-terms-styled-tags a {
+	background-color: var( --wp--preset--color--contrast-3 );
+	border-radius: 0 2px 2px 0;
+	color: var( --wp--preset--color--base );
+	font-size: var( --wp--preset--font-size--xx-small );
+	font-weight: 700;
+	letter-spacing: .05em;
+	line-height: 1;
+	padding: .5em;
+	position: relative;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+
+/* The pointed end. */
+.is-style-hemingway-blocks-post-terms-styled-tags a::after {
+	border-bottom: 1em solid transparent;
+	border-right: 1em solid var( --wp--preset--color--contrast-3 );
+	border-top: 1em solid transparent;
+	content: "";
+	left: -1em;
+	position: absolute;
+	top: 0;
+}
+
+/* The hole. */
+.is-style-hemingway-blocks-post-terms-styled-tags a::before {
+	background-color: var( --wp--preset--color--base );
+	border-radius: 50%;
+	content: "";
+	height: 4px;
+	left: -4px;
+	margin-top: -2px;
+	position: absolute;
+	top: 50%;
+	width: 4px;
+	z-index: 1;
+}
+
+.is-style-hemingway-blocks-post-terms-styled-tags a:hover,
+.is-style-hemingway-blocks-post-terms-styled-tags a:focus-visible {
+	background-color: var( --wp--preset--color--accent-1 );
+	color: var( --wp--preset--color--base );
+}
+
+.is-style-hemingway-blocks-post-terms-styled-tags a:hover::after,
+.is-style-hemingway-blocks-post-terms-styled-tags a:focus-visible::after {
+	border-right-color: var( --wp--preset--color--accent-1 );
+}

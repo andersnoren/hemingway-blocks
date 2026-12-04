@@ -72,7 +72,7 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		register_block_style(
 			'core/post-navigation-link',
 			array(
-				'name'	=> 'hemingway-post-navigation-link',
+				'name'	=> 'hemingway-blocks-post-navigation-link',
 				'label'	=> __( 'Hemingway style', 'hemingway-blocks' )
 			)
 		);
@@ -88,7 +88,7 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		register_block_style(
 			'core/post-terms',
 			array(
-				'name'	=> 'hemingway-post-terms-category-icon',
+				'name'	=> 'hemingway-blocks-post-terms-category-icon',
 				'label'	=> __( 'Prepend category icon', 'hemingway-blocks' )
 			)
 		);
@@ -96,7 +96,7 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		register_block_style(
 			'core/post-terms',
 			array(
-				'name'	=> 'hemingway-post-terms-styled-tags',
+				'name'	=> 'hemingway-blocks-post-terms-styled-tags',
 				'label'	=> __( 'Style links as tags', 'hemingway-blocks' )
 			)
 		);
@@ -118,6 +118,8 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 	 * @return void
 	 */
 	function hemingway_blocks_block_stylesheets() {
+
+		$theme_version = wp_get_theme( 'hemingway-blocks' )->get( 'Version' );
 
 		/* BLOCKS */
 		
@@ -143,6 +145,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 					'handle' => 'hemingway-blocks-' . $block_name,
 					'src'    => get_template_directory_uri() . '/assets/css/blocks/' . $block_name . '.css',
 					'path'   => get_template_directory() . '/assets/css/blocks/' . $block_name . '.css',
+					'ver'    => $theme_version,
 				)
 			);
 		}
@@ -160,6 +163,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 					'handle' => 'hemingway-blocks-list-separated',
 					'src'    => get_template_directory_uri() . '/assets/css/block-styles/list-separated.css',
 					'path'   => get_template_directory() . '/assets/css/block-styles/list-separated.css',
+					'ver'    => $theme_version,
 				)
 			);
 		}
