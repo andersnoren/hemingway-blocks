@@ -37,6 +37,16 @@ a, .wp-element-button {
 }
 
 /*
+ * Typography
+ */
+
+:where(.has-heading-6-font-size) {
+	font-size: var(--wp--preset--font-size--heading-6);
+	letter-spacing: .025em;
+	text-transform: uppercase;
+}
+
+/*
  * Inputs
  */
  
