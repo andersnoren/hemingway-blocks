@@ -69,14 +69,6 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/categories',
-			array(
-				'name'  => 'hemingway-blocks-list-separated',
-				'label' => __( 'Separate each item with a border', 'hemingway-blocks' ),
-			)
-		);
-
-		register_block_style(
 			'core/query-pagination',
 			array(
 				'name'  => 'hemingway-blocks-lines-above-below',
@@ -220,22 +212,6 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		}
 
 		/* BLOCK STYLES */
-
-		$hemingway_blocks_block_style_list_separated_blocks = array(
-			'core/categories' => 'categories',
-		);
-
-		foreach ( $hemingway_blocks_block_style_list_separated_blocks as $block_name_with_namespace => $block_name ) {
-			wp_enqueue_block_style(
-				$block_name_with_namespace,
-				array(
-					'handle' => 'hemingway-blocks-list-separated',
-					'src'    => get_template_directory_uri() . '/assets/css/block-styles/list-separated.css',
-					'path'   => get_template_directory() . '/assets/css/block-styles/list-separated.css',
-					'ver'    => $theme_version,
-				)
-			);
-		}
 
 		foreach ( array( 'core/query-pagination', 'core/query-title' ) as $block_name_with_namespace ) {
 			wp_enqueue_block_style(
