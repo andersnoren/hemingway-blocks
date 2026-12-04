@@ -9,8 +9,8 @@
 
 ?>
 
-<!-- wp:group {"tagName":"nav","ariaLabel":"<?php esc_attr_e( 'Posts', 'hemingway-blocks' ); ?>","style":{"spacing":{"margin":{"top":"var:preset|spacing|50"},"blockGap":"0"}},"layout":{"type":"default"}} -->
-<nav class="wp-block-group" style="margin-top:var(--wp--preset--spacing--50)" aria-label="<?php esc_attr_e( 'Posts', 'hemingway-blocks' ); ?>">
+<!-- wp:group {"tagName":"nav","ariaLabel":"<?php esc_attr_e( 'Posts', 'hemingway-blocks' ); ?>","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"},"blockGap":"0"}},"layout":{"type":"default"}} -->
+<nav class="wp-block-group" style="margin-top:var(--wp--preset--spacing--60)" aria-label="<?php esc_attr_e( 'Posts', 'hemingway-blocks' ); ?>">
 	<!-- wp:separator {"className":"is-style-wide","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
 	<hr class="wp-block-separator has-alpha-channel-opacity is-style-wide" style="margin-top:0;margin-bottom:0"/>
 	<!-- /wp:separator -->
