@@ -48,7 +48,7 @@
 		"custom": {
 			"typography": {
 				"letter-spacing": {
-					"uppercase": "0.025em"
+					"uppercase": "0.05em"
 				}
 			}
 		}
