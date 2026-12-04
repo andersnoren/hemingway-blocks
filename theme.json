@@ -988,6 +988,11 @@
 			"area": "uncategorized",
 			"name": "post-meta",
 			"title": "Post Meta"
+		},
+		{
+			"area": "uncategorized",
+			"name": "post-list-item",
+			"title": "Post List Item"
 		}
 	],
 	"customTemplates": [
