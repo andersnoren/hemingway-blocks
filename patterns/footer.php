@@ -51,7 +51,7 @@
 							<div class="wp-block-group">
 								<!-- wp:post-title {"level":0,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|base"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}}} /-->
 
-								<!-- wp:post-date {"textColor":"contrast-4","fontSize":"x-small"} /-->
+								<!-- wp:post-date {"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-4"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}},"textColor":"contrast-4","fontSize":"x-small"} /-->
 							</div>
 							<!-- /wp:group -->
 						</div>
