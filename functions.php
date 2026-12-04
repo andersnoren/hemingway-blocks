@@ -190,7 +190,6 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/query-pagination'     => 'query-pagination',
 			'core/search'               => 'search',
 			'core/separator'            => 'separator',
-			'core/tag-cloud'            => 'tag-cloud',
 			'core/term-count'           => 'term-count',
 			'core/term-template'        => 'term-template',
 		);
