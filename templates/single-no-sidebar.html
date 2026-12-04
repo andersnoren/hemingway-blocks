@@ -1,0 +1,35 @@
+<!-- wp:template-part {"slug":"header","tagName":"header","area":"header"} /-->
+
+<!-- wp:group {"tagName":"main","align":"full","style":{"spacing":{"margin":{"top":"var:preset|spacing|90","bottom":"var:preset|spacing|90"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group alignfull" style="margin-top:var(--wp--preset--spacing--90);margin-bottom:var(--wp--preset--spacing--90)">
+	<!-- wp:post-featured-image {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|70"}}}} /-->
+
+	<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|70"}},"layout":{"type":"constrained"}} -->
+	<div class="wp-block-group">
+		<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"}} -->
+		<div class="wp-block-group">
+			<!-- wp:post-title {"level":1} /-->
+
+			<!-- wp:template-part {"slug":"post-meta"} /-->
+		</div>
+		<!-- /wp:group -->
+
+		<!-- wp:post-content /-->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"metadata":{"name":"Post terms"},"style":{"spacing":{"blockGap":"var:preset|spacing|50","margin":{"top":"var:preset|spacing|90"}}},"layout":{"type":"default"}} -->
+	<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--90)">
+		<!-- wp:post-terms {"term":"category","separator":", ","className":"is-style-hemingway-blocks-post-terms-category-icon","style":{"typography":{"fontWeight":"600"},"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"},":hover":{"color":{"text":"var:preset|color|accent-1"}}}}},"textColor":"contrast-3","fontSize":"small","fontFamily":"accent"} /-->
+
+		<!-- wp:post-terms {"term":"post_tag","separator":"  ","className":"is-style-hemingway-blocks-post-terms-styled-tags","fontFamily":"accent"} /-->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:pattern {"slug":"hemingway-blocks/hidden-post-navigation"} /-->
+
+	<!-- wp:pattern {"slug":"hemingway-blocks/hidden-comments"} /-->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","area":"footer"} /-->

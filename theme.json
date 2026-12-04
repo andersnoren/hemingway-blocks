@@ -1297,6 +1297,16 @@
 			"name": "page-no-title",
 			"postTypes": ["page"],
 			"title": "Page No Title"
+		},
+		{
+			"name": "page-no-sidebar",
+			"postTypes": ["page"],
+			"title": "Page No Sidebar"
+		},
+		{
+			"name": "single-no-sidebar",
+			"postTypes": ["post"],
+			"title": "Post No Sidebar"
 		}
 	]
 }
