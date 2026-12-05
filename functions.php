@@ -157,6 +157,31 @@ add_action( 'init', 'hemingway_blocks_icons' );
 
 
 /**
+ * Register pattern categories.
+ */
+if ( ! function_exists( 'hemingway_blocks_pattern_categories' ) ) :
+	/**
+	 * Register a category for the widget patterns: the sidebar and footer sections, which users can insert anywhere.
+	 *
+	 * @since Hemingway Blocks 1.0
+	 * @return void
+	 */
+	function hemingway_blocks_pattern_categories() {
+
+		register_block_pattern_category(
+			'hemingway-blocks-widgets',
+			array(
+				'label'       => _x( 'Widgets', 'Block pattern category', 'hemingway-blocks' ),
+				'description' => __( 'Sections from the sidebar and footer, like recent posts, recent comments and topics.', 'hemingway-blocks' ),
+			)
+		);
+	}
+endif;
+
+add_action( 'init', 'hemingway_blocks_pattern_categories' );
+
+
+/**
  * Enqueue block stylesheets.
  */
 if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :

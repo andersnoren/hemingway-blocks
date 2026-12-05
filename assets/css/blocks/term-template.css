@@ -18,6 +18,15 @@
 	padding-top: .5em;
 }
 
+/* No underline on the name until hover, whatever link colors the list sits in. */
+.is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a {
+	text-decoration: none;
+}
+
+.is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a:is( :hover, :focus-visible ) {
+	text-decoration: underline;
+}
+
 .is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a::after {
 	content: "";
 	inset: 0;
