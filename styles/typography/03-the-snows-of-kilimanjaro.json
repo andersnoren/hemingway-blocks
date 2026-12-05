@@ -54,24 +54,24 @@
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Source Serif 4 Text",
+							"fontFamily": "Source Sans 3",
 							"fontStyle": "normal",
 							"fontWeight": "200 900",
 							"src": [
-								"file:./assets/fonts/source-serif-4/source-serif-4-text.woff2"
+								"file:./assets/fonts/source-sans-3/source-sans-3.woff2"
 							]
 						},
 						{
-							"fontFamily": "Source Serif 4 Text",
+							"fontFamily": "Source Sans 3",
 							"fontStyle": "italic",
 							"fontWeight": "200 900",
 							"src": [
-								"file:./assets/fonts/source-serif-4/source-serif-4-text-italic.woff2"
+								"file:./assets/fonts/source-sans-3/source-sans-3-italic.woff2"
 							]
 						}
 					],
-					"fontFamily": "\"Source Serif 4 Text\", Georgia, \"Times New Roman\", serif",
-					"name": "Source Serif 4 Text",
+					"fontFamily": "\"Source Sans 3\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+					"name": "Source Sans 3",
 					"slug": "accent"
 				}
 			]
@@ -88,7 +88,7 @@
 		"elements": {
 			"heading": {
 				"typography": {
-					"fontWeight": "600"
+					"fontWeight": "500"
 				}
 			},
 			"h6": {
