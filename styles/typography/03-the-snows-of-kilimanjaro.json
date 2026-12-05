@@ -79,7 +79,7 @@
 		"custom": {
 			"typography": {
 				"letter-spacing": {
-					"uppercase": "0.1em"
+					"uppercase": "0.05em"
 				}
 			}
 		}
