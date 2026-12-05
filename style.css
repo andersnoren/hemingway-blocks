@@ -64,6 +64,11 @@ a:is( :hover, :focus-visible ),
 	font-weight: inherit;
 }
 
+/* Hide the comments link group in the post meta, with its separator, when comments are closed and the Comments Link block outputs nothing. */
+.hemingway-blocks-meta-comments:not(:has(.wp-block-post-comments-link)) {
+	display: none;
+}
+
 /* Arrow after the link to the top in the footer. */
 .hemingway-blocks-to-top a::after {
 	background-color: currentColor;
