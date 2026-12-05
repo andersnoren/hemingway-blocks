@@ -109,12 +109,16 @@
 	position: absolute;
 }
 
-/* Overlay: full width items with a border below each link, and nested levels indented, like classic Hemingway. */
+/*
+ * Overlay: full width, left aligned items with a border below each link, and nested levels indented, like classic
+ * Hemingway, also when the menu is centered on larger screens.
+ */
 
 .is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__responsive-container-content :is( .wp-block-navigation__container, .wp-block-page-list, .has-child .wp-block-navigation__submenu-container ) {
 	align-items: stretch;
 	gap: 0;
 	padding: 0;
+	text-align: start;
 	width: 100%;
 }
 
