@@ -8,7 +8,7 @@
 /* DESKTOP */
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item {
-	padding: 1.6em 0;
+	padding: 1.8em 0;
 }
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item + .wp-block-navigation-item::before {
