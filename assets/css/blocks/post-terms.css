@@ -37,7 +37,7 @@
 	border-radius: 0 2px 2px 0;
 	color: var( --wp--preset--color--base );
 	font-size: var( --wp--preset--font-size--xx-small );
-	font-weight: 700;
+	font-weight: inherit; /* From the block style, so style variations can change it. */
 	letter-spacing: var( --wp--custom--typography--letter-spacing--uppercase );
 	line-height: 1;
 	padding: .5em;

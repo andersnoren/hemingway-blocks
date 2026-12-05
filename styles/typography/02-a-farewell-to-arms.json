@@ -63,6 +63,20 @@
 	},
 	"styles": {
 		"blocks": {
+			"core/post-terms": {
+				"variations": {
+					"hemingway-blocks-post-terms-category-icon": {
+						"typography": {
+							"fontWeight": "500"
+						}
+					},
+					"hemingway-blocks-post-terms-styled-tags": {
+						"typography": {
+							"fontWeight": "500"
+						}
+					}
+				}
+			},
 			"core/term-count": {
 				"typography": {
 					"fontWeight": "500"
