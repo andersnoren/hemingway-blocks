@@ -1280,6 +1280,11 @@
 		},
 		{
 			"area": "uncategorized",
+			"name": "navigation-bar",
+			"title": "Navigation Bar"
+		},
+		{
+			"area": "uncategorized",
 			"name": "sidebar",
 			"title": "Sidebar"
 		},

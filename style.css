@@ -53,8 +53,8 @@ a:is( :hover, :focus-visible ),
 	padding-left: 1.5em;
 }
 
-/* A sticky block directly inside a template part, like the navigation bar in the header, sticks to the template part, which ends right below it. Pass the template part's children through to the page, so the block sticks to the page instead. */
-.wp-block-template-part:has(> .is-position-sticky) {
+/* A sticky block directly inside a template part, like the navigation bar, sticks to the template part, which ends right below it. Pass the template part's children through to the page, so the block sticks to the page instead. This covers the Navigation Bar part and the Header part that includes it. */
+.wp-block-template-part:has(> .is-position-sticky, > .wp-block-template-part > .is-position-sticky) {
 	display: contents;
 }
 
