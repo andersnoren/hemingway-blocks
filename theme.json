@@ -997,6 +997,13 @@
 				}
 			},
 			"core/term-count": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)",
+					"fontSize": "var(--wp--preset--font-size--x-small)",
+					"fontWeight": "600",
+					"lineHeight": "1.5",
+					"textAlign": "center"
+				},
 				"variations": {
 					"hemingway-blocks-term-count-pill": {
 						"border": {
@@ -1015,13 +1022,6 @@
 								"right": "0.5em",
 								"top": "0"
 							}
-						},
-						"typography": {
-							"fontFamily": "var(--wp--preset--font-family--accent)",
-							"fontSize": "var(--wp--preset--font-size--x-small)",
-							"fontWeight": "600",
-							"lineHeight": "1.5",
-							"textAlign": "center"
 						}
 					}
 				}
