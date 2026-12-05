@@ -28,7 +28,7 @@
 				},
 				{
 					"fluid": {
-						"min": "16px",
+						"min": "17px",
 						"max": "19px"
 					},
 					"name": "Medium",
