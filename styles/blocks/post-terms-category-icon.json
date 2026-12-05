@@ -10,6 +10,18 @@
 		"color": {
 			"text": "var(--wp--preset--color--contrast-3)"
 		},
+		"elements": {
+			"link": {
+				":hover": {
+					"color": {
+						"text": "var(--wp--preset--color--accent-1)"
+					}
+				},
+				"color": {
+					"text": "var(--wp--preset--color--contrast-3)"
+				}
+			}
+		},
 		"spacing": {
 			"padding": {
 				"left": "1.75em"
