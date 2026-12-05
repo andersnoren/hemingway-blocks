@@ -75,6 +75,22 @@
 					"slug": "accent"
 				}
 			]
+		},
+		"custom": {
+			"typography": {
+				"letter-spacing": {
+					"uppercase": "0.05em"
+				}
+			}
+		}
+	},
+	"styles": {
+		"elements": {
+			"h6": {
+				"typography": {
+					"fontWeight": "600"
+				}
+			}
 		}
 	}
 }
