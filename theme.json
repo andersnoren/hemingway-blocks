@@ -848,6 +848,11 @@
 					"textTransform": { "ref": "styles.elements.h6.typography.textTransform" }
 				}
 			},
+			"core/query-total": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--medium)"
+				}
+			},
 			"core/quote": {
 				"border": {
 					"radius": "var(--wp--preset--border-radius--medium)"
