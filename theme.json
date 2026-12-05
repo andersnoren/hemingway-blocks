@@ -1203,7 +1203,7 @@
 			}
 		},
 		"spacing": {
-			"blockGap": "1.2rem",
+			"blockGap": "1em",
 			"padding": {
 				"left": "var(--wp--preset--spacing--body-margin)",
 				"right": "var(--wp--preset--spacing--body-margin)"
