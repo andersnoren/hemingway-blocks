@@ -63,7 +63,7 @@ a:is( :hover, :focus-visible ),
 	line-height: 1.4;
 }
 
-:where(.has-x-large-font-size) {
+:where(.has-x-large-font-size, .has-xx-large-font-size) {
 	line-height: 1.3;
 }
 

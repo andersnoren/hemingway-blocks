@@ -237,28 +237,28 @@
 				{
 					"fluid": {
 						"min": "19px",
-						"max": "21px"
+						"max": "23px"
 					},
 					"name": "Large",
-					"size": "21px",
+					"size": "23px",
 					"slug": "large"
 				},
 				{
 					"fluid": {
-						"min": "21px",
-						"max": "24px"
+						"min": "22px",
+						"max": "27px"
 					},
 					"name": "Extra Large",
-					"size": "24.0px",
+					"size": "27px",
 					"slug": "x-large"
 				},
 				{
 					"fluid": {
-						"min": "24px",
+						"min": "26px",
 						"max": "32px"
 					},
 					"name": "Extra Extra Large",
-					"size": "32.0px",
+					"size": "32px",
 					"slug": "xx-large"
 				},
 				{
