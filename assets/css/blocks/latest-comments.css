@@ -1,7 +1,7 @@
-/* Avatar on the left of each comment, matching the latest posts thumbnails. */
+/* Avatar on the left of each comment, at the size of the latest posts thumbnails. Round, like the Avatar block. */
 
 .wp-block-latest-comments .wp-block-latest-comments__comment-avatar {
-	border-radius: var(--wp--preset--border-radius--small);
+	border-radius: 50%;
 	height: 3.125em;
 	width: 3.125em;
 }

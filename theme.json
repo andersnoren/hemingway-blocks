@@ -364,7 +364,7 @@
 			},
 			"core/avatar": {
 				"border": {
-					"radius": "var(--wp--preset--border-radius--small)"
+					"radius": "50%"
 				}
 			},
 			"core/button": {
