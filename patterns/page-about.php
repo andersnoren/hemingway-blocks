@@ -42,8 +42,8 @@
 	<p><?php echo esc_html_x( 'Describe the topics you cover and how often you publish, so new readers know what to expect. Link to a few posts you’re proud of, or to the categories they belong to.', 'About page pattern placeholder text', 'hemingway-blocks' ); ?></p>
 	<!-- /wp:paragraph -->
 
-	<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"var:preset|spacing|70"}}}} -->
-	<div class="wp-block-buttons" style="margin-top:var(--wp--preset--spacing--70)">
+	<!-- wp:buttons -->
+	<div class="wp-block-buttons">
 		<!-- wp:button -->
 		<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php echo esc_html_x( 'Read the Blog', 'About page pattern button', 'hemingway-blocks' ); ?></a></div>
 		<!-- /wp:button -->
