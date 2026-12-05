@@ -131,14 +131,6 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 				'label' => __( 'Separate each item with a line', 'hemingway-blocks' ),
 			)
 		);
-
-		register_block_style(
-			'core/post-template',
-			array(
-				'name'  => 'hemingway-blocks-clickable-posts',
-				'label' => __( 'Make each post clickable', 'hemingway-blocks' ),
-			)
-		);
 	}
 endif;
 

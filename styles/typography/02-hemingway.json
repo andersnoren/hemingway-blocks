@@ -111,6 +111,20 @@
 	},
 	"styles": {
 		"blocks": {
+			"core/latest-comments": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--body)"
+				}
+			},
+			"core/post-template": {
+				"variations": {
+					"hemingway-blocks-clickable-posts": {
+						"typography": {
+							"fontFamily": "var(--wp--preset--font-family--body)"
+						}
+					}
+				}
+			},
 			"core/post-terms": {
 				"variations": {
 					"hemingway-blocks-post-terms-category-icon": {
