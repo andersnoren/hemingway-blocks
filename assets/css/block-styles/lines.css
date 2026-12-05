@@ -1,16 +1,15 @@
 /*
- * BLOCK STYLES: Lines above and below (Query Pagination), Line below (Query Title)
+ * BLOCK STYLE: Line below (Query Title)
  *
- * 4px lines with rounded ends, like the Separator block. Leave room for them with padding on the block. Drawn with pseudo elements, since a border on a block can't have rounded ends without rounding the block's corners.
+ * A 4px line with rounded ends, like the Separator block. Leave room for it with padding on the block. Drawn with a pseudo element, since a border on a block can't have rounded ends without rounding the block's corners.
+ *
+ * The thin lines of the "Lines above and below" style (Query Pagination) are borders, set in theme.json.
  */
 
-.is-style-hemingway-blocks-lines-above-below,
 .is-style-hemingway-blocks-line-below {
 	position: relative;
 }
 
-.is-style-hemingway-blocks-lines-above-below::before,
-.is-style-hemingway-blocks-lines-above-below::after,
 .is-style-hemingway-blocks-line-below::after {
 	background-color: var( --wp--preset--color--contrast-5 );
 	border-radius: 2px;
@@ -21,11 +20,6 @@
 	right: 0;
 }
 
-.is-style-hemingway-blocks-lines-above-below::before {
-	top: 0;
-}
-
-.is-style-hemingway-blocks-lines-above-below::after,
 .is-style-hemingway-blocks-line-below::after {
 	bottom: 0;
 }

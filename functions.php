@@ -267,7 +267,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 
 		/* BLOCK STYLES */
 
-		foreach ( array( 'core/query-pagination', 'core/query-title' ) as $block_name_with_namespace ) {
+		foreach ( array( 'core/query-title' ) as $block_name_with_namespace ) {
 			wp_enqueue_block_style(
 				$block_name_with_namespace,
 				array(

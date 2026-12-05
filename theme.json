@@ -856,10 +856,22 @@
 				},
 				"variations": {
 					"hemingway-blocks-lines-above-below": {
+						"border": {
+							"bottom": {
+								"color": "var(--wp--preset--color--contrast-5)",
+								"style": "solid",
+								"width": "1px"
+							},
+							"top": {
+								"color": "var(--wp--preset--color--contrast-5)",
+								"style": "solid",
+								"width": "1px"
+							}
+						},
 						"spacing": {
 							"padding": {
-								"bottom": "calc(var(--wp--preset--spacing--40) + 4px)",
-								"top": "calc(var(--wp--preset--spacing--40) + 4px)"
+								"bottom": "var(--wp--preset--spacing--40)",
+								"top": "var(--wp--preset--spacing--40)"
 							}
 						}
 					}
