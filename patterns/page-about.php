@@ -2,7 +2,7 @@
 /**
  * Title: About page
  * Slug: hemingway-blocks/page-about
- * Description: An about page with the author’s avatar, an introduction, a few paragraphs and links to the blog and contact.
+ * Description: An about page with the author’s avatar, an introduction, a few paragraphs, links to the blog and contact, and social icons.
  * Categories: about
  * Keywords: about, author, bio, introduction
  * Block Types: core/post-content
@@ -53,6 +53,18 @@
 		<!-- /wp:button -->
 	</div>
 	<!-- /wp:buttons -->
+
+	<!-- wp:social-links {"iconColor":"contrast","className":"is-style-logos-only"} -->
+	<ul class="wp-block-social-links has-icon-color is-style-logos-only">
+		<!-- wp:social-link {"url":"","service":"mail"} /-->
+
+		<!-- wp:social-link {"url":"","service":"mastodon"} /-->
+
+		<!-- wp:social-link {"url":"","service":"bluesky"} /-->
+
+		<!-- wp:social-link {"url":"","service":"instagram"} /-->
+	</ul>
+	<!-- /wp:social-links -->
 
 </div>
 <!-- /wp:group -->
