@@ -102,7 +102,7 @@
 				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'By Year', 'Archives page heading', 'hemingway-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:archives {"showPostCounts":true,"type":"yearly","fontSize":"small"} /-->
+				<!-- wp:archives {"displayAsDropdown":true,"showLabel":false,"showPostCounts":true,"type":"yearly","fontSize":"small"} /-->
 			</div>
 			<!-- /wp:group -->
 		</div>
