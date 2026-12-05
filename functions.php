@@ -109,6 +109,14 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/post-featured-image',
+			array(
+				'name'  => 'hemingway-blocks-featured-image-placeholder',
+				'label' => __( 'Placeholder', 'hemingway-blocks' ),
+			)
+		);
+
+		register_block_style(
 			'core/post-template',
 			array(
 				'name'  => 'hemingway-blocks-posts-separated',
@@ -127,6 +135,68 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 endif;
 
 add_action( 'init', 'hemingway_blocks_block_styles' );
+
+
+/**
+ * Output a placeholder for featured images without an image.
+ */
+if ( ! function_exists( 'hemingway_blocks_featured_image_placeholder' ) ) :
+	/**
+	 * Wrap the render callback of the Post Featured Image block, so a block with the Placeholder block style outputs an
+	 * empty figure when the post has no featured image, instead of nothing. The figure keeps the block's aspect ratio,
+	 * width, height and border, and the block style's stylesheet gives it a background, so lists of posts stay aligned.
+	 *
+	 * @since Hemingway Blocks 1.0
+	 *
+	 * @param array  $args       The block type arguments.
+	 * @param string $block_type The block type name, including namespace.
+	 * @return array The filtered block type arguments.
+	 */
+	function hemingway_blocks_featured_image_placeholder( $args, $block_type ) {
+
+		if ( 'core/post-featured-image' !== $block_type || empty( $args['render_callback'] ) ) {
+			return $args;
+		}
+
+		$render_callback = $args['render_callback'];
+
+		$args['render_callback'] = static function ( $attributes, $content, $block ) use ( $render_callback ) {
+
+			$output = call_user_func( $render_callback, $attributes, $content, $block );
+
+			if ( $output || ! isset( $block->context['postId'] ) || ! str_contains( $attributes['className'] ?? '', 'is-style-hemingway-blocks-featured-image-placeholder' ) ) {
+				return $output;
+			}
+
+			$border = function_exists( 'get_block_core_post_featured_image_border_attributes' ) ? get_block_core_post_featured_image_border_attributes( $attributes ) : array();
+			$styles = array( $border['style'] ?? '' );
+
+			if ( ! empty( $attributes['aspectRatio'] ) && 'auto' !== $attributes['aspectRatio'] ) {
+				$styles[] = 'aspect-ratio:' . $attributes['aspectRatio'];
+			}
+
+			foreach ( array( 'width', 'height' ) as $dimension ) {
+				if ( ! empty( $attributes[ $dimension ] ) ) {
+					$styles[] = $dimension . ':' . $attributes[ $dimension ];
+				}
+			}
+
+			$wrapper_attributes = get_block_wrapper_attributes(
+				array(
+					'aria-hidden' => 'true',
+					'class'       => trim( 'is-placeholder ' . ( $border['class'] ?? '' ) ),
+					'style'       => safecss_filter_attr( implode( ';', array_filter( $styles ) ) ),
+				)
+			);
+
+			return "<figure {$wrapper_attributes}></figure>";
+		};
+
+		return $args;
+	}
+endif;
+
+add_filter( 'register_block_type_args', 'hemingway_blocks_featured_image_placeholder', 10, 2 );
 
 
 /**
@@ -225,6 +295,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/post-comments-form'   => 'post-comments-form',
 			'core/post-comments-link'   => 'post-comments-link',
 			'core/post-excerpt'         => 'post-excerpt',
+			'core/post-featured-image'  => 'post-featured-image',
 			'core/post-navigation-link' => 'post-navigation-link',
 			'core/post-template'        => 'post-template',
 			'core/post-terms'           => 'post-terms',
