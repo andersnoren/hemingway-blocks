@@ -62,6 +62,13 @@
 		}
 	},
 	"styles": {
+		"blocks": {
+			"core/term-count": {
+				"typography": {
+					"fontWeight": "500"
+				}
+			}
+		},
 		"elements": {
 			"heading": {
 				"typography": {
