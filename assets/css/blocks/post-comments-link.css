@@ -1,0 +1,18 @@
+/* BLOCK STYLE: Icon and Count */
+
+/* Push the block to the end of a row, like the post meta. */
+.wp-block-post-comments-link.is-style-hemingway-blocks-comments-link-count {
+	margin-inline-start: auto;
+}
+
+/* Inside the link, so it follows the link color. Centered on the cap height. */
+.is-style-hemingway-blocks-comments-link-count a::before {
+	background-color: currentColor;
+	content: "";
+	display: inline-block;
+	height: 1em;
+	margin-inline-end: .5em;
+	mask: url(../../icons/comment.svg) center / contain no-repeat;
+	vertical-align: calc((1cap - 1em) / 2);
+	width: 1em;
+}

@@ -109,6 +109,14 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/post-comments-link',
+			array(
+				'name'  => 'hemingway-blocks-comments-link-count',
+				'label' => __( 'Icon and count', 'hemingway-blocks' ),
+			)
+		);
+
+		register_block_style(
 			'core/post-navigation-link',
 			array(
 				'name'  => 'hemingway-blocks-post-navigation-link',
@@ -176,6 +184,7 @@ if ( ! function_exists( 'hemingway_blocks_icons' ) ) :
 			'arrow-left'  => __( 'Arrow left', 'hemingway-blocks' ),
 			'arrow-right' => __( 'Arrow right', 'hemingway-blocks' ),
 			'arrow-up'    => __( 'Arrow up', 'hemingway-blocks' ),
+			'comment'     => __( 'Comment', 'hemingway-blocks' ),
 			'folder'      => __( 'Folder', 'hemingway-blocks' ),
 			'slash'       => __( 'Slash', 'hemingway-blocks' ),
 		);
@@ -219,6 +228,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/latest-comments'      => 'latest-comments',
 			'core/navigation'           => 'navigation',
 			'core/post-comments-form'   => 'post-comments-form',
+			'core/post-comments-link'   => 'post-comments-link',
 			'core/post-navigation-link' => 'post-navigation-link',
 			'core/post-template'        => 'post-template',
 			'core/post-terms'           => 'post-terms',
@@ -423,3 +433,40 @@ function hemingway_blocks_comment_form_title( $defaults ) {
 	return $defaults;
 }
 add_filter( 'comment_form_defaults', 'hemingway_blocks_comment_form_title' );
+
+
+/**
+ * Show only the number in the Comments Link block with the "Icon and count" style.
+ *
+ * The block's own text, like "2 comments on Post title", moves into screen reader text, so screen readers still hear
+ * the full link text. The icon is drawn by the block style's stylesheet.
+ *
+ * @since Hemingway Blocks 1.0
+ *
+ * @param string   $block_content The block content.
+ * @param array    $block         The full block, including name and attributes.
+ * @param WP_Block $instance      The block instance.
+ * @return string The filtered block content.
+ */
+function hemingway_blocks_comments_link_count( $block_content, $block, $instance ) {
+
+	if ( '' === $block_content || empty( $block['attrs']['className'] ) || ! str_contains( $block['attrs']['className'], 'is-style-hemingway-blocks-comments-link-count' ) ) {
+		return $block_content;
+	}
+
+	if ( empty( $instance->context['postId'] ) ) {
+		return $block_content;
+	}
+
+	$count = number_format_i18n( get_comments_number( $instance->context['postId'] ) );
+
+	return preg_replace_callback(
+		'/(<a\b[^>]*>)(.*?)(<\/a>)/s',
+		function ( $matches ) use ( $count ) {
+			return $matches[1] . '<span aria-hidden="true">' . esc_html( $count ) . '</span><span class="screen-reader-text">' . esc_html( wp_strip_all_tags( $matches[2] ) ) . '</span>' . $matches[3];
+		},
+		$block_content,
+		1
+	);
+}
+add_filter( 'render_block_core/post-comments-link', 'hemingway_blocks_comments_link_count', 10, 3 );
