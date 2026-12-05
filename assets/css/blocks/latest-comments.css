@@ -6,9 +6,22 @@
 	width: 3.125em;
 }
 
+/* The text sits in a column next to the avatar, centered vertically when it's shorter than the avatar. */
+.wp-block-latest-comments.has-avatars .wp-block-latest-comments__comment {
+	align-items: center;
+	column-gap: .75em;
+	display: grid;
+	grid-template-columns: 3.125em minmax(0, 1fr);
+}
+
+.wp-block-latest-comments.has-avatars .wp-block-latest-comments__comment-avatar {
+	align-self: start;
+	margin: 0;
+}
+
 .wp-block-latest-comments.has-avatars .wp-block-latest-comments__comment .wp-block-latest-comments__comment-meta,
 .wp-block-latest-comments.has-avatars .wp-block-latest-comments__comment .wp-block-latest-comments__comment-excerpt {
-	margin-left: calc( 3.125em + .75em );
+	margin-left: 0;
 }
 
 .wp-block-latest-comments__comment + .wp-block-latest-comments__comment {
@@ -17,10 +30,6 @@
 
 .wp-block-latest-comments .wp-block-latest-comments__comment {
 	margin-bottom: 0;
-}
-
-.has-avatars .wp-block-latest-comments__comment article {
-	min-height: 3.125em;
 }
 
 :where(.wp-block-latest-comments:not([style*=line-height] .wp-block-latest-comments__comment-excerpt p)) {
