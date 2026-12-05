@@ -21,7 +21,7 @@ Hemingway Blocks is built to meet the WordPress.org accessibility-ready requirem
 * Skip link: A “Skip to content” link is the first focusable element on every page, and moves focus to the main content.
 * Keyboard navigation: Menus, submenus, the mobile menu and all forms work with a keyboard. Links, buttons and form fields show a visible focus indicator.
 * Headings: The site title is the main heading on the front page and the blog page. On other pages, the post or page title is the main heading, and the headings below it follow in order.
-* Landmarks: Every page has header, navigation, main content and footer landmarks.
+* Landmarks: Every page has header, navigation, main content and footer landmarks. The sidebar is marked as complementary content.
 * Color contrast: Text has a contrast ratio of at least 4.5:1 against its background in the default colors and in all five color schemes. Link underlines, form field borders and focus indicators have at least 3:1.
 * Links: Links in text are underlined, so they don’t rely on color alone.
 * Forms: Form fields have visible labels.
