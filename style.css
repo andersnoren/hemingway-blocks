@@ -82,6 +82,23 @@ a:is( :hover, :focus-visible ),
 }
 
 /*
+ * Lines
+ */
+
+/*
+ * Thin lines in menus and lists take a palette color from the background they sit on: contrast-5 on the base color,
+ * like the separators, and contrast-2 on the contrast color, like the dark navigation bar and footer. On other
+ * backgrounds, they fall back to a mix of the text color.
+ */
+:where(.has-base-background-color) {
+	--hemingway-blocks-line-color: var(--wp--preset--color--contrast-5);
+}
+
+:where(.has-contrast-background-color) {
+	--hemingway-blocks-line-color: var(--wp--preset--color--contrast-2);
+}
+
+/*
  * Focus
  */
 

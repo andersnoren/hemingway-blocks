@@ -5,20 +5,6 @@
  * Top level items sit directly in the menu container (ul on the front end, div in the editor), or in a Page List block in it.
  */
 
-/*
- * Lines in the menu (the sub menu border, the lines between sub menu items and the lines in the mobile menu) take a
- * palette color from the background they sit on: contrast-5 on the base color, like the separators, and contrast-2
- * on the contrast color, like the dark navigation bar. On other backgrounds, they're a mix of the text color.
- */
-
-:where(.has-base-background-color) {
-	--hemingway-blocks-menu-line: var(--wp--preset--color--contrast-5);
-}
-
-:where(.has-contrast-background-color) {
-	--hemingway-blocks-menu-line: var(--wp--preset--color--contrast-2);
-}
-
 /* DESKTOP */
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item {
@@ -63,7 +49,7 @@
 /* Sub menus */
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container {
-	border: 1px solid var( --hemingway-blocks-menu-line, color-mix( in srgb, currentColor 25%, transparent ) );
+	border: 1px solid var( --hemingway-blocks-line-color, color-mix( in srgb, currentColor 25%, transparent ) );
 	left: var(--wp--preset--spacing--40);
 }
 
@@ -105,7 +91,7 @@
 }
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item + .wp-block-navigation-item > .wp-block-navigation-item__content {
-	border-top: 1px solid var( --hemingway-blocks-menu-line, color-mix( in srgb, currentColor 25%, transparent ) );
+	border-top: 1px solid var( --hemingway-blocks-line-color, color-mix( in srgb, currentColor 25%, transparent ) );
 }
 
 /* MOBILE */
@@ -140,7 +126,7 @@
 }
 
 .is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item > .wp-block-navigation-item__content {
-	border-bottom: 1px solid var( --hemingway-blocks-menu-line, color-mix( in srgb, currentColor 25%, transparent ) );
+	border-bottom: 1px solid var( --hemingway-blocks-line-color, color-mix( in srgb, currentColor 25%, transparent ) );
 	display: block;
 	padding: var(--wp--preset--spacing--40) 0 var(--wp--preset--spacing--40) var(--hemingway-blocks-menu-indent, 0px);
 }
