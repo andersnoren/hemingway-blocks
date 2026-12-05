@@ -24,7 +24,7 @@ body {
 	margin-block-start: 0;
 }
 
-a {
+* {
 	text-decoration-thickness: max( 1px, 0.0333em ) !important;
 	text-underline-offset: min( 8px, .25em );
 }
