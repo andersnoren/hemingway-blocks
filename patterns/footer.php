@@ -114,11 +114,11 @@
 
 		<!-- wp:group {"style":{"spacing":{"blockGap":"0.4em"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 		<div class="wp-block-group">
-			<!-- wp:paragraph -->
+			<!-- wp:paragraph {"metadata":{"blockVisibility":{"viewport":{"mobile":false}}}} -->
 			<p><?php /* translators: %s: Link to the theme author's website. */ printf( esc_html__( 'Theme by %s', 'hemingway-blocks' ), '<a href="https://andersnoren.se">Anders Norén</a>' ); ?></p>
 			<!-- /wp:paragraph -->
 
-			<!-- wp:icon {"icon":"hemingway-blocks/slash","textColor":"contrast-2","style":{"dimensions":{"width":"0.5em"}}} /-->
+			<!-- wp:icon {"icon":"hemingway-blocks/slash","textColor":"contrast-2","style":{"dimensions":{"width":"0.5em"}},"metadata":{"blockVisibility":{"viewport":{"mobile":false}}}} /-->
 
 			<!-- wp:paragraph {"className":"hemingway-blocks-to-top"} -->
 			<p class="hemingway-blocks-to-top"><a href="#" title="<?php echo esc_attr__( 'To the top', 'hemingway-blocks' ); ?>"><?php echo esc_html__( 'Up', 'hemingway-blocks' ); ?></a></p>
