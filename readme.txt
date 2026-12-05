@@ -85,7 +85,7 @@ Literata font (instanced at the 12pt optical size)
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Literata
 
-Newsreader font
+Newsreader font (instanced at the 18pt optical size)
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Newsreader
 
