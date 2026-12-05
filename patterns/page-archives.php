@@ -42,6 +42,38 @@
 	<div class="wp-block-columns">
 		<!-- wp:column -->
 		<div class="wp-block-column">
+			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by year', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+			<div class="wp-block-group">
+				<!-- wp:heading {"fontSize":"heading-6"} -->
+				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'By Year', 'Archives page heading', 'hemingway-blocks' ); ?></h2>
+				<!-- /wp:heading -->
+
+				<!-- wp:archives {"displayAsDropdown":true,"showLabel":false,"showPostCounts":true,"type":"yearly","fontSize":"small"} /-->
+			</div>
+			<!-- /wp:group -->
+		</div>
+		<!-- /wp:column -->
+
+		<!-- wp:column -->
+		<div class="wp-block-column">
+			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by month', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+			<div class="wp-block-group">
+				<!-- wp:heading {"fontSize":"heading-6"} -->
+				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'By Month', 'Archives page heading', 'hemingway-blocks' ); ?></h2>
+				<!-- /wp:heading -->
+
+				<!-- wp:archives {"displayAsDropdown":true,"showLabel":false,"showPostCounts":true,"fontSize":"small"} /-->
+			</div>
+			<!-- /wp:group -->
+		</div>
+		<!-- /wp:column -->
+	</div>
+	<!-- /wp:columns -->
+
+	<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|80","left":"var:preset|spacing|70"}}}} -->
+	<div class="wp-block-columns">
+		<!-- wp:column -->
+		<div class="wp-block-column">
 			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Categories', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
 				<!-- wp:heading {"fontSize":"heading-6"} -->
@@ -85,38 +117,6 @@
 					<!-- /wp:term-template -->
 				</div>
 				<!-- /wp:terms-query -->
-			</div>
-			<!-- /wp:group -->
-		</div>
-		<!-- /wp:column -->
-	</div>
-	<!-- /wp:columns -->
-
-	<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|80","left":"var:preset|spacing|70"}}}} -->
-	<div class="wp-block-columns">
-		<!-- wp:column -->
-		<div class="wp-block-column">
-			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by year', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
-			<div class="wp-block-group">
-				<!-- wp:heading {"fontSize":"heading-6"} -->
-				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'By Year', 'Archives page heading', 'hemingway-blocks' ); ?></h2>
-				<!-- /wp:heading -->
-
-				<!-- wp:archives {"displayAsDropdown":true,"showLabel":false,"showPostCounts":true,"type":"yearly","fontSize":"small"} /-->
-			</div>
-			<!-- /wp:group -->
-		</div>
-		<!-- /wp:column -->
-
-		<!-- wp:column -->
-		<div class="wp-block-column">
-			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by month', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
-			<div class="wp-block-group">
-				<!-- wp:heading {"fontSize":"heading-6"} -->
-				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'By Month', 'Archives page heading', 'hemingway-blocks' ); ?></h2>
-				<!-- /wp:heading -->
-
-				<!-- wp:archives {"displayAsDropdown":true,"showLabel":false,"showPostCounts":true,"fontSize":"small"} /-->
 			</div>
 			<!-- /wp:group -->
 		</div>
