@@ -69,14 +69,6 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/term-template',
-			array(
-				'name'  => 'hemingway-blocks-terms-separated-clickable',
-				'label' => __( 'Separated, clickable items', 'hemingway-blocks' ),
-			)
-		);
-
-		register_block_style(
 			'core/navigation',
 			array(
 				'name'  => 'hemingway-blocks-navigation-slash-separator',

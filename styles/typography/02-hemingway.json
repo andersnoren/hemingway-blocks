@@ -143,6 +143,15 @@
 				"typography": {
 					"fontWeight": "600"
 				}
+			},
+			"core/term-template": {
+				"variations": {
+					"hemingway-blocks-terms-separated-clickable": {
+						"typography": {
+							"fontFamily": "var(--wp--preset--font-family--body)"
+						}
+					}
+				}
 			}
 		},
 		"elements": {
