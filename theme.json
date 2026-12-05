@@ -749,7 +749,9 @@
 					}
 				},
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--accent)"
+					"fontFamily": "var(--wp--preset--font-family--heading)",
+					"fontSize": "var(--wp--preset--font-size--medium)",
+					"fontWeight": { "ref": "styles.elements.heading.typography.fontWeight" }
 				}
 			},
 			"core/post-terms": {
