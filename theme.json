@@ -350,7 +350,11 @@
 				}
 			]
 		},
-		"useRootPaddingAwareAlignments": true
+		"useRootPaddingAwareAlignments": true,
+		"viewport": {
+			"mobile": "599px",
+			"tablet": "782px"
+		}
 	},
 	"styles": {
 		"blocks": {
