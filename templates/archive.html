@@ -1,10 +1,12 @@
 <!-- wp:template-part {"slug":"header","tagName":"header","area":"header"} /-->
 
-<!-- wp:group {"tagName":"main","align":"full","style":{"spacing":{"margin":{"top":"var:preset|spacing|90","bottom":"var:preset|spacing|90"}}},"layout":{"type":"constrained"}} -->
-<main class="wp-block-group alignfull" style="margin-top:var(--wp--preset--spacing--90);margin-bottom:var(--wp--preset--spacing--90)">
+<!-- wp:group {"align":"full","style":{"spacing":{"margin":{"top":"var:preset|spacing|90","bottom":"var:preset|spacing|90"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:var(--wp--preset--spacing--90);margin-bottom:var(--wp--preset--spacing--90)">
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|90","left":"7.5%"}}}} -->
-	<div class="wp-block-columns alignwide"><!-- wp:column {"width":"","style":{"spacing":{"blockGap":"var:preset|spacing|90"}}} -->
+	<div class="wp-block-columns alignwide"><!-- wp:column {"width":""} -->
 		<div class="wp-block-column">
+			<!-- wp:group {"tagName":"main","style":{"spacing":{"blockGap":"var:preset|spacing|90"}}} -->
+			<main class="wp-block-group">
 			<!-- wp:group {"metadata":{"name":"Archive header"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
 			<div class="wp-block-group">
 				<!-- wp:query-title {"type":"archive","className":"is-style-hemingway-blocks-line-below","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"bottom":"calc(0.4em + 4px)"}}},"fontSize":"heading-6","fontFamily":"accent"} /-->
@@ -14,6 +16,8 @@
 			<!-- /wp:group -->
 
 			<!-- wp:pattern {"slug":"hemingway-blocks/hidden-query-loop"} /-->
+			</main>
+			<!-- /wp:group -->
 		</div>
 		<!-- /wp:column -->
 
@@ -23,7 +27,7 @@
 		<!-- /wp:column -->
 	</div>
 	<!-- /wp:columns -->
-</main>
+</div>
 <!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"footer","tagName":"footer","area":"footer"} /-->
