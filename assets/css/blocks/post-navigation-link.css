@@ -13,7 +13,7 @@
 	flex: 1 1 0;
 }
 
-/* The link colors are set in theme.json. */
+/* The link colors are set in styles/blocks/post-navigation-link.json. */
 .is-style-hemingway-blocks-post-navigation-link > a {
 	display: block;
 }

@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Pill",
+	"slug": "hemingway-blocks-term-count-pill",
+	"blockTypes": [
+		"core/term-count"
+	],
+	"styles": {
+		"border": {
+			"radius": "var(--wp--preset--border-radius--large)"
+		},
+		"color": {
+			"background": "color-mix(in srgb, currentColor 15%, transparent)"
+		},
+		"dimensions": {
+			"minWidth": "2em"
+		},
+		"spacing": {
+			"padding": {
+				"bottom": "0",
+				"left": "0.5em",
+				"right": "0.5em",
+				"top": "0"
+			}
+		}
+	}
+}

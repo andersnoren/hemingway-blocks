@@ -69,14 +69,6 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/query-pagination',
-			array(
-				'name'  => 'hemingway-blocks-lines-above-below',
-				'label' => __( 'Lines above and below', 'hemingway-blocks' ),
-			)
-		);
-
-		register_block_style(
 			'core/query-title',
 			array(
 				'name'  => 'hemingway-blocks-line-below',
@@ -93,14 +85,6 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/term-count',
-			array(
-				'name'  => 'hemingway-blocks-term-count-pill',
-				'label' => __( 'Pill', 'hemingway-blocks' ),
-			)
-		);
-
-		register_block_style(
 			'core/navigation',
 			array(
 				'name'  => 'hemingway-blocks-navigation-slash-separator',
@@ -113,14 +97,6 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 			array(
 				'name'  => 'hemingway-blocks-comments-link-count',
 				'label' => __( 'Icon and count', 'hemingway-blocks' ),
-			)
-		);
-
-		register_block_style(
-			'core/post-navigation-link',
-			array(
-				'name'  => 'hemingway-blocks-post-navigation-link',
-				'label' => __( 'Hemingway style', 'hemingway-blocks' ),
 			)
 		);
 
