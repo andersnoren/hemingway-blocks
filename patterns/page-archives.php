@@ -29,7 +29,7 @@
 				<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--contrast-5);border-bottom-style:solid;border-bottom-width:1px;padding-bottom:0.5em">
 					<!-- wp:post-title {"level":0,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}},"typography":{"lineHeight":"1.5"}},"fontSize":"small","fontFamily":"body"} /-->
 
-					<!-- wp:post-date {"style":{"typography":{"lineHeight":"1.5"},"layout":{"selfStretch":"fit","flexSize":null}},"textColor":"contrast-3","fontSize":"x-small"} /-->
+					<!-- wp:post-date {"style":{"typography":{"lineHeight":"1.5","textAlign":"right"},"layout":{"selfStretch":"fixedNoShrink","flexSize":"max-content"}},"textColor":"contrast-3","fontSize":"x-small"} /-->
 				</div>
 				<!-- /wp:group -->
 			<!-- /wp:post-template -->
