@@ -1131,6 +1131,9 @@
 					"background": "var(--wp--preset--color--base)",
 					"text": "inherit"
 				},
+				"dimensions": {
+					"width": "100%"
+				},
 				"spacing": {
 					"margin": {
 						"bottom": "0",
