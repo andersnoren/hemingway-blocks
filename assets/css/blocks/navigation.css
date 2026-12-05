@@ -48,8 +48,9 @@
 
 /* Sub menus */
 
+/* The border and the lines between items are a mix of the menu's text color, so they adapt to a dark or a light menu. */
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container {
-	border: none;
+	border: 1px solid color-mix( in srgb, currentColor 25%, transparent );
 	left: var(--wp--preset--spacing--40);
 }
 
@@ -91,7 +92,7 @@
 }
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item + .wp-block-navigation-item > .wp-block-navigation-item__content {
-	border-top: 1px solid var(--wp--preset--color--contrast-2);
+	border-top: 1px solid color-mix( in srgb, currentColor 25%, transparent );
 }
 
 /* MOBILE */
@@ -122,7 +123,7 @@
 }
 
 .is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item > .wp-block-navigation-item__content {
-	border-bottom: 1px solid var(--wp--preset--color--contrast-2);
+	border-bottom: 1px solid color-mix( in srgb, currentColor 25%, transparent );
 	display: block;
 	padding: var(--wp--preset--spacing--40) 0 var(--wp--preset--spacing--40) var(--hemingway-blocks-menu-indent, 0px);
 }
