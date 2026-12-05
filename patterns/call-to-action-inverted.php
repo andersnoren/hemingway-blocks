@@ -1,10 +1,10 @@
 <?php
 /**
- * Title: Call to action, dark
- * Slug: hemingway-blocks/call-to-action-dark
- * Description: A dark section with a heading, a short text and buttons, in the colors of the footer.
+ * Title: Call to action, inverted
+ * Slug: hemingway-blocks/call-to-action-inverted
+ * Description: A section in the inverted colors of the footer (the text color as background), with a heading, a short text and buttons.
  * Categories: call-to-action
- * Keywords: call to action, cta, subscribe, newsletter, dark, banner
+ * Keywords: call to action, cta, subscribe, newsletter, inverted, dark, banner
  * Viewport Width: 1200
  *
  * @package Hemingway_Blocks

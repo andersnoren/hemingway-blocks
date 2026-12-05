@@ -1,10 +1,10 @@
 <?php
 /**
- * Title: Call to action, light
- * Slug: hemingway-blocks/call-to-action-light
- * Description: A light section with a heading, a short text and buttons.
+ * Title: Call to action
+ * Slug: hemingway-blocks/call-to-action
+ * Description: A section on the secondary background color, with a heading, a short text and buttons.
  * Categories: call-to-action
- * Keywords: call to action, cta, subscribe, newsletter, light, banner
+ * Keywords: call to action, cta, subscribe, newsletter, banner
  * Viewport Width: 1200
  *
  * @package Hemingway_Blocks
