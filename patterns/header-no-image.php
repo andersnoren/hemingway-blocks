@@ -1,7 +1,7 @@
 <?php
 /**
- * Title: Minimal header
- * Slug: hemingway-blocks/header-minimal
+ * Title: Header without image
+ * Slug: hemingway-blocks/header-no-image
  * Categories: header
  * Block Types: core/template-part/header
  * Description: The site title and tagline centered on a dark background, fading out on scroll like the classic header, with the navigation bar below.
