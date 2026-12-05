@@ -25,7 +25,7 @@
 .wp-block-post-terms.is-style-hemingway-blocks-post-terms-styled-tags {
 	display: flex;
 	flex-wrap: wrap;
-	gap: .625em 2.25em;
+	gap: .625em 1.625em;
 }
 
 .is-style-hemingway-blocks-post-terms-styled-tags .wp-block-post-terms__separator {
