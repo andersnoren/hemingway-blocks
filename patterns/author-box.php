@@ -21,7 +21,7 @@
 		<p class="has-contrast-3-color has-text-color has-heading-6-font-size"><?php echo esc_html_x( 'Written by', 'Author box label', 'hemingway-blocks' ); ?></p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:post-author-name {"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}}},"fontSize":"large","fontFamily":"heading"} /-->
+		<!-- wp:post-author-name {"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}}},"fontSize":"heading-5"} /-->
 
 		<!-- wp:post-author-biography {"fontSize":"small"} /-->
 	</div>
