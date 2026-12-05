@@ -1,6 +1,53 @@
-/* Outline buttons without custom colors look like the default solid button on hover and focus. */
-.wp-block-button.is-style-outline > .wp-block-button__link:not(.has-text-color):not(.has-background):is(:hover, :focus-visible) {
-	background-color: var(--wp--preset--color--contrast);
-	border-color: var(--wp--preset--color--contrast);
-	color: var(--wp--preset--color--base);
+/*
+ * What a button sits on. A block with a background color from the palette passes that color down as the text color an
+ * outline button gets on hover, when it fills with its own color. Any other background (a custom color, a gradient, an
+ * image, a cover) is unknown, so outline buttons there don't fill. A button's own background is not a surface.
+ */
+:root {
+	--hemingway-blocks-outline-hover-fill: currentColor;
+	--hemingway-blocks-outline-hover-text: var(--wp--preset--color--base);
+}
+
+:is( .has-background, .wp-block-cover ):not( .wp-block-button__link ) {
+	--hemingway-blocks-outline-hover-fill: transparent;
+	--hemingway-blocks-outline-hover-text: currentColor;
+}
+
+.has-base-background-color:not( .wp-block-button__link ) { --hemingway-blocks-outline-hover-fill: currentColor; --hemingway-blocks-outline-hover-text: var(--wp--preset--color--base); }
+.has-base-2-background-color:not( .wp-block-button__link ) { --hemingway-blocks-outline-hover-fill: currentColor; --hemingway-blocks-outline-hover-text: var(--wp--preset--color--base-2); }
+.has-contrast-background-color:not( .wp-block-button__link ) { --hemingway-blocks-outline-hover-fill: currentColor; --hemingway-blocks-outline-hover-text: var(--wp--preset--color--contrast); }
+.has-contrast-2-background-color:not( .wp-block-button__link ) { --hemingway-blocks-outline-hover-fill: currentColor; --hemingway-blocks-outline-hover-text: var(--wp--preset--color--contrast-2); }
+.has-contrast-3-background-color:not( .wp-block-button__link ) { --hemingway-blocks-outline-hover-fill: currentColor; --hemingway-blocks-outline-hover-text: var(--wp--preset--color--contrast-3); }
+.has-contrast-4-background-color:not( .wp-block-button__link ) { --hemingway-blocks-outline-hover-fill: currentColor; --hemingway-blocks-outline-hover-text: var(--wp--preset--color--contrast-4); }
+.has-contrast-5-background-color:not( .wp-block-button__link ) { --hemingway-blocks-outline-hover-fill: currentColor; --hemingway-blocks-outline-hover-text: var(--wp--preset--color--contrast-5); }
+.has-accent-1-background-color:not( .wp-block-button__link ) { --hemingway-blocks-outline-hover-fill: currentColor; --hemingway-blocks-outline-hover-text: var(--wp--preset--color--accent-1); }
+.has-accent-2-background-color:not( .wp-block-button__link ) { --hemingway-blocks-outline-hover-fill: currentColor; --hemingway-blocks-outline-hover-text: var(--wp--preset--color--accent-2); }
+
+/*
+ * Outline buttons fill with their own color (their text and border color) on hover and keyboard focus, and the text
+ * takes the color of the background they sit on. A button readable on its background is then just as readable filled.
+ * The text color itself doesn't change, so the fill and border keep following currentColor; only what the text is
+ * painted with does.
+ */
+.wp-block-button.is-style-outline > .wp-block-button__link:not( .has-background ):is( :hover, :focus-visible ) {
+	background-color: var(--hemingway-blocks-outline-hover-fill);
+	-webkit-text-fill-color: var(--hemingway-blocks-outline-hover-text);
+}
+
+/*
+ * Solid buttons with a palette background don't change on hover, since the palette's background classes are
+ * !important. These pairs do, where the text stays readable in every color scheme (5:1 or more):
+ * Contrast goes to Accent 1, like the default button, and Accent 1 goes to Contrast, both with Base text (or none set).
+ * Base and Base 2 go to Contrast 5, with Contrast or Contrast 2 text.
+ */
+.wp-block-button:not( .is-style-outline ) > .wp-block-button__link.has-contrast-background-color:is( :not( .has-text-color ), .has-base-color ):is( :hover, :focus-visible ) {
+	background-color: var(--wp--preset--color--accent-1) !important;
+}
+
+.wp-block-button:not( .is-style-outline ) > .wp-block-button__link.has-accent-1-background-color:is( :not( .has-text-color ), .has-base-color ):is( :hover, :focus-visible ) {
+	background-color: var(--wp--preset--color--contrast) !important;
+}
+
+.wp-block-button:not( .is-style-outline ) > .wp-block-button__link:is( .has-base-background-color, .has-base-2-background-color ):is( .has-contrast-color, .has-contrast-2-color ):is( :hover, :focus-visible ) {
+	background-color: var(--wp--preset--color--contrast-5) !important;
 }
