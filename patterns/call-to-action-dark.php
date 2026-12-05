@@ -21,8 +21,8 @@
 	<p><?php echo esc_html_x( 'Get new posts in your inbox as soon as they’re published, or follow along in your feed reader. No spam, and you can unsubscribe at any time.', 'Call to action pattern placeholder text', 'hemingway-blocks' ); ?></p>
 	<!-- /wp:paragraph -->
 
-	<!-- wp:buttons -->
-	<div class="wp-block-buttons">
+	<!-- wp:buttons {"style":{"spacing":{"blockGap":{"left":"0.75em","top":"0.75em"}}},"fontSize":"small"} -->
+	<div class="wp-block-buttons has-custom-font-size has-small-font-size">
 		<!-- wp:button {"backgroundColor":"base","textColor":"contrast"} -->
 		<div class="wp-block-button"><a class="wp-block-button__link has-contrast-color has-base-background-color has-text-color has-background wp-element-button" href="#"><?php echo esc_html_x( 'Subscribe', 'Call to action pattern button', 'hemingway-blocks' ); ?></a></div>
 		<!-- /wp:button -->
