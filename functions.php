@@ -45,14 +45,6 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 	function hemingway_blocks_block_styles() {
 
 		register_block_style(
-			'core/comment-template',
-			array(
-				'name'  => 'hemingway-blocks-comments-separated',
-				'label' => __( 'Separate each comment with a border', 'hemingway-blocks' ),
-			)
-		);
-
-		register_block_style(
 			'core/cover',
 			array(
 				'name'  => 'hemingway-blocks-cover-parallax',

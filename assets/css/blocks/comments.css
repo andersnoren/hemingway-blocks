@@ -29,10 +29,7 @@
  * which passes it on to the reply lists inside it. The :not() leaves lists in the comment text alone, and the :where() around it keeps the specificity low.
  */
 
-/* No space after the last comment: its bottom margin collapses through the list, and this cancels it out at any reply depth. */
-.is-style-hemingway-blocks-comments-separated {
-	margin-bottom: calc( -1 * var(--wp--preset--spacing--60) );
-}
+/* No space after the last comment: its bottom margin collapses through the list, and a negative bottom margin on the list in styles/blocks/comments-separated.json cancels it out at any reply depth. */
 
 .is-style-hemingway-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) {
 	--hemingway-blocks-comment-parent-indent: var(--hemingway-blocks-comment-indent, 0px);

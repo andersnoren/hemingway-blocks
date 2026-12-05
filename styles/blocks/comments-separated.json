@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Separate each comment with a border",
+	"slug": "hemingway-blocks-comments-separated",
+	"blockTypes": [
+		"core/comment-template"
+	],
+	"styles": {
+		"spacing": {
+			"margin": {
+				"bottom": "calc( -1 * var(--wp--preset--spacing--60) )"
+			}
+		}
+	}
+}
