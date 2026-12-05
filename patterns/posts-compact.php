@@ -60,7 +60,7 @@
 		<!-- /wp:group -->
 	<!-- /wp:post-template -->
 
-	<!-- wp:query-pagination {"className":"is-style-hemingway-blocks-lines-above-below","style":{"spacing":{"margin":{"top":"var:preset|spacing|80"}}},"fontFamily":"accent","layout":{"type":"flex","justifyContent":"space-between"}} -->
+	<!-- wp:query-pagination {"className":"is-style-hemingway-blocks-lines-above-below","style":{"spacing":{"margin":{"top":"var:preset|spacing|90"}}},"fontFamily":"accent","layout":{"type":"flex","justifyContent":"space-between"}} -->
 		<!-- wp:query-pagination-previous /-->
 
 		<!-- wp:query-pagination-next /-->
