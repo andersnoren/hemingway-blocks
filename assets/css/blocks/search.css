@@ -182,7 +182,8 @@
 	position: absolute;
 }
 
+/* Keeps its color on hover, like the menu button, so it works on dark and light bars. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button:is( :hover, :focus-visible ) {
 	background-color: transparent;
-	color: var( --wp--preset--color--base );
+	color: inherit;
 }
