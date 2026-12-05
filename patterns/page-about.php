@@ -34,6 +34,18 @@
 	<p><?php echo esc_html_x( 'Keep it short and personal. A few honest sentences say more than a long list of accomplishments, and you can always come back and add more later.', 'About page pattern placeholder text', 'hemingway-blocks' ); ?></p>
 	<!-- /wp:paragraph -->
 
+	<!-- wp:social-links {"iconColor":"contrast","className":"is-style-logos-only"} -->
+	<ul class="wp-block-social-links has-icon-color is-style-logos-only">
+		<!-- wp:social-link {"url":"","service":"mail"} /-->
+
+		<!-- wp:social-link {"url":"","service":"mastodon"} /-->
+
+		<!-- wp:social-link {"url":"","service":"bluesky"} /-->
+
+		<!-- wp:social-link {"url":"","service":"instagram"} /-->
+	</ul>
+	<!-- /wp:social-links -->
+
 	<!-- wp:heading -->
 	<h2 class="wp-block-heading"><?php echo esc_html_x( 'What I Write About', 'About page pattern placeholder text', 'hemingway-blocks' ); ?></h2>
 	<!-- /wp:heading -->
@@ -53,18 +65,6 @@
 		<!-- /wp:button -->
 	</div>
 	<!-- /wp:buttons -->
-
-	<!-- wp:social-links {"iconColor":"contrast","className":"is-style-logos-only"} -->
-	<ul class="wp-block-social-links has-icon-color is-style-logos-only">
-		<!-- wp:social-link {"url":"","service":"mail"} /-->
-
-		<!-- wp:social-link {"url":"","service":"mastodon"} /-->
-
-		<!-- wp:social-link {"url":"","service":"bluesky"} /-->
-
-		<!-- wp:social-link {"url":"","service":"instagram"} /-->
-	</ul>
-	<!-- /wp:social-links -->
 
 </div>
 <!-- /wp:group -->
