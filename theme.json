@@ -1284,6 +1284,11 @@
 		},
 		{
 			"area": "uncategorized",
+			"name": "credits",
+			"title": "Credits"
+		},
+		{
+			"area": "uncategorized",
 			"name": "navigation-bar",
 			"title": "Navigation Bar"
 		},
