@@ -1,19 +1,19 @@
 /* BLOCK STYLE: Prepend Category Icon */
 
 .is-style-hemingway-blocks-post-terms-category-icon {
-	padding-left: 1.5em;
+	padding-left: 1.75em;
 	position: relative;
 }
 
 .is-style-hemingway-blocks-post-terms-category-icon::before {
 	background-color: currentColor;
 	content: "";
-	height: 1em;
+	height: 1.25em;
 	left: 0;
 	mask: url(../../icons/folder.svg) center / contain no-repeat;
 	position: absolute;
-	top: calc( ( 1lh - 1em ) / 2 ); /* Centered on the first line. */
-	width: 1em;
+	top: calc( ( 1lh - 1.25em ) / 2 ); /* Centered on the first line. */
+	width: 1.25em;
 }
 
 /* BLOCK STYLE: Style Links as Tags */
