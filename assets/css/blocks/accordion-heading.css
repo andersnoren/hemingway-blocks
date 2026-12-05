@@ -29,6 +29,15 @@
 	transform: rotate( 90deg );
 }
 
+/* Space between the icon and the question, half the width of the plus. */
+.has-icon-right .wp-block-accordion-heading__toggle-icon {
+	margin-inline-start: max( 8px, .25em );
+}
+
+.has-icon-left .wp-block-accordion-heading__toggle-icon {
+	margin-inline-end: max( 8px, .25em );
+}
+
 /* Forced colors drop the background of the bars, so show the font's "+" there. */
 @media ( forced-colors: active ) {
 	.wp-block-accordion-heading__toggle-icon {
