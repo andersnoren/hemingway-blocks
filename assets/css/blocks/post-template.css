@@ -1,4 +1,4 @@
-/* BLOCK STYLE: Separate each post with a border */
+/* BLOCK STYLE: Separate each item with a bar */
 
 /* A 4px bar with rounded ends, like the Separator block. */
 .wp-block-post-template.is-style-hemingway-blocks-posts-separated > li + li {
@@ -12,6 +12,16 @@
 	display: block;
 	height: 4px;
 	margin-bottom: var(--wp--preset--spacing--80);
+}
+
+
+/* BLOCK STYLE: Separate each item with a line */
+
+/* A 1px line in the line color of the background, with no line above the first item. */
+.wp-block-post-template.is-style-hemingway-blocks-posts-lined > li + li {
+	border-top: 1px solid var( --hemingway-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
+	margin-top: var(--wp--preset--spacing--70);
+	padding-top: var(--wp--preset--spacing--70);
 }
 
 
