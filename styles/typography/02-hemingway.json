@@ -116,6 +116,11 @@
 					"fontFamily": "var(--wp--preset--font-family--body)"
 				}
 			},
+			"core/post-navigation-link": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--body)"
+				}
+			},
 			"core/post-template": {
 				"variations": {
 					"hemingway-blocks-clickable-posts": {

@@ -747,6 +747,9 @@
 							}
 						}
 					}
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)"
 				}
 			},
 			"core/post-terms": {
