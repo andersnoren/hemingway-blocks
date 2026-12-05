@@ -1043,7 +1043,7 @@
 			},
 			"cite": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--accent)",
+					"fontFamily": { "ref": "styles.elements.h6.typography.fontFamily" },
 					"fontSize": { "ref": "styles.elements.h6.typography.fontSize" },
 					"fontStyle": "normal",
 					"fontWeight": { "ref": "styles.elements.h6.typography.fontWeight" },
@@ -1079,6 +1079,7 @@
 			},
 			"h6": {
 				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)",
 					"fontSize": "var(--wp--preset--font-size--heading-6)",
 					"fontWeight": "700",
 					"letterSpacing": "var(--wp--custom--typography--letter-spacing--uppercase)",
