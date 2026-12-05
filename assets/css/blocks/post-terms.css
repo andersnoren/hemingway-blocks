@@ -1,7 +1,7 @@
 /* BLOCK STYLE: Prepend Category Icon */
 
+/* The padding for the icon is set in styles/blocks/post-terms-category-icon.json. */
 .is-style-hemingway-blocks-post-terms-category-icon {
-	padding-left: 1.75em;
 	position: relative;
 }
 
@@ -20,11 +20,12 @@
 
 /* span:not([class]) is the placeholder the editor shows when editing the template, where there is no post (“Tags”). */
 
+/* The padding for the first tag's point is set in styles/blocks/post-terms-styled-tags.json. */
+
 .wp-block-post-terms.is-style-hemingway-blocks-post-terms-styled-tags {
 	display: flex;
 	flex-wrap: wrap;
 	gap: .5em 1.75em;
-	padding-left: 1em;
 }
 
 .is-style-hemingway-blocks-post-terms-styled-tags .wp-block-post-terms__separator {

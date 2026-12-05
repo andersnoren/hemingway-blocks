@@ -115,22 +115,6 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 				'label' => __( 'Make each post clickable', 'hemingway-blocks' ),
 			)
 		);
-
-		register_block_style(
-			'core/post-terms',
-			array(
-				'name'  => 'hemingway-blocks-post-terms-category-icon',
-				'label' => __( 'Prepend category icon', 'hemingway-blocks' ),
-			)
-		);
-
-		register_block_style(
-			'core/post-terms',
-			array(
-				'name'  => 'hemingway-blocks-post-terms-styled-tags',
-				'label' => __( 'Style links as tags', 'hemingway-blocks' ),
-			)
-		);
 	}
 endif;
 

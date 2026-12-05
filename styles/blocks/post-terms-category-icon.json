@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Prepend category icon",
+	"slug": "hemingway-blocks-post-terms-category-icon",
+	"blockTypes": [
+		"core/post-terms"
+	],
+	"styles": {
+		"spacing": {
+			"padding": {
+				"left": "1.75em"
+			}
+		}
+	}
+}

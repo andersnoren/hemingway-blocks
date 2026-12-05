@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Style links as tags",
+	"slug": "hemingway-blocks-post-terms-styled-tags",
+	"blockTypes": [
+		"core/post-terms"
+	],
+	"styles": {
+		"spacing": {
+			"padding": {
+				"left": "1em"
+			}
+		}
+	}
+}
