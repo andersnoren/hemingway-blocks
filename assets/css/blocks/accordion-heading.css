@@ -5,3 +5,38 @@
 .wp-block-accordion-item > .wp-block-accordion-heading {
 	margin-block: 0;
 }
+
+/* Draw the plus with two bars instead of the font's "+", which each font places at a different height. Centered in the
+ * icon box, the bars line up with the middle of the question's capital letters in every font pairing. Core's rotation
+ * turns them into a cross when the item is open. */
+.wp-block-accordion-heading__toggle-icon {
+	position: relative;
+	-webkit-text-fill-color: transparent;
+}
+
+.wp-block-accordion-heading__toggle-icon::before,
+.wp-block-accordion-heading__toggle-icon::after {
+	background-color: currentColor;
+	content: "";
+	height: max( 1px, .0625em );
+	inset: 0;
+	margin: auto;
+	position: absolute;
+	width: .5em;
+}
+
+.wp-block-accordion-heading__toggle-icon::after {
+	transform: rotate( 90deg );
+}
+
+/* Forced colors drop the background of the bars, so show the font's "+" there. */
+@media ( forced-colors: active ) {
+	.wp-block-accordion-heading__toggle-icon {
+		-webkit-text-fill-color: currentColor;
+	}
+
+	.wp-block-accordion-heading__toggle-icon::before,
+	.wp-block-accordion-heading__toggle-icon::after {
+		content: none;
+	}
+}
