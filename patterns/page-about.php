@@ -16,35 +16,43 @@
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'About', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"layout":{"type":"default"}} -->
 <div class="wp-block-group">
 
-	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Introduction', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|60"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
-	<div class="wp-block-group">
-		<!-- wp:avatar {"size":96,"style":{"layout":{"selfStretch":"fixedNoShrink","flexSize":"96px"}}} /-->
+	<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|60","left":"var:preset|spacing|70"}}}} -->
+	<div class="wp-block-columns">
+		<!-- wp:column {"width":"8em"} -->
+		<div class="wp-block-column" style="flex-basis:8em">
+			<!-- wp:avatar {"size":128} /-->
+		</div>
+		<!-- /wp:column -->
 
-		<!-- wp:paragraph {"fontSize":"large"} -->
-		<p class="has-large-font-size"><?php echo esc_html_x( 'Hi, I’m the writer behind this blog. I write about the things I care about, one post at a time.', 'About page pattern placeholder text', 'hemingway-blocks' ); ?></p>
-		<!-- /wp:paragraph -->
+		<!-- wp:column -->
+		<div class="wp-block-column">
+			<!-- wp:paragraph {"fontSize":"large"} -->
+			<p class="has-large-font-size"><?php echo esc_html_x( 'Hi, I’m the writer behind this blog. I write about the things I care about, one post at a time.', 'About page pattern placeholder text', 'hemingway-blocks' ); ?></p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:paragraph -->
+			<p><?php echo esc_html_x( 'Use this page to tell your readers who you are and what they’ll find here. Write about how you got started, what you write about, and what you hope readers will take with them.', 'About page pattern placeholder text', 'hemingway-blocks' ); ?></p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:paragraph -->
+			<p><?php echo esc_html_x( 'Keep it short and personal. A few honest sentences say more than a long list of accomplishments, and you can always come back and add more later.', 'About page pattern placeholder text', 'hemingway-blocks' ); ?></p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:social-links {"iconColor":"contrast","className":"is-style-logos-only"} -->
+			<ul class="wp-block-social-links has-icon-color is-style-logos-only">
+				<!-- wp:social-link {"url":"","service":"mail"} /-->
+
+				<!-- wp:social-link {"url":"","service":"mastodon"} /-->
+
+				<!-- wp:social-link {"url":"","service":"bluesky"} /-->
+
+				<!-- wp:social-link {"url":"","service":"instagram"} /-->
+			</ul>
+			<!-- /wp:social-links -->
+		</div>
+		<!-- /wp:column -->
 	</div>
-	<!-- /wp:group -->
-
-	<!-- wp:paragraph -->
-	<p><?php echo esc_html_x( 'Use this page to tell your readers who you are and what they’ll find here. Write about how you got started, what you write about, and what you hope readers will take with them.', 'About page pattern placeholder text', 'hemingway-blocks' ); ?></p>
-	<!-- /wp:paragraph -->
-
-	<!-- wp:paragraph -->
-	<p><?php echo esc_html_x( 'Keep it short and personal. A few honest sentences say more than a long list of accomplishments, and you can always come back and add more later.', 'About page pattern placeholder text', 'hemingway-blocks' ); ?></p>
-	<!-- /wp:paragraph -->
-
-	<!-- wp:social-links {"iconColor":"contrast","className":"is-style-logos-only"} -->
-	<ul class="wp-block-social-links has-icon-color is-style-logos-only">
-		<!-- wp:social-link {"url":"","service":"mail"} /-->
-
-		<!-- wp:social-link {"url":"","service":"mastodon"} /-->
-
-		<!-- wp:social-link {"url":"","service":"bluesky"} /-->
-
-		<!-- wp:social-link {"url":"","service":"instagram"} /-->
-	</ul>
-	<!-- /wp:social-links -->
+	<!-- /wp:columns -->
 
 	<!-- wp:heading -->
 	<h2 class="wp-block-heading"><?php echo esc_html_x( 'What I Write About', 'About page pattern placeholder text', 'hemingway-blocks' ); ?></h2>
