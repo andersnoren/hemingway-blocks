@@ -108,7 +108,7 @@
 			<p><?php echo esc_html( hemingway_blocks_get_copyright() ); ?></p>
 			<!-- /wp:paragraph -->
 
-			<!-- wp:site-title {"level":0,"style":{"typography":{"fontFamily":"inherit","fontSize":"inherit","fontWeight":"inherit","letterSpacing":"inherit","lineHeight":"inherit","textTransform":"inherit"}}} /-->
+			<!-- wp:site-title {"level":0,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-4"},"typography":{"textDecoration":"underline"},":hover":{"color":{"text":"var:preset|color|base"},"typography":{"textDecoration":"none"}}}},"typography":{"fontFamily":"inherit","fontSize":"inherit","fontWeight":"inherit","letterSpacing":"inherit","lineHeight":"inherit","textTransform":"inherit"}}} /-->
 		</div>
 		<!-- /wp:group -->
 
