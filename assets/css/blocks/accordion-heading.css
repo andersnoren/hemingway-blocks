@@ -1,0 +1,18 @@
+/* The heading level is a choice in the block, so reset the margins of whichever heading element it uses. Two classes,
+ * to win over the heading margins that Post Content sets on its headings. */
+.wp-block-accordion-item > .wp-block-accordion-heading {
+	margin-block: 0;
+}
+
+/* Hover with the accent color instead of an underline. */
+.wp-block-accordion-heading__toggle:hover .wp-block-accordion-heading__toggle-title {
+	text-decoration: none;
+}
+
+.wp-block-accordion-heading__toggle:hover {
+	color: var(--wp--preset--color--accent-1);
+}
+
+.wp-block-accordion-heading__toggle-icon {
+	color: var(--wp--preset--color--contrast-3);
+}

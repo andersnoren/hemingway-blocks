@@ -330,6 +330,48 @@
 					}
 				}
 			},
+			"core/accordion": {
+				"border": {
+					"bottom": {
+						"color": "var(--hemingway-blocks-line-color, var(--wp--preset--color--contrast-5))",
+						"style": "solid",
+						"width": "1px"
+					}
+				},
+				"spacing": {
+					"blockGap": "0"
+				}
+			},
+			"core/accordion-heading": {
+				"spacing": {
+					"padding": {
+						"bottom": "var(--wp--preset--spacing--50)",
+						"top": "var(--wp--preset--spacing--50)"
+					}
+				},
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--heading-5)"
+				}
+			},
+			"core/accordion-item": {
+				"border": {
+					"top": {
+						"color": "var(--hemingway-blocks-line-color, var(--wp--preset--color--contrast-5))",
+						"style": "solid",
+						"width": "1px"
+					}
+				},
+				"spacing": {
+					"blockGap": "0"
+				}
+			},
+			"core/accordion-panel": {
+				"spacing": {
+					"padding": {
+						"bottom": "var(--wp--preset--spacing--50)"
+					}
+				}
+			},
 			"core/avatar": {
 				"border": {
 					"radius": "50%"
