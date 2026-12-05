@@ -71,8 +71,16 @@
 	--hemingway-blocks-search-band-height: calc( var( --hemingway-blocks-search-field-height ) + 2 * var( --hemingway-blocks-search-band-padding ) );
 }
 
-/* The group that holds the search block positions the band, and passes on the bar's background. */
+/* The group that holds the search block passes on the bar's background. */
 .wp-block-group:has( > .wp-block-search.is-style-hemingway-blocks-search-navigation-bar ) {
+	background-color: inherit;
+}
+
+/*
+ * The wide group around it positions the band, so the field spans the bar even when the search block sits in a
+ * smaller group, like in the Compact header. Not the sticky bar itself, which needs to keep its sticky position.
+ */
+.wp-block-group.alignwide:not(.is-position-sticky):has( .wp-block-search.is-style-hemingway-blocks-search-navigation-bar ) {
 	background-color: inherit;
 	position: relative;
 }
