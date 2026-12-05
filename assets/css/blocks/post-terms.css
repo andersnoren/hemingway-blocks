@@ -20,12 +20,12 @@
 
 /* span:not([class]) is the placeholder the editor shows when editing the template, where there is no post (“Tags”). */
 
-/* The padding for the first tag's point is set in styles/blocks/post-terms-styled-tags.json. */
+/* The typography, and the padding for the first tag's point, are set on the block in styles/blocks/post-terms-styled-tags.json, and the tags inherit them, so style variations can change them. */
 
 .wp-block-post-terms.is-style-hemingway-blocks-post-terms-styled-tags {
 	display: flex;
 	flex-wrap: wrap;
-	gap: .5em 1.75em;
+	gap: .625em 2.25em;
 }
 
 .is-style-hemingway-blocks-post-terms-styled-tags .wp-block-post-terms__separator {
@@ -36,14 +36,9 @@
 	background-color: var( --wp--preset--color--contrast-3 );
 	border-radius: 0 2px 2px 0;
 	color: var( --wp--preset--color--base );
-	font-size: var( --wp--preset--font-size--xx-small );
-	font-weight: inherit; /* From the block style, so style variations can change it. */
-	letter-spacing: var( --wp--custom--typography--letter-spacing--uppercase );
-	line-height: 1;
 	padding: .5em;
 	position: relative;
 	text-decoration: none;
-	text-transform: uppercase;
 }
 
 /* The pointed end. */
