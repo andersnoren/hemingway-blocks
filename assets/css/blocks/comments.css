@@ -24,14 +24,14 @@
 /* BLOCK STYLE: Separate each comment with a border */
 
 /*
- * A line between comments and below the last one, running the full width of the list, also above
- * replies, like classic Hemingway. Replies are indented with padding on the comment instead of the
+ * A line between comments, running the full width of the list, also above replies, like classic Hemingway. Replies are indented with padding on the comment instead of the
  * list, so the line stays full width. Each reply list adds a step to the indent of the comment above,
  * which passes it on to the reply lists inside it. The :not() leaves lists in the comment text alone, and the :where() around it keeps the specificity low.
  */
 
+/* No space after the last comment: its bottom margin collapses through the list, and this cancels it out at any reply depth. */
 .is-style-hemingway-blocks-comments-separated {
-	border-bottom: 1px solid var(--wp--preset--color--contrast-5);
+	margin-bottom: calc( -1 * var(--wp--preset--spacing--60) );
 }
 
 .is-style-hemingway-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) {
