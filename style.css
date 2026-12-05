@@ -58,6 +58,15 @@ a:is( :hover, :focus-visible ),
 	display: contents;
 }
 
+/* Tighter line heights for the larger text sizes. :where() keeps them below line heights set on blocks, like the site title's. */
+:where(.has-large-font-size) {
+	line-height: 1.4;
+}
+
+:where(.has-x-large-font-size) {
+	line-height: 1.3;
+}
+
 /* Drop cap in the Accent font, at the weight of the paragraph instead of the thin weight from WordPress. */
 .has-drop-cap:not(:focus)::first-letter {
 	font-family: var(--wp--preset--font-family--accent);
