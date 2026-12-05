@@ -61,8 +61,8 @@
 							</div>
 							<!-- /wp:group -->
 
-							<!-- wp:group {"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-							<div class="wp-block-group">
+							<!-- wp:group {"style":{"spacing":{"blockGap":"0"},"dimensions":{"minHeight":"3.125em"}},"layout":{"type":"flex","orientation":"vertical","verticalAlignment":"center"}} -->
+							<div class="wp-block-group" style="min-height:3.125em">
 								<!-- wp:post-title {"level":0,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|base"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-2"},"typography":{"textDecoration":"underline"}}}}}} /-->
 
 								<!-- wp:post-date {"textColor":"contrast-4","fontSize":"x-small"} /-->
