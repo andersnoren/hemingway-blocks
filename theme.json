@@ -988,6 +988,11 @@
 					"textAlign": "center"
 				}
 			},
+			"core/term-description": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--medium)"
+				}
+			},
 			"core/video": {
 				"spacing": {
 					"margin": {
