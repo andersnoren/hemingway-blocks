@@ -24,7 +24,4 @@
 	font-variant-numeric: tabular-nums;
 }
 
-/* Header cells in the Heading 6 size. theme.json can't target them: the Table block's selectors only reach the table. */
-.wp-block-table th {
-	font-size: var( --wp--preset--font-size--heading-6 );
-}
+/* Header cells get the Heading 6 typography from functions.php, since theme.json can't target them. */

@@ -422,8 +422,8 @@ add_action( 'enqueue_block_editor_assets', 'hemingway_blocks_enqueue_block_bindi
  *
  * Elements with a .has-heading-{level}-font-size class get the typography of that heading level from the
  * global styles (theme.json merged with changes made in the Site Editor), except the font size, which the
- * class sets. The Details summary gets the Heading 6 typography, font size included. The styles are generated, so
- * they stay in sync when the heading styles change.
+ * class sets. The Details summary and table header cells get the Heading 6 typography, font size included. The
+ * styles are generated, so they stay in sync when the heading styles change.
  *
  * @since Hemingway Blocks 1.0
  * @return void
@@ -440,11 +440,11 @@ function hemingway_blocks_heading_font_size_styles() {
 			(array) wp_get_global_styles( array( 'elements', 'h' . $level, 'typography' ) )
 		);
 
-		// The Details summary gets all of the Heading 6 typography, font size included.
+		// The Details summary and table header cells get all of the Heading 6 typography, font size included.
 		if ( 6 === $level && $typography ) {
 			$summary_styles = wp_style_engine_get_styles(
 				array( 'typography' => $typography ),
-				array( 'selector' => ':root :where(.wp-block-details summary)' )
+				array( 'selector' => ':root :where(.wp-block-details summary, .wp-block-table th)' )
 			);
 
 			if ( ! empty( $summary_styles['css'] ) ) {
