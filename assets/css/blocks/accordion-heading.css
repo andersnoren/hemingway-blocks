@@ -22,7 +22,7 @@
 	inset: 0;
 	margin: auto;
 	position: absolute;
-	width: max( 10px, .5em );
+	width: clamp( 10px, .6em, 14px );
 }
 
 .wp-block-accordion-heading__toggle-icon::after {
