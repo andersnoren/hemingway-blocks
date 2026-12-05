@@ -70,23 +70,9 @@
 	},
 	"styles": {
 		"blocks": {
-			"core/latest-comments": {
-				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--body)"
-				}
-			},
 			"core/post-navigation-link": {
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--body)"
-				}
-			},
-			"core/post-template": {
-				"variations": {
-					"hemingway-blocks-clickable-posts": {
-						"typography": {
-							"fontFamily": "var(--wp--preset--font-family--body)"
-						}
-					}
 				}
 			},
 			"core/post-terms": {
@@ -101,15 +87,6 @@
 			"core/term-count": {
 				"typography": {
 					"fontWeight": "600"
-				}
-			},
-			"core/term-template": {
-				"variations": {
-					"hemingway-blocks-terms-separated-clickable": {
-						"typography": {
-							"fontFamily": "var(--wp--preset--font-family--body)"
-						}
-					}
 				}
 			}
 		},

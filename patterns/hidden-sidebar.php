@@ -9,8 +9,8 @@
 
 ?>
 
-<!-- wp:group {"tagName":"aside","style":{"spacing":{"blockGap":"var:preset|spacing|70","padding":{"right":"0","left":"0"}}},"layout":{"type":"default"}} -->
-<aside class="wp-block-group" style="padding-right:0;padding-left:0">
+<!-- wp:group {"tagName":"aside","style":{"spacing":{"blockGap":"var:preset|spacing|70","padding":{"right":"0","left":"0"}}},"fontFamily":"accent","layout":{"type":"default"}} -->
+<aside class="wp-block-group has-accent-font-family" style="padding-right:0;padding-left:0">
 
 <!-- wp:pattern {"slug":"hemingway-blocks/widget-search"} /-->
 
