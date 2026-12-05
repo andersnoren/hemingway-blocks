@@ -54,7 +54,12 @@
 	left: -1em;
 	position: absolute;
 	top: 0;
-	transition: border-color .1s linear; /* Same as the link background, from style.css. */
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) )::after {
+		transition: border-color .1s linear; /* Same as the link background, from style.css. */
+	}
 }
 
 /* The hole. */
