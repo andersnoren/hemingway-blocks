@@ -95,11 +95,11 @@
 	</div>
 	<!-- /wp:columns -->
 
-	<!-- wp:separator {"align":"wide","className":"is-style-wide","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"backgroundColor":"contrast-2"} -->
-	<hr class="wp-block-separator alignwide has-text-color has-contrast-2-color has-alpha-channel-opacity has-contrast-2-background-color has-background is-style-wide" style="margin-top:0;margin-bottom:0"/>
-	<!-- /wp:separator -->
-
-	<!-- wp:template-part {"slug":"credits","area":"uncategorized","align":"wide"} /-->
+	<!-- wp:group {"align":"wide","style":{"spacing":{"margin":{"top":"0"},"padding":{"top":"var:preset|spacing|50"}},"border":{"top":{"color":"var:preset|color|contrast-2","width":"1px","style":"solid"}}},"layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide" style="border-top-color:var(--wp--preset--color--contrast-2);border-top-style:solid;border-top-width:1px;margin-top:0;padding-top:var(--wp--preset--spacing--50)">
+		<!-- wp:template-part {"slug":"credits","area":"uncategorized"} /-->
+	</div>
+	<!-- /wp:group -->
 
 </div>
 <!-- /wp:group -->
