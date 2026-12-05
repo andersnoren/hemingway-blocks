@@ -10,9 +10,9 @@
 	background-color: currentColor;
 	content: "";
 	display: inline-block;
-	height: 1.25em;
+	height: 1.125em;
 	margin-inline-end: .5em;
 	mask: url(../../icons/comment.svg) center / contain no-repeat;
-	vertical-align: calc((1cap - 1.25em) / 2);
-	width: 1.25em;
+	vertical-align: calc((1cap - 1.125em) / 2);
+	width: 1.125em;
 }
