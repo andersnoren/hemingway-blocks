@@ -404,3 +404,22 @@ function hemingway_blocks_site_title_tag( $block_content, $block ) {
 	return preg_replace( array( '/^(\s*)<h1\b/', '/<\/h1>(\s*)$/' ), array( '$1<p', '</p>$1' ), $block_content );
 }
 add_filter( 'render_block_core/site-title', 'hemingway_blocks_site_title_tag', 10, 2 );
+
+
+/**
+ * Make the comment form title an H2, at the size of an H3.
+ *
+ * WordPress renders it as an H3, which skips a level on posts without an H2 in the content and no comments yet. As an
+ * H2, it sits at the same level as the comments title above it, and it keeps the size of the comments title.
+ *
+ * @since Hemingway Blocks 1.0
+ *
+ * @param array $defaults The default comment form arguments.
+ * @return array The filtered comment form arguments.
+ */
+function hemingway_blocks_comment_form_title( $defaults ) {
+	$defaults['title_reply_before'] = '<h2 id="reply-title" class="comment-reply-title has-heading-3-font-size">';
+	$defaults['title_reply_after']  = '</h2>';
+	return $defaults;
+}
+add_filter( 'comment_form_defaults', 'hemingway_blocks_comment_form_title' );
