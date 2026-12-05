@@ -8,24 +8,24 @@
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Lora",
+							"fontFamily": "Newsreader",
 							"fontStyle": "normal",
-							"fontWeight": "400 700",
+							"fontWeight": "200 800",
 							"src": [
-								"file:./assets/fonts/lora/lora.woff2"
+								"file:./assets/fonts/newsreader/newsreader.woff2"
 							]
 						},
 						{
-							"fontFamily": "Lora",
+							"fontFamily": "Newsreader",
 							"fontStyle": "italic",
-							"fontWeight": "400 700",
+							"fontWeight": "200 800",
 							"src": [
-								"file:./assets/fonts/lora/lora-italic.woff2"
+								"file:./assets/fonts/newsreader/newsreader-italic.woff2"
 							]
 						}
 					],
-					"fontFamily": "Lora, Georgia, \"Times New Roman\", serif",
-					"name": "Lora",
+					"fontFamily": "Newsreader, Georgia, \"Times New Roman\", serif",
+					"name": "Newsreader",
 					"slug": "body"
 				},
 				{
