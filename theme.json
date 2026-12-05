@@ -160,82 +160,46 @@
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Lato",
+							"fontFamily": "Newsreader",
 							"fontStyle": "normal",
-							"fontWeight": "400",
-							"src": ["file:./assets/fonts/lato/lato-regular.woff2"]
+							"fontWeight": "200 800",
+							"src": ["file:./assets/fonts/newsreader/newsreader.woff2"]
 						},
 						{
-							"fontFamily": "Lato",
+							"fontFamily": "Newsreader",
 							"fontStyle": "italic",
-							"fontWeight": "400",
-							"src": ["file:./assets/fonts/lato/lato-italic.woff2"]
-						},
-						{
-							"fontFamily": "Lato",
-							"fontStyle": "normal",
-							"fontWeight": "700",
-							"src": ["file:./assets/fonts/lato/lato-bold.woff2"]
-						},
-						{
-							"fontFamily": "Lato",
-							"fontStyle": "italic",
-							"fontWeight": "700",
-							"src": ["file:./assets/fonts/lato/lato-bold-italic.woff2"]
+							"fontWeight": "200 800",
+							"src": ["file:./assets/fonts/newsreader/newsreader-italic.woff2"]
 						}
 					],
-					"fontFamily": "Lato, -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
-					"name": "Lato",
+					"fontFamily": "Newsreader, Georgia, \"Times New Roman\", serif",
+					"name": "Newsreader",
 					"slug": "body"
 				},
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Lato",
+							"fontFamily": "Jost",
 							"fontStyle": "normal",
-							"fontWeight": "400",
-							"src": ["file:./assets/fonts/lato/lato-regular.woff2"]
-						},
-						{
-							"fontFamily": "Lato",
-							"fontStyle": "italic",
-							"fontWeight": "400",
-							"src": ["file:./assets/fonts/lato/lato-italic.woff2"]
-						},
-						{
-							"fontFamily": "Lato",
-							"fontStyle": "normal",
-							"fontWeight": "700",
-							"src": ["file:./assets/fonts/lato/lato-bold.woff2"]
-						},
-						{
-							"fontFamily": "Lato",
-							"fontStyle": "italic",
-							"fontWeight": "700",
-							"src": ["file:./assets/fonts/lato/lato-bold-italic.woff2"]
+							"fontWeight": "100 900",
+							"src": ["file:./assets/fonts/jost/jost.woff2"]
 						}
 					],
-					"fontFamily": "Lato, -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
-					"name": "Lato",
+					"fontFamily": "Jost, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+					"name": "Jost",
 					"slug": "heading"
 				},
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Raleway",
+							"fontFamily": "Jost",
 							"fontStyle": "normal",
 							"fontWeight": "100 900",
-							"src": ["file:./assets/fonts/raleway/raleway.woff2"]
-						},
-						{
-							"fontFamily": "Raleway",
-							"fontStyle": "italic",
-							"fontWeight": "100 900",
-							"src": ["file:./assets/fonts/raleway/raleway-italic.woff2"]
+							"src": ["file:./assets/fonts/jost/jost.woff2"]
 						}
 					],
-					"fontFamily": "Raleway, -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
-					"name": "Raleway",
+					"fontFamily": "Jost, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+					"name": "Jost",
 					"slug": "accent"
 				}
 			],
@@ -969,7 +933,7 @@
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--accent)",
 					"fontSize": "var(--wp--preset--font-size--x-small)",
-					"fontWeight": "600",
+					"fontWeight": "500",
 					"lineHeight": "1.5",
 					"textAlign": "center"
 				}
@@ -1117,7 +1081,7 @@
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--heading)",
 					"fontSize": "var(--wp--preset--font-size--heading-6)",
-					"fontWeight": "700",
+					"fontWeight": "500",
 					"letterSpacing": "var(--wp--custom--typography--letter-spacing--uppercase)",
 					"textTransform": "uppercase"
 				}
@@ -1125,7 +1089,7 @@
 			"heading": {
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--heading)",
-					"fontWeight": "700",
+					"fontWeight": "400",
 					"letterSpacing": "-0.01em",
 					"lineHeight": "1.2"
 				}
@@ -1182,7 +1146,7 @@
 					}
 				},
 				"typography": {
-					"fontFamily": "inherit",
+					"fontFamily": "var(--wp--preset--font-family--accent)",
 					"fontSize": "var(--wp--preset--font-size--small)",
 					"fontWeight": "inherit",
 					"lineHeight": "1.5"
@@ -1228,7 +1192,7 @@
 					}
 				},
 				"typography": {
-					"fontFamily": "inherit",
+					"fontFamily": "var(--wp--preset--font-family--accent)",
 					"fontSize": "var(--wp--preset--font-size--small)",
 					"fontWeight": "inherit",
 					"lineHeight": "1.5"

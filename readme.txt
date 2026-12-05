@@ -12,7 +12,7 @@ A clean and beautiful two-column block theme for bloggers.
 
 == Description ==
 
-Hemingway Blocks is a clean and beautiful two-column block theme for bloggers, built on the classic Hemingway theme. It keeps the boxed site title over a full-width header image with a parallax effect, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor. It comes with five color schemes and five font pairings, named after Hemingway’s stories and novels, and it’s built to meet the WordPress.org accessibility-ready requirements.
+Hemingway Blocks is a clean and beautiful two-column block theme for bloggers, built on the classic Hemingway theme. It keeps the boxed site title over a full-width header image with a parallax effect, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor. It comes with five color schemes and five font pairings, most of them named after Hemingway’s stories and novels, with the original Hemingway fonts among them, and it’s built to meet the WordPress.org accessibility-ready requirements.
 
 == Accessibility ==
 
@@ -57,13 +57,13 @@ Hemingway Blocks is derived from the Twenty Twenty-Four WordPress Theme, (C) 202
 
 Hemingway Blocks bundles the following third-party resources:
 
-Lato font
+Newsreader font (instanced at the 18pt optical size)
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://fonts.google.com/specimen/Lato
+Source: https://fonts.google.com/specimen/Newsreader
 
-Raleway font
+Jost font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://fonts.google.com/specimen/Raleway
+Source: https://fonts.google.com/specimen/Jost
 
 Geist font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
@@ -77,17 +77,17 @@ Geist Serif font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://github.com/vercel/geist-font
 
-Jost font
+Lato font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://fonts.google.com/specimen/Jost
+Source: https://fonts.google.com/specimen/Lato
 
 Literata font (instanced at the 12pt optical size)
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Literata
 
-Newsreader font (instanced at the 18pt optical size)
+Raleway font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://fonts.google.com/specimen/Newsreader
+Source: https://fonts.google.com/specimen/Raleway
 
 Source Sans 3 font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1

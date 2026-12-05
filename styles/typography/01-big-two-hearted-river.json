@@ -85,10 +85,41 @@
 		}
 	},
 	"styles": {
+		"blocks": {
+			"core/term-count": {
+				"typography": {
+					"fontWeight": "600"
+				}
+			},
+			"core/post-terms": {
+				"variations": {
+					"hemingway-blocks-post-terms-category-icon": {
+						"typography": {
+							"fontWeight": "600"
+						}
+					}
+				}
+			}
+		},
 		"elements": {
 			"h6": {
 				"typography": {
 					"fontWeight": "600"
+				}
+			},
+			"heading": {
+				"typography": {
+					"fontWeight": "700"
+				}
+			},
+			"textInput": {
+				"typography": {
+					"fontFamily": "inherit"
+				}
+			},
+			"select": {
+				"typography": {
+					"fontFamily": "inherit"
 				}
 			}
 		}

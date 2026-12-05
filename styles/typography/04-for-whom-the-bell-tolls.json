@@ -69,6 +69,22 @@
 		}
 	},
 	"styles": {
+		"blocks": {
+			"core/term-count": {
+				"typography": {
+					"fontWeight": "600"
+				}
+			},
+			"core/post-terms": {
+				"variations": {
+					"hemingway-blocks-post-terms-category-icon": {
+						"typography": {
+							"fontWeight": "600"
+						}
+					}
+				}
+			}
+		},
 		"elements": {
 			"heading": {
 				"typography": {
@@ -78,6 +94,16 @@
 			"h6": {
 				"typography": {
 					"fontWeight": "500"
+				}
+			},
+			"textInput": {
+				"typography": {
+					"fontFamily": "inherit"
+				}
+			},
+			"select": {
+				"typography": {
+					"fontFamily": "inherit"
 				}
 			}
 		}
