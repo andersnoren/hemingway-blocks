@@ -12,3 +12,8 @@
 	display: block;
 	height: 100%;
 }
+
+/* Keep the aspect ratio in rows that stretch their items to the same height, like the Compact post list. */
+.wp-block-post-featured-image.is-style-hemingway-blocks-featured-image-placeholder {
+	align-self: flex-start;
+}
