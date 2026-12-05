@@ -456,8 +456,9 @@
 					}
 				},
 				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)",
 					"fontSize": "var(--wp--preset--font-size--medium)",
-					"fontWeight": "700",
+					"fontWeight": { "ref": "styles.elements.heading.typography.fontWeight" },
 					"lineHeight": "1.4"
 				}
 			},
