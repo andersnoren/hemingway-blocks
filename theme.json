@@ -345,8 +345,8 @@
 			"core/accordion-heading": {
 				"spacing": {
 					"padding": {
-						"bottom": "var(--wp--preset--spacing--50)",
-						"top": "var(--wp--preset--spacing--50)"
+						"bottom": "1em",
+						"top": "1em"
 					}
 				},
 				"typography": {
@@ -368,7 +368,7 @@
 			"core/accordion-panel": {
 				"spacing": {
 					"padding": {
-						"bottom": "var(--wp--preset--spacing--50)"
+						"bottom": "1.25em"
 					}
 				}
 			},
