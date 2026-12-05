@@ -144,7 +144,8 @@ if ( ! function_exists( 'hemingway_blocks_featured_image_placeholder' ) ) :
 	/**
 	 * Wrap the render callback of the Post Featured Image block, so a block with the Placeholder block style outputs an
 	 * empty figure when the post has no featured image, instead of nothing. The figure keeps the block's aspect ratio,
-	 * width, height and border, and the block style's stylesheet gives it a background, so lists of posts stay aligned.
+	 * width, height, border and link, and the block style's stylesheet gives it a background, so lists of posts stay
+	 * aligned.
 	 *
 	 * @since Hemingway Blocks 1.0
 	 *
@@ -189,7 +190,20 @@ if ( ! function_exists( 'hemingway_blocks_featured_image_placeholder' ) ) :
 				)
 			);
 
-			return "<figure {$wrapper_attributes}></figure>";
+			// Link the placeholder like the image, but leave it out of the tab order and to screen readers, since the
+			// post title next to it has the same link.
+			$link = '';
+
+			if ( ! empty( $attributes['isLink'] ) ) {
+				$link = sprintf(
+					'<a href="%1$s" target="%2$s"%3$s tabindex="-1"></a>',
+					esc_url( get_the_permalink( $block->context['postId'] ) ),
+					esc_attr( $attributes['linkTarget'] ?? '_self' ),
+					! empty( $attributes['rel'] ) ? ' rel="' . esc_attr( $attributes['rel'] ) . '"' : ''
+				);
+			}
+
+			return "<figure {$wrapper_attributes}>{$link}</figure>";
 		};
 
 		return $args;
