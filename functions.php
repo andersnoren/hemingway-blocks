@@ -93,6 +93,22 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/post-excerpt',
+			array(
+				'name'  => 'hemingway-blocks-clamp-lines-2',
+				'label' => __( 'Clamp: 2 lines', 'hemingway-blocks' ),
+			)
+		);
+
+		register_block_style(
+			'core/post-excerpt',
+			array(
+				'name'  => 'hemingway-blocks-clamp-lines-3',
+				'label' => __( 'Clamp: 3 lines', 'hemingway-blocks' ),
+			)
+		);
+
+		register_block_style(
 			'core/post-template',
 			array(
 				'name'  => 'hemingway-blocks-posts-separated',
@@ -208,6 +224,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/navigation'           => 'navigation',
 			'core/post-comments-form'   => 'post-comments-form',
 			'core/post-comments-link'   => 'post-comments-link',
+			'core/post-excerpt'         => 'post-excerpt',
 			'core/post-navigation-link' => 'post-navigation-link',
 			'core/post-template'        => 'post-template',
 			'core/post-terms'           => 'post-terms',
