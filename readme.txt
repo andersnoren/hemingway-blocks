@@ -105,6 +105,10 @@ Icons (assets/icons/)
 Slash, arrow, folder and comment icons, made for Hemingway Blocks by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
+Placeholder images (assets/images/placeholders/)
+Gray and black placeholder images with an image icon, made by Anders Norén.
+License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
+
 === Images in screenshot.jpg ===
 
 Header image: the default header image, credited above.
