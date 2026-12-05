@@ -1266,6 +1266,11 @@
 			"title": "Page No Sidebar"
 		},
 		{
+			"name": "page-full-width",
+			"postTypes": ["page"],
+			"title": "Page Full Width"
+		},
+		{
 			"name": "single-no-sidebar",
 			"postTypes": ["post"],
 			"title": "Post No Sidebar"
