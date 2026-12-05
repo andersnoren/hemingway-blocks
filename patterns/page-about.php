@@ -16,7 +16,7 @@
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'About', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"layout":{"type":"default"}} -->
 <div class="wp-block-group">
 
-	<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|60","left":"var:preset|spacing|70"}}}} -->
+	<!-- wp:columns -->
 	<div class="wp-block-columns">
 		<!-- wp:column {"width":"8em"} -->
 		<div class="wp-block-column" style="flex-basis:8em">

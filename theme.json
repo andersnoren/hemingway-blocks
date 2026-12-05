@@ -390,6 +390,14 @@
 					"lineHeight": "1.6"
 				}
 			},
+			"core/columns": {
+				"spacing": {
+					"blockGap": {
+						"left": "5%",
+						"top": "var(--wp--preset--spacing--70)"
+					}
+				}
+			},
 			"core/comment-author-name": {
 				"color": {
 					"text": "var(--wp--preset--color--contrast)"
