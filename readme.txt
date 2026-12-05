@@ -14,6 +14,22 @@ A clean and beautiful two-column block theme for bloggers.
 
 Hemingway Blocks is a clean and beautiful two-column block theme for bloggers, built on the classic Hemingway theme. It keeps the boxed site title over a full-width header image with a parallax effect, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor. It comes with five color schemes and five font pairings, named after Hemingway’s stories and novels.
 
+== Accessibility ==
+
+Hemingway Blocks is built to meet the WordPress.org accessibility-ready requirements, which are based on WCAG 2.2 at level AA.
+
+* Skip link: A “Skip to content” link is the first focusable element on every page, and moves focus to the main content.
+* Keyboard navigation: Menus, submenus, the mobile menu and all forms work with a keyboard. Links, buttons and form fields show a visible focus indicator.
+* Headings: The site title is the main heading on the front page and the blog page. On other pages, the post or page title is the main heading, and the headings below it follow in order.
+* Landmarks: Every page has header, navigation, main content and footer landmarks.
+* Color contrast: Text has a contrast ratio of at least 4.5:1 against its background in the default colors and in all five color schemes. Link underlines, form field borders and focus indicators have at least 3:1.
+* Links: Links in text are underlined, so they don’t rely on color alone.
+* Forms: Form fields have visible labels.
+* Motion: The parallax effect on the header image and the transitions on links, buttons and form fields are turned off when your device is set to reduce motion.
+* Icons: The theme’s decorative icons are hidden from screen readers.
+
+If you find an accessibility issue in the theme, please report it in the theme’s support forum on WordPress.org: https://wordpress.org/support/theme/hemingway-blocks/
+
 == Installation ==
 
 1. Make sure you’re running WordPress 7.2 or later.
