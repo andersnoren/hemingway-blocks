@@ -155,7 +155,9 @@
 		},
 		"typography": {
 			"defaultFontSizes": false,
-			"fluid": true,
+			"fluid": {
+				"minViewportWidth": "402px"
+			},
 			"fontFamilies": [
 				{
 					"fontFace": [
