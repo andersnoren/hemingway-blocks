@@ -18,7 +18,7 @@
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
-<!-- wp:column {"verticalAlignment":"center"} -->
+<!-- wp:column {"verticalAlignment":"center","style":{"spacing":{"blockGap":"var:preset|spacing|50"}}} -->
 <div class="wp-block-column is-vertically-aligned-center"><!-- wp:heading {"fontSize":"heading-3"} -->
 <h2 class="wp-block-heading has-heading-3-font-size"><?php echo esc_html_x( 'Something Worth Reading', 'Image and text pattern placeholder text', 'hemingway-blocks' ); ?></h2>
 <!-- /wp:heading -->
