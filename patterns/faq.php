@@ -13,8 +13,8 @@
 ?>
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'FAQ', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"layout":{"type":"default"}} -->
 <div class="wp-block-group">
-	<!-- wp:heading {"fontSize":"heading-6"} -->
-	<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'Frequently Asked Questions', 'FAQ pattern heading', 'hemingway-blocks' ); ?></h2>
+	<!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}},"fontSize":"heading-6"} -->
+	<h2 class="wp-block-heading has-heading-6-font-size" style="margin-bottom:var(--wp--preset--spacing--50)"><?php echo esc_html_x( 'Frequently Asked Questions', 'FAQ pattern heading', 'hemingway-blocks' ); ?></h2>
 	<!-- /wp:heading -->
 
 	<!-- wp:accordion -->
