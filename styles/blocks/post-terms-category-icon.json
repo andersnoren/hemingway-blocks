@@ -7,10 +7,18 @@
 		"core/post-terms"
 	],
 	"styles": {
+		"color": {
+			"text": "var(--wp--preset--color--contrast-3)"
+		},
 		"spacing": {
 			"padding": {
 				"left": "1.75em"
 			}
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--accent)",
+			"fontSize": "var(--wp--preset--font-size--small)",
+			"fontWeight": "600"
 		}
 	}
 }

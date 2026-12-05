@@ -11,6 +11,9 @@
 			"padding": {
 				"left": "1em"
 			}
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--accent)"
 		}
 	}
 }
