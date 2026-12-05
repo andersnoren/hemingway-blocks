@@ -35,7 +35,7 @@ a {
  */
 a,
 :root .has-link-color a {
-	text-decoration-color: color-mix( in srgb, currentColor 40%, transparent );
+	text-decoration-color: color-mix( in srgb, currentColor 75%, transparent );
 }
 
 a:is( :hover, :focus-visible ),
