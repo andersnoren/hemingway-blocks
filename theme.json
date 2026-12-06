@@ -1054,7 +1054,7 @@
 					"fontFamily": "var(--wp--preset--font-family--accent)",
 					"fontSize": "var(--wp--preset--font-size--small)",
 					"fontStyle": "normal",
-					"fontWeight": "600",
+					"fontWeight": "500",
 					"lineHeight": "1.5"
 				}
 			},
@@ -1166,7 +1166,7 @@
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--accent)",
 					"fontSize": "var(--wp--preset--font-size--small)",
-					"fontWeight": "600"
+					"fontWeight": "500"
 				}
 			},
 			"link": {
