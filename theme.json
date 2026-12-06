@@ -982,7 +982,8 @@
 				},
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--accent)",
-					"fontSize": "var(--wp--preset--font-size--small)"
+					"fontSize": "var(--wp--preset--font-size--small)",
+					"lineHeight": "1.4"
 				}
 			},
 			"core/term-count": {
