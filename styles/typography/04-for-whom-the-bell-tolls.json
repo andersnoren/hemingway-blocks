@@ -79,6 +79,11 @@
 					}
 				}
 			},
+			"core/table": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--x-small)"
+				}
+			},
 			"core/term-count": {
 				"typography": {
 					"fontWeight": "600"
