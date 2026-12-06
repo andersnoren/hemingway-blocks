@@ -329,6 +329,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/separator'            => 'separator',
 			'core/tab-list'             => 'tab-list',
 			'core/table'                => 'table',
+			'core/tag-cloud'            => 'tag-cloud',
 			'core/term-count'           => 'term-count',
 			'core/term-template'        => 'term-template',
 		);

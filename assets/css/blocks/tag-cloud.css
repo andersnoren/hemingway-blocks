@@ -1,0 +1,23 @@
+/* Outline style: Small size, with lines in the line color and rounded corners like the theme's other boxes, and a
+ * darker line on hover. :where() keeps the size and gap below what's set on the block. */
+:root :where(.wp-block-tag-cloud.is-style-outline) {
+	font-size: var( --wp--preset--font-size--small );
+	gap: var( --wp--preset--spacing--20 );
+}
+
+.wp-block-tag-cloud.is-style-outline a {
+	border-color: var( --hemingway-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
+	border-radius: var( --wp--preset--border-radius--small );
+	padding: 0.375em 0.75em;
+	transition: border-color .15s ease;
+}
+
+.wp-block-tag-cloud.is-style-outline a:hover {
+	border-color: currentColor;
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.wp-block-tag-cloud.is-style-outline a {
+		transition: none;
+	}
+}
