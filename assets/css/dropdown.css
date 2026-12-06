@@ -1,31 +1,5 @@
-/*
- * Archives and Categories dropdowns: replace the native arrow with a chevron drawn in the text color, so it sits at the same distance from the border in all browsers.
- * Scoped to these blocks so selects from plugins keep their native arrow.
- */
-
-.wp-block-archives-dropdown select,
-.wp-block-categories-dropdown select {
-	appearance: none;
-	/*
-	 * Two lines, each running corner to corner in its own square, plus a small triangle that fills in the pointed tip below where they meet.
-	 * The lines are √2px wide, so the tip triangle is a whole 2px × 1px.
-	 */
-	background-image:
-		linear-gradient( 45deg, transparent calc( 50% - .7071px ), currentColor calc( 50% - .7071px ) calc( 50% + .7071px ), transparent calc( 50% + .7071px ) ),
-		linear-gradient( 135deg, transparent calc( 50% - .7071px ), currentColor calc( 50% - .7071px ) calc( 50% + .7071px ), transparent calc( 50% + .7071px ) ),
-		conic-gradient( from -45deg at 50% 100%, currentColor 90deg, transparent 0 );
-	background-position:
-		right calc( 1em + .375em ) center,
-		right 1em center,
-		right calc( 1em + .375em - 1px ) top calc( 50% + .1875em + .5px );
-	background-repeat: no-repeat;
-	background-size:
-		.375em .375em,
-		.375em .375em,
-		2px 1px;
-	padding-right: 2.625em;
-}
-
+/* Space between the label and the select in the Archives and Categories dropdowns. The select itself is styled in
+ * style.css, like all selects. */
 .wp-block-archives-dropdown label,
 .wp-block-categories-dropdown :is( label, .wp-block-categories__label ) {
 	margin-bottom: .25em;

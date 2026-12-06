@@ -170,6 +170,26 @@ textarea {
 	height: 5lh;
 }
 
+/* Selects get a chevron instead of the native arrow, which browsers draw at different sizes and distances from the
+ * border. The chevron is #767676, at least 4:1 against the background of inputs in all color schemes, since an SVG
+ * background can't use the text color. Lists that show several options at once keep the native look. :root :where()
+ * is just enough to win over the select styles from theme.json, which load after this file in the editor, so plugins
+ * can still style their selects with a class and an element. */
+:root :where(select:not([multiple], [size]:not([size="1"]))) {
+	appearance: none;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 7'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23767676' stroke-width='1.5'/%3E%3C/svg%3E");
+	background-position: right 1em center;
+	background-repeat: no-repeat;
+	background-size: .75em auto;
+	padding-right: 2.75em;
+}
+
+:root :where(select:not([multiple], [size]:not([size="1"])):dir(rtl)) {
+	background-position: left 1em center;
+	padding-left: 2.75em;
+	padding-right: 1em;
+}
+
 /*
  * Editor
  */
