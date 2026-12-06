@@ -425,8 +425,9 @@ add_action( 'enqueue_block_editor_assets', 'hemingway_blocks_enqueue_block_bindi
  *
  * Elements with a .has-heading-{level}-font-size class get the typography of that heading level from the global
  * styles (theme.json merged with changes made in the Site Editor), except the font size, which the class sets. The
- * Details summary, the header cells of tables and calendars, and the calendar caption get the Heading 6 typography,
- * font size included. The styles are generated, so they stay in sync when the heading styles change.
+ * Details summary gets the Heading 6 typography, font size included, and the header cells of tables and calendars and
+ * the calendar caption get it except the font size. The styles are generated, so they stay in sync when the heading
+ * styles change.
  *
  * @since Hemingway Blocks 1.0
  * @return void
@@ -443,16 +444,27 @@ function hemingway_blocks_heading_font_size_styles() {
 			(array) wp_get_global_styles( array( 'elements', 'h' . $level, 'typography' ) )
 		);
 
-		// The Details summary, the header cells of tables and calendars, and the calendar caption get all of the Heading 6
-		// typography, font size included. The calendar selector is stronger than :where(), to override the font weight from Core.
+		// The Details summary gets all of the Heading 6 typography, font size included.
 		if ( 6 === $level && $typography ) {
 			$summary_styles = wp_style_engine_get_styles(
 				array( 'typography' => $typography ),
-				array( 'selector' => ':root :where(.wp-block-calendar caption, .wp-block-details summary, .wp-block-table th), .wp-block-calendar table th' )
+				array( 'selector' => ':root :where(.wp-block-details summary)' )
 			);
 
 			if ( ! empty( $summary_styles['css'] ) ) {
 				$css .= $summary_styles['css'];
+			}
+
+			// The header cells of tables and calendars, and the calendar caption, get the Heading 6 typography except the font
+			// size, which table.css and calendar.css set in em, so it follows the font size of the table. The calendar selector
+			// is stronger than :where(), to override the font weight from Core.
+			$table_styles = wp_style_engine_get_styles(
+				array( 'typography' => array_diff_key( $typography, array( 'fontSize' => true ) ) ),
+				array( 'selector' => ':root :where(.wp-block-calendar caption, .wp-block-table th), .wp-block-calendar table th' )
+			);
+
+			if ( ! empty( $table_styles['css'] ) ) {
+				$css .= $table_styles['css'];
 			}
 		}
 

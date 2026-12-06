@@ -18,6 +18,12 @@
 	padding-bottom: 0.75em;
 }
 
+/* The Heading 6 size relative to the Small size of the calendar, like the header cells of the Table block, so the
+ * caption and the header cells scale with a font size set on the block. */
+.wp-block-calendar :is( caption, th ) {
+	font-size: 0.875em;
+}
+
 .wp-block-calendar th,
 .wp-block-calendar td {
 	padding: 0.5em 0.25em;
