@@ -1,0 +1,27 @@
+/* Titles, dates and authors in the accent font, like the post meta, with titles in the text color. The links in the
+ * excerpts keep the link styles of running text. */
+.wp-block-latest-posts__post-title {
+	font-family: var( --wp--preset--font-family--accent );
+	font-size: var( --wp--preset--font-size--medium );
+	line-height: 1.3;
+}
+
+.wp-block-latest-posts .wp-block-latest-posts__post-title {
+	color: var( --wp--preset--color--contrast-2 );
+	text-decoration: none;
+}
+
+.wp-block-latest-posts .wp-block-latest-posts__post-title:hover {
+	text-decoration: underline;
+}
+
+:is( .wp-block-latest-posts__post-date, .wp-block-latest-posts__post-author ) {
+	color: var( --wp--preset--color--contrast-3 );
+	font-family: var( --wp--preset--font-family--accent );
+	font-size: var( --wp--preset--font-size--x-small );
+	margin-top: 0.25em;
+}
+
+.wp-block-latest-posts__post-excerpt {
+	margin-top: 0.5em;
+}
