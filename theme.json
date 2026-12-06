@@ -743,6 +743,11 @@
 					}
 				}
 			},
+			"core/post-comments-form": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)"
+				}
+			},
 			"core/post-content": {
 				"elements": {
 					"h1": {
