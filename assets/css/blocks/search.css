@@ -4,7 +4,7 @@
 }
 
 .wp-block-search__button {
-	margin-left: .5em;
+	margin-inline-start: .5em;
 }
 
 /* BUTTON INSIDE */
@@ -47,7 +47,7 @@
 	background: transparent;
 	border-radius: calc( var(--wp--preset--border-radius--small) - 2px );
 	color: var(--wp--preset--color--contrast-3);
-	margin-left: 0;
+	margin-inline-start: 0;
 	padding: 0 calc( .75em - 4px );
 }
 
@@ -169,7 +169,7 @@
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button {
 	background-color: transparent;
 	color: inherit;
-	margin-left: 0;
+	margin-inline-start: 0;
 	padding-left: 0;
 	padding-right: 0;
 	position: relative;

@@ -4,7 +4,7 @@
 
 .wp-block-term-template.is-style-hemingway-blocks-terms-separated-clickable {
 	list-style: none;
-	padding-left: 0;
+	padding-inline-start: 0;
 }
 
 .is-style-hemingway-blocks-terms-separated-clickable > li {

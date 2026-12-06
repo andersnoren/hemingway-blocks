@@ -18,5 +18,5 @@
 }
 
 .wp-block-file * + .wp-block-file__button {
-	margin-left: 0;
+	margin-inline-start: 0;
 }

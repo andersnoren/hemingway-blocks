@@ -1,14 +1,14 @@
 /* Indent replies. */
 
 .wp-block-comment-template li > ol {
-	padding-left: min( 2.75rem, 7.2vw );
+	padding-inline-start: min( 2.75rem, 7.2vw );
 }
 
 /* Core's .wp-block-comment-template ol rule is meant for replies, but also removes the numbers from ordered lists in the comment text. */
 
 .wp-block-comment-template .wp-block-comment-content ol {
 	list-style-type: decimal;
-	padding-left: 1.5em;
+	padding-inline-start: 1.5em;
 }
 
 /* The reply form, when it moves into the comment list. WordPress sets its margins inline, so !important is needed to override them. */
@@ -37,12 +37,12 @@
 
 .is-style-hemingway-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) > ol {
 	--hemingway-blocks-comment-indent: calc( var(--hemingway-blocks-comment-parent-indent) + min( 2.75rem, 7.2vw ) );
-	padding-left: 0;
+	padding-inline-start: 0;
 }
 
 .is-style-hemingway-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) > :first-child {
 	border-top: 1px solid var(--wp--preset--color--contrast-5);
-	padding-left: var(--hemingway-blocks-comment-indent, 0px);
+	padding-inline-start: var(--hemingway-blocks-comment-indent, 0px);
 	padding-top: var(--wp--preset--spacing--60);
 }
 

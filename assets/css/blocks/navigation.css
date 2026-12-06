@@ -30,7 +30,7 @@
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon {
 	font: inherit;
 	height: auto;
-	margin-left: .4em;
+	margin-inline-start: .4em;
 	width: .9em;
 }
 
@@ -50,24 +50,24 @@
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container {
 	border: 1px solid var( --hemingway-blocks-line-color, color-mix( in srgb, currentColor 25%, transparent ) );
-	left: var(--wp--preset--spacing--40);
+	inset-inline-start: var(--wp--preset--spacing--40);
 }
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
-	left: 100%;
+	inset-inline-start: 100%;
 	top: 0;
 }
 
-/* Open the sub menus of the last top level item to the left, so they stay on screen. */
+/* Open the sub menus of the last top level item toward the start of the line, so they stay on screen. */
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .has-child:last-child > .wp-block-navigation__submenu-container {
-	left: auto;
-	right: var(--wp--preset--spacing--40);
+	inset-inline-end: var(--wp--preset--spacing--40);
+	inset-inline-start: auto;
 }
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
-	left: auto;
-	right: 100%;
+	inset-inline-end: 100%;
+	inset-inline-start: auto;
 }
 
 /* Core sets min-width: 200px on open sub menus with more specific selectors, so the minimum width is set on the items instead. */
