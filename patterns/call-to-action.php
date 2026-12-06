@@ -11,10 +11,10 @@
  */
 
 ?>
-<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Call to action', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|70","right":"var:preset|spacing|70"}},"border":{"radius":"var(--wp--preset--border-radius--small)"},"elements":{"link":{"color":{"text":"var:preset|color|contrast"}}}},"backgroundColor":"base-2","textColor":"contrast-2","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Call to action', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|70","right":"var:preset|spacing|70"}},"border":{"radius":"var(--wp--preset--border-radius--small)"},"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"}}}},"backgroundColor":"base-2","textColor":"contrast-2","layout":{"type":"default"}} -->
 <div class="wp-block-group has-contrast-2-color has-base-2-background-color has-text-color has-background has-link-color" style="border-radius:var(--wp--preset--border-radius--small);padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);padding-left:var(--wp--preset--spacing--70)">
-	<!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"0"}}},"textColor":"contrast","fontSize":"heading-3"} -->
-	<h2 class="wp-block-heading has-contrast-color has-text-color has-heading-3-font-size" style="margin-bottom:0"><?php echo esc_html_x( 'Never Miss a Post', 'Call to action pattern placeholder text', 'hemingway-blocks' ); ?></h2>
+	<!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"0"}}},"textColor":"contrast-2","fontSize":"heading-3"} -->
+	<h2 class="wp-block-heading has-contrast-2-color has-text-color has-heading-3-font-size" style="margin-bottom:0"><?php echo esc_html_x( 'Never Miss a Post', 'Call to action pattern placeholder text', 'hemingway-blocks' ); ?></h2>
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph -->
