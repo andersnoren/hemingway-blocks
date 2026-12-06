@@ -70,6 +70,11 @@
 	},
 	"styles": {
 		"blocks": {
+			"core/calendar": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--x-small)"
+				}
+			},
 			"core/post-terms": {
 				"variations": {
 					"hemingway-blocks-post-terms-category-icon": {
