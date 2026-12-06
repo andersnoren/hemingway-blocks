@@ -1126,7 +1126,7 @@
 			"h4": {
 				"spacing": {
 					"margin": {
-						"bottom": "var(--wp--preset--spacing--60)",
+						"bottom": "var(--wp--preset--spacing--50)",
 						"top": "var(--wp--preset--spacing--70)"
 					}
 				},
@@ -1137,7 +1137,7 @@
 			"h5": {
 				"spacing": {
 					"margin": {
-						"bottom": "var(--wp--preset--spacing--60)",
+						"bottom": "var(--wp--preset--spacing--50)",
 						"top": "var(--wp--preset--spacing--70)"
 					}
 				},
@@ -1148,7 +1148,7 @@
 			"h6": {
 				"spacing": {
 					"margin": {
-						"bottom": "var(--wp--preset--spacing--60)",
+						"bottom": "var(--wp--preset--spacing--50)",
 						"top": "var(--wp--preset--spacing--70)"
 					}
 				},
