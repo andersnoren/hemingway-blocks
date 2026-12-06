@@ -1,21 +1,16 @@
 /* A quotation mark above the quote: the theme's quote icon, in the text color, so it looks the same in every font
- * pairing and works on any background. It's a block of its own above the text, placed to follow the text alignment
- * (centered by default). Screen readers skip it. */
+ * pairing and works on any background. It's an inline block on a line of its own, so the text alignment places it.
+ * Its bottom margin counts toward the height of that line, so the quote starts half a line below the mark at any line
+ * height up to 1.5. The width keeps the icon's proportions. Screen readers skip it. */
 .wp-block-pullquote::before {
 	background-color: currentColor;
 	content: "";
-	display: block;
+	display: inline-block;
 	height: 1em;
 	margin-bottom: 0.5em;
-	mask: url(../../icons/quote.svg) center top / contain no-repeat;
-}
-
-.wp-block-pullquote.has-text-align-left::before {
-	mask-position: left top;
-}
-
-.wp-block-pullquote.has-text-align-right::before {
-	mask-position: right top;
+	mask: url(../../icons/quote.svg) center / contain no-repeat;
+	vertical-align: top;
+	width: 1.274em;
 }
 
 @media ( forced-colors: active ) {
