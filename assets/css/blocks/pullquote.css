@@ -1,0 +1,14 @@
+/* A large opening quotation mark above the quote, in the slash color. It spans the block, so it follows the text
+ * alignment: centered by default. Screen readers skip it. The space for it is the top padding set in theme.json. */
+.wp-block-pullquote {
+	position: relative;
+}
+
+.wp-block-pullquote::before {
+	color: var( --wp--preset--color--contrast-4 );
+	content: "“" / "";
+	font-size: 3em;
+	inset: 0 0 auto;
+	line-height: 1;
+	position: absolute;
+}

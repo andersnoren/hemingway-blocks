@@ -327,6 +327,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/post-navigation-link' => 'post-navigation-link',
 			'core/post-template'        => 'post-template',
 			'core/post-terms'           => 'post-terms',
+			'core/pullquote'            => 'pullquote',
 			'core/query-pagination'     => 'query-pagination',
 			'core/rss'                  => 'rss',
 			'core/search'               => 'search',

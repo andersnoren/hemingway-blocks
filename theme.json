@@ -896,7 +896,7 @@
 					},
 					"padding": {
 						"bottom": "var(--wp--preset--spacing--40)",
-						"top": "var(--wp--preset--spacing--40)"
+						"top": "var(--wp--preset--spacing--80)"
 					}
 				},
 				"typography": {
