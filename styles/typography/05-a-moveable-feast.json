@@ -195,6 +195,11 @@
 						}
 					}
 				}
+			},
+			"core/pullquote": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)"
+				}
 			}
 		},
 		"elements": {
