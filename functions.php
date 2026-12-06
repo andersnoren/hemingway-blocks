@@ -77,6 +77,14 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/column',
+			array(
+				'name'  => 'hemingway-blocks-column-square',
+				'label' => __( 'Square', 'hemingway-blocks' ),
+			)
+		);
+
+		register_block_style(
 			'core/navigation',
 			array(
 				'name'  => 'hemingway-blocks-navigation-slash-separator',
@@ -379,6 +387,16 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 				)
 			);
 		}
+
+		wp_enqueue_block_style(
+			'core/column',
+			array(
+				'handle' => 'hemingway-blocks-column-square',
+				'src'    => get_template_directory_uri() . '/assets/css/block-styles/column-square.css',
+				'path'   => get_template_directory() . '/assets/css/block-styles/column-square.css',
+				'ver'    => $theme_version,
+			)
+		);
 	}
 endif;
 
