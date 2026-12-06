@@ -111,16 +111,6 @@
 				"typography": {
 					"fontWeight": "700"
 				}
-			},
-			"textInput": {
-				"typography": {
-					"fontFamily": "inherit"
-				}
-			},
-			"select": {
-				"typography": {
-					"fontFamily": "inherit"
-				}
 			}
 		}
 	}

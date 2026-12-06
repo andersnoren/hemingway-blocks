@@ -105,16 +105,6 @@
 				"typography": {
 					"fontWeight": "500"
 				}
-			},
-			"select": {
-				"typography": {
-					"fontFamily": "inherit"
-				}
-			},
-			"textInput": {
-				"typography": {
-					"fontFamily": "inherit"
-				}
 			}
 		}
 	}

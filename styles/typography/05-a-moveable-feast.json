@@ -210,16 +210,6 @@
 					"letterSpacing": "0",
 					"textTransform": "none"
 				}
-			},
-			"textInput": {
-				"typography": {
-					"fontFamily": "inherit"
-				}
-			},
-			"select": {
-				"typography": {
-					"fontFamily": "inherit"
-				}
 			}
 		}
 	}
