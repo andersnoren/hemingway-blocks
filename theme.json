@@ -1098,7 +1098,8 @@
 					}
 				},
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--heading-1)"
+					"fontSize": "var(--wp--preset--font-size--heading-1)",
+					"letterSpacing": "-0.02em"
 				}
 			},
 			"h2": {
