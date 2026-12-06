@@ -91,9 +91,9 @@
 			}
 		},
 		"elements": {
-			"heading": {
+			"caption": {
 				"typography": {
-					"fontWeight": "500"
+					"fontSize": "var(--wp--preset--font-size--xx-small)"
 				}
 			},
 			"h6": {
@@ -101,12 +101,17 @@
 					"fontWeight": "500"
 				}
 			},
-			"textInput": {
+			"heading": {
+				"typography": {
+					"fontWeight": "500"
+				}
+			},
+			"select": {
 				"typography": {
 					"fontFamily": "inherit"
 				}
 			},
-			"select": {
+			"textInput": {
 				"typography": {
 					"fontFamily": "inherit"
 				}
