@@ -2,9 +2,9 @@
 /**
  * Title: Contact page
  * Slug: hemingway-blocks/page-contact
- * Description: A contact page with an introduction, an outlined box for a contact form, an email address, social icons and a note on response times.
+ * Description: A contact page with an introduction, contact details with social icons next to a space for an image or map, and an outlined box for a contact form.
  * Categories: contact
- * Keywords: contact, email, form, get in touch, message
+ * Keywords: contact, email, phone, address, map, form, get in touch, message
  * Block Types: core/post-content
  * Post Types: page
  * Viewport Width: 1200
@@ -23,6 +23,58 @@
 	<p><?php echo esc_html_x( 'Use this page to tell readers how to reach you and what kind of messages you welcome. If you work with clients or take on collaborations, this is a good place to say so.', 'Contact page pattern placeholder text', 'hemingway-blocks' ); ?></p>
 	<!-- /wp:paragraph -->
 
+	<!-- wp:columns {"metadata":{"name":"<?php echo esc_attr_x( 'Contact details', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":{"top":"0","left":"0"},"margin":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}},"border":{"radius":"var(--wp--preset--border-radius--small)"},"css":"overflow: hidden;"}} -->
+	<div class="wp-block-columns has-custom-css" style="border-radius:var(--wp--preset--border-radius--small);margin-top:var(--wp--preset--spacing--70);margin-bottom:var(--wp--preset--spacing--70)">
+		<!-- wp:column {"width":"33.33%","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|60"},"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"backgroundColor":"contrast","textColor":"base","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between","justifyContent":"stretch","flexWrap":"nowrap"}} -->
+		<div class="wp-block-column has-base-color has-contrast-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60);flex-basis:33.33%">
+			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->
+			<div class="wp-block-group">
+				<!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"0"}}},"fontSize":"heading-6"} -->
+				<h2 class="wp-block-heading has-heading-6-font-size" style="margin-bottom:0"><?php echo esc_html_x( 'Contact Details', 'Contact page pattern heading', 'hemingway-blocks' ); ?></h2>
+				<!-- /wp:heading -->
+
+				<!-- wp:paragraph -->
+				<p><a href="mailto:hello@example.com"><?php echo esc_html_x( 'hello@example.com', 'Contact page pattern placeholder email address', 'hemingway-blocks' ); ?></a></p>
+				<!-- /wp:paragraph -->
+
+				<!-- wp:paragraph -->
+				<p><a href="tel:+15555550100"><?php echo esc_html_x( '+1 555 555 0100', 'Contact page pattern placeholder phone number', 'hemingway-blocks' ); ?></a></p>
+				<!-- /wp:paragraph -->
+
+				<!-- wp:paragraph -->
+				<p><?php echo esc_html_x( '123 Example Street, Springfield', 'Contact page pattern placeholder address', 'hemingway-blocks' ); ?></p>
+				<!-- /wp:paragraph -->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- wp:social-links {"iconColor":"base","className":"is-style-logos-only"} -->
+			<ul class="wp-block-social-links is-style-logos-only">
+				<!-- wp:social-link {"url":"mailto:hello@example.com","service":"mail"} /-->
+
+				<!-- wp:social-link {"url":"https://mastodon.social/@example","service":"mastodon"} /-->
+
+				<!-- wp:social-link {"url":"https://bsky.app/profile/example.com","service":"bluesky"} /-->
+
+				<!-- wp:social-link {"url":"https://www.instagram.com/example/","service":"instagram"} /-->
+			</ul>
+			<!-- /wp:social-links -->
+		</div>
+		<!-- /wp:column -->
+
+		<!-- wp:column {"width":"66.66%"} -->
+		<div class="wp-block-column" style="flex-basis:66.66%">
+			<!-- wp:cover {"overlayColor":"contrast-2","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"1"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+			<div class="wp-block-cover" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)"><span aria-hidden="true" class="wp-block-cover__background has-contrast-2-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container">
+				<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
+				<p class="has-text-align-center"><?php echo esc_html_x( 'Add your image or map embed here.', 'Contact page pattern placeholder text', 'hemingway-blocks' ); ?></p>
+				<!-- /wp:paragraph -->
+			</div></div>
+			<!-- /wp:cover -->
+		</div>
+		<!-- /wp:column -->
+	</div>
+	<!-- /wp:columns -->
+
 	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Contact form', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"border":{"color":"var(--hemingway-blocks-line-color, var(--wp--preset--color--contrast-5))","width":"1px","style":"solid","radius":"var(--wp--preset--border-radius--small)"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"margin":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"default"}} -->
 	<div class="wp-block-group has-border-color" style="border-color:var(--hemingway-blocks-line-color, var(--wp--preset--color--contrast-5));border-style:solid;border-width:1px;border-radius:var(--wp--preset--border-radius--small);margin-top:var(--wp--preset--spacing--70);margin-bottom:var(--wp--preset--spacing--70);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
 		<!-- wp:heading {"style":{"spacing":{"margin":{"top":"0"}}},"fontSize":"heading-6"} -->
@@ -34,25 +86,5 @@
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->
-
-	<!-- wp:heading -->
-	<h2 class="wp-block-heading"><?php echo esc_html_x( 'Other Ways to Reach Me', 'Contact page pattern heading', 'hemingway-blocks' ); ?></h2>
-	<!-- /wp:heading -->
-
-	<!-- wp:paragraph -->
-	<p><?php echo wp_kses_post( _x( 'Email me at <a href="mailto:hello@example.com">hello@example.com</a>, or find me on the sites below. I usually reply within a few days.', 'Contact page pattern placeholder text', 'hemingway-blocks' ) ); ?></p>
-	<!-- /wp:paragraph -->
-
-	<!-- wp:social-links {"iconColor":"contrast-2","className":"is-style-logos-only","style":{"spacing":{"margin":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
-	<ul class="wp-block-social-links has-icon-color is-style-logos-only" style="margin-top:var(--wp--preset--spacing--60);margin-bottom:var(--wp--preset--spacing--60)">
-		<!-- wp:social-link {"url":"mailto:hello@example.com","service":"mail"} /-->
-
-		<!-- wp:social-link {"url":"https://mastodon.social/@example","service":"mastodon"} /-->
-
-		<!-- wp:social-link {"url":"https://bsky.app/profile/example.com","service":"bluesky"} /-->
-
-		<!-- wp:social-link {"url":"https://www.instagram.com/example/","service":"instagram"} /-->
-	</ul>
-	<!-- /wp:social-links -->
 </div>
 <!-- /wp:group -->
