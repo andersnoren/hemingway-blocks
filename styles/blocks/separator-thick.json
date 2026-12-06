@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Thick",
+	"slug": "hemingway-blocks-separator-thick",
+	"blockTypes": [
+		"core/separator"
+	],
+	"styles": {
+		"border": {
+			"radius": "2px",
+			"width": "0 0 4px 0"
+		}
+	}
+}

@@ -1046,9 +1046,8 @@
 			"core/separator": {
 				"border": {
 					"color": "currentColor",
-					"radius": "2px",
 					"style": "solid",
-					"width": "0 0 4px 0"
+					"width": "0 0 1px 0"
 				},
 				"color": {
 					"text": "var(--wp--preset--color--contrast-5)"
