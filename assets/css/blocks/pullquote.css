@@ -1,15 +1,17 @@
-/* A large opening quotation mark above the quote, in the text color, so it works on any background. It spans the
- * block, so it follows the text alignment: centered by default. Screen readers skip it. The space for it is the top
- * padding set in theme.json. */
-.wp-block-pullquote {
-	position: relative;
+/* A large opening quotation mark above the quote, in the text color, so it works on any background. It's a block of
+ * its own above the text, so it follows the text alignment (centered by default) and needs no padding to make room for
+ * it. Its box is cut to the top half of the line, where the mark sits, and pulled up by the empty space above the
+ * mark. Screen readers skip it. */
+.wp-block-pullquote::before {
+	content: "“" / "";
+	display: block;
+	font-size: 3em;
+	height: 0.5em;
+	line-height: 1;
+	margin-top: -0.125em;
 }
 
-.wp-block-pullquote::before {
-	color: inherit;
-	content: "“" / "";
-	font-size: 3em;
-	inset: 0 0 auto;
-	line-height: 1;
-	position: absolute;
+/* No padding by default (theme.json), and padding inside a background. Padding set on the block still wins. */
+.wp-block-pullquote.has-background {
+	padding: var( --wp--preset--spacing--60 );
 }

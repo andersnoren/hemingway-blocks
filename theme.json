@@ -895,8 +895,10 @@
 						"top": "var(--wp--preset--spacing--70)"
 					},
 					"padding": {
-						"bottom": "var(--wp--preset--spacing--40)",
-						"top": "var(--wp--preset--spacing--80)"
+						"bottom": "0",
+						"left": "0",
+						"right": "0",
+						"top": "0"
 					}
 				},
 				"typography": {
