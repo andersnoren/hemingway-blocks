@@ -102,7 +102,7 @@ Photo by Philipp Reiner, “Brown bare trees near gray wooden house”
 License: CC0 Public Domain (published on Unsplash in December 2013, before the 2017 change to the Unsplash license, when its photos were released under CC0)
 
 Icons (assets/icons/)
-Slash, arrow, folder and comment icons, made for Hemingway Blocks by Anders Norén.
+Slash, arrow, folder, comment and quotation mark icons, made for Hemingway Blocks by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
 Placeholder images (assets/images/placeholders/)

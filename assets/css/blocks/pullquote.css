@@ -1,13 +1,27 @@
-/* A large opening quotation mark above the quote, in the body font and the text color, so it works on any background.
- * It's a block of its own above the text, so it follows the text alignment (centered by default) and needs no padding
- * to make room for it. Its box is cut to the top half of the line, where the mark sits. Screen readers skip it. */
+/* A quotation mark above the quote: the theme's quote icon, in the text color, so it looks the same in every font
+ * pairing and works on any background. It's a block of its own above the text, placed to follow the text alignment
+ * (centered by default). Screen readers skip it. */
 .wp-block-pullquote::before {
-	content: "“" / "";
+	background-color: currentColor;
+	content: "";
 	display: block;
-	font-family: var( --wp--preset--font-family--body );
-	font-size: 3em;
-	height: 0.5em;
-	line-height: 1;
+	height: 1em;
+	margin-bottom: 0.5em;
+	mask: url(../../icons/quote.svg) center top / contain no-repeat;
+}
+
+.wp-block-pullquote.has-text-align-left::before {
+	mask-position: left top;
+}
+
+.wp-block-pullquote.has-text-align-right::before {
+	mask-position: right top;
+}
+
+@media ( forced-colors: active ) {
+	.wp-block-pullquote::before {
+		background-color: CanvasText;
+	}
 }
 
 /* No padding by default (theme.json), and padding inside a background. Padding set on the block still wins. */

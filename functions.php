@@ -246,6 +246,7 @@ if ( ! function_exists( 'hemingway_blocks_icons' ) ) :
 			'arrow-up'    => __( 'Arrow up', 'hemingway-blocks' ),
 			'comment'     => __( 'Comment', 'hemingway-blocks' ),
 			'folder'      => __( 'Folder', 'hemingway-blocks' ),
+			'quote'       => __( 'Quotation mark', 'hemingway-blocks' ),
 			'slash'       => __( 'Slash', 'hemingway-blocks' ),
 		);
 
