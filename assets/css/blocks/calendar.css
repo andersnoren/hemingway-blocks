@@ -12,6 +12,12 @@
 	background: none;
 }
 
+/* The caption with the month gets the Heading 6 typography from functions.php, and the space below it that captions
+ * get above them. */
+.wp-block-calendar caption {
+	padding-bottom: 0.75em;
+}
+
 .wp-block-calendar th,
 .wp-block-calendar td {
 	padding: 0.5em 0.25em;
