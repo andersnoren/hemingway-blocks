@@ -7,7 +7,7 @@
 			"palette": [
 				{
 					"color": "#f7f2e8",
-					"name": "Base 1",
+					"name": "Base",
 					"slug": "base"
 				},
 				{
@@ -17,7 +17,7 @@
 				},
 				{
 					"color": "#123532",
-					"name": "Contrast 1",
+					"name": "Contrast",
 					"slug": "contrast"
 				},
 				{
