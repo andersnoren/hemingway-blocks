@@ -573,3 +573,29 @@ function hemingway_blocks_comments_link_count( $block_content, $block, $instance
 	);
 }
 add_filter( 'render_block_core/post-comments-link', 'hemingway_blocks_comments_link_count', 10, 3 );
+
+
+/**
+ * Style the "more" link as a button, with "Continue reading" as its default text.
+ *
+ * The More block outputs a classic link with no block wrapper, so theme.json can't reach it. The element button class
+ * gives it the button styles from the global styles, like in the classic theme. Custom text set in the More block is
+ * kept.
+ *
+ * @since Hemingway Blocks 1.0
+ *
+ * @param string $more_link      The "more" link markup.
+ * @param string $more_link_text The text of the link.
+ * @return string The filtered "more" link markup.
+ */
+function hemingway_blocks_more_link( $more_link, $more_link_text ) {
+
+	$more_link = str_replace( 'class="more-link"', 'class="more-link wp-element-button"', $more_link );
+
+	if ( str_contains( $more_link_text, __( '(more&hellip;)' ) ) ) { // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- Core's string, to match Core's default text.
+		$more_link = str_replace( __( '(more&hellip;)' ), esc_html__( 'Continue reading', 'hemingway-blocks' ), $more_link ); // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- Core's string.
+	}
+
+	return $more_link;
+}
+add_filter( 'the_content_more_link', 'hemingway_blocks_more_link', 10, 2 );
