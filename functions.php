@@ -27,7 +27,7 @@ add_action( 'after_setup_theme', 'hemingway_blocks_setup' );
  * @return void
  */
 function hemingway_blocks_styles() {
-	wp_enqueue_style( 'hemingway-blocks-styles', get_template_directory_uri() . '/style.css', array(), wp_get_theme( 'hemingway-blocks' )->get( 'Version' ) );
+	wp_enqueue_style( 'hemingway-blocks-styles', get_template_directory_uri() . '/style.css', array(), wp_get_theme( get_template() )->get( 'Version' ) );
 }
 add_action( 'wp_enqueue_scripts', 'hemingway_blocks_styles' );
 
@@ -301,7 +301,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 	 */
 	function hemingway_blocks_block_stylesheets() {
 
-		$theme_version = wp_get_theme( 'hemingway-blocks' )->get( 'Version' );
+		$theme_version = wp_get_theme( get_template() )->get( 'Version' );
 
 		/* BLOCKS */
 
@@ -414,7 +414,7 @@ add_action( 'init', 'hemingway_blocks_register_block_bindings' );
  * @return void
  */
 function hemingway_blocks_enqueue_block_bindings_script() {
-	wp_enqueue_script( 'hemingway-blocks-block-bindings', get_template_directory_uri() . '/assets/js/block-bindings.js', array( 'wp-blocks' ), wp_get_theme( 'hemingway-blocks' )->get( 'Version' ), true );
+	wp_enqueue_script( 'hemingway-blocks-block-bindings', get_template_directory_uri() . '/assets/js/block-bindings.js', array( 'wp-blocks' ), wp_get_theme( get_template() )->get( 'Version' ), true );
 	wp_add_inline_script( 'hemingway-blocks-block-bindings', 'window.hemingwayBlocksBindings = ' . wp_json_encode( array( 'copyright' => hemingway_blocks_get_copyright() ) ) . ';', 'before' );
 }
 add_action( 'enqueue_block_editor_assets', 'hemingway_blocks_enqueue_block_bindings_script' );
@@ -489,7 +489,7 @@ function hemingway_blocks_heading_font_size_styles() {
 		return;
 	}
 
-	wp_register_style( 'hemingway-blocks-heading-font-sizes', false, array(), wp_get_theme( 'hemingway-blocks' )->get( 'Version' ) );
+	wp_register_style( 'hemingway-blocks-heading-font-sizes', false, array(), wp_get_theme( get_template() )->get( 'Version' ) );
 	wp_add_inline_style( 'hemingway-blocks-heading-font-sizes', $css );
 	wp_enqueue_style( 'hemingway-blocks-heading-font-sizes' );
 }
