@@ -6,29 +6,13 @@
 
 	<!-- wp:group {"align":"full","style":{"spacing":{"blockGap":"var:preset|spacing|80"}},"layout":{"type":"constrained"}} -->
 	<div class="wp-block-group alignfull">
-		<!-- wp:group {"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"constrained"}} -->
-		<div class="wp-block-group">
-			<!-- wp:post-title {"level":1} /-->
-
-			<!-- wp:template-part {"slug":"post-meta"} /-->
-		</div>
-		<!-- /wp:group -->
+		<!-- wp:pattern {"slug":"hemingway-blocks/hidden-post-header"} /-->
 
 		<!-- wp:post-content {"align":"full","layout":{"type":"constrained"}} /-->
 	</div>
 	<!-- /wp:group -->
 
-	<!-- wp:group {"metadata":{"name":"Post terms"},"style":{"spacing":{"blockGap":"var:preset|spacing|50","margin":{"top":"var:preset|spacing|90"}}},"layout":{"type":"default"}} -->
-	<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--90)">
-		<!-- wp:post-terms {"term":"category","separator":", ","className":"is-style-hemingway-blocks-post-terms-category-icon"} /-->
-
-		<!-- wp:post-terms {"term":"post_tag","separator":"  ","className":"is-style-hemingway-blocks-post-terms-styled-tags"} /-->
-	</div>
-	<!-- /wp:group -->
-
-	<!-- wp:pattern {"slug":"hemingway-blocks/hidden-post-navigation"} /-->
-
-	<!-- wp:pattern {"slug":"hemingway-blocks/hidden-comments"} /-->
+	<!-- wp:pattern {"slug":"hemingway-blocks/hidden-post-footer"} /-->
 
 	<!-- wp:pattern {"slug":"hemingway-blocks/hidden-keep-reading"} /-->
 </main>
