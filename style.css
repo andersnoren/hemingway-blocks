@@ -67,10 +67,11 @@ a:is( :hover, :focus-visible ),
 	line-height: 1.3;
 }
 
-/* Drop cap in the Accent font, at the weight of the paragraph instead of the thin weight from WordPress. */
+/* Drop cap in the Accent font, a bit smaller and heavier than the 8.4em and thin weight from WordPress. */
 .has-drop-cap:not(:focus)::first-letter {
 	font-family: var(--wp--preset--font-family--accent);
-	font-weight: inherit;
+	font-size: 7.7em;
+	font-weight: 300;
 }
 
 /* Hide the comments link group in the post meta, with its separator, when comments are closed and the Comments Link block outputs nothing. */
