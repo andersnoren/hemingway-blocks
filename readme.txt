@@ -113,22 +113,19 @@ License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
 Header image: the default header image, credited above.
 
-The images below are from the Twenty Twenty-Five theme, where they are credited as free public domain CC0 images.
+The images below are from the WordPress.org Photo Directory.
 License: CC0 https://creativecommons.org/publicdomain/zero/1.0/
 
-Post image (cropped)
-Person typing on a typewriter
-https://www.rawpixel.com/image/12240004/photo-image-face-person-technology
+Post image and first recent posts thumbnail (cropped)
+“An old typewriter” by Ivan Tsoma
+https://wordpress.org/photos/photo/526651a304/
 
-Recent posts thumbnails
-Parthenon op de Akropolis in Athene (westzijde) (c. 1880 - c. 1890) by Rhomaides Frères
-https://www.rawpixel.com/image/13759051
+Recent posts thumbnails (cropped)
+A stack of four books on a wooden desk, by Faisal Ahammad
+https://wordpress.org/photos/photo/667aedd41a/
 
-Near East Dallas Creek, 05/1972, by Boyd Norton
-https://www.rawpixel.com/image/8802688
-
-Marshland birds at the Lake Havasu National Wildlife Refuge
-https://www.rawpixel.com/image/8799403
+A pen on an open notebook, by David Chandra Purnama
+https://wordpress.org/photos/photo/632620a981/
 
 == Changelog ==
 
