@@ -146,6 +146,11 @@
 					"slug": "body-margin"
 				},
 				{
+					"name": "Grid Gutter",
+					"size": "5%",
+					"slug": "grid-gutter"
+				},
+				{
 					"name": "Hero Padding",
 					"size": "clamp( 30px, 10vw, 100px )",
 					"slug": "hero-padding"
@@ -465,7 +470,7 @@
 			"core/columns": {
 				"spacing": {
 					"blockGap": {
-						"left": "5%",
+						"left": "var(--wp--preset--spacing--grid-gutter)",
 						"top": "var(--wp--preset--spacing--70)"
 					},
 					"margin": {
