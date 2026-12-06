@@ -18,3 +18,12 @@
 .wp-block-comments-pagination-next:not(:has(.wp-block-comments-pagination-next-arrow))::after {
 	margin-inline-start: 1em;
 }
+
+/* In right-to-left languages, previous points right and next points left. */
+.wp-block-comments-pagination-previous:not(:has(.wp-block-comments-pagination-previous-arrow)):dir(rtl)::before {
+	mask-image: url(../../icons/arrow-right.svg);
+}
+
+.wp-block-comments-pagination-next:not(:has(.wp-block-comments-pagination-next-arrow)):dir(rtl)::after {
+	mask-image: url(../../icons/arrow-left.svg);
+}
