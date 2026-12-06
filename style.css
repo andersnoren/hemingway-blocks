@@ -90,6 +90,16 @@ a:is( :hover, :focus-visible ),
 	width: 1em;
 }
 
+/* The "more" link is a button (see functions.php). It sits inline in a paragraph, so it needs to be an inline block to
+ * take up its height, and the paragraph gets the space above that buttons get. */
+.more-link.wp-element-button {
+	display: inline-block;
+}
+
+.wp-block-post-content p:has( > .more-link ) {
+	margin-top: var(--wp--preset--spacing--60);
+}
+
 /*
  * Lines
  */
