@@ -40,13 +40,13 @@
 
 			<!-- wp:social-links {"iconColor":"contrast","className":"is-style-logos-only","style":{"spacing":{"margin":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
 			<ul class="wp-block-social-links has-icon-color is-style-logos-only" style="margin-top:var(--wp--preset--spacing--60);margin-bottom:var(--wp--preset--spacing--60)">
-				<!-- wp:social-link {"url":"","service":"mail"} /-->
+				<!-- wp:social-link {"url":"mailto:hello@example.com","service":"mail"} /-->
 
-				<!-- wp:social-link {"url":"","service":"mastodon"} /-->
+				<!-- wp:social-link {"url":"https://mastodon.social/@example","service":"mastodon"} /-->
 
-				<!-- wp:social-link {"url":"","service":"bluesky"} /-->
+				<!-- wp:social-link {"url":"https://bsky.app/profile/example.com","service":"bluesky"} /-->
 
-				<!-- wp:social-link {"url":"","service":"instagram"} /-->
+				<!-- wp:social-link {"url":"https://www.instagram.com/example/","service":"instagram"} /-->
 			</ul>
 			<!-- /wp:social-links -->
 		</div>
