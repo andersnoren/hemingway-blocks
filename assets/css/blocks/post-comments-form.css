@@ -1,7 +1,6 @@
 .comment-notes,
 .logged-in-as {
 	color: inherit;
-	font-size: var(--wp--preset--font-size--small);
 	margin: var( --wp--preset--spacing--40 ) 0 var( --wp--preset--spacing--60 )
 }
 
