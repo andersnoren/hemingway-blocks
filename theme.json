@@ -1011,6 +1011,9 @@
 				}
 			},
 			"core/tab-list": {
+				"spacing": {
+					"blockGap": "var(--wp--preset--spacing--50)"
+				},
 				"typography": {
 					"fontFamily": { "ref": "styles.elements.h6.typography.fontFamily" },
 					"fontSize": { "ref": "styles.elements.h6.typography.fontSize" },
@@ -1018,6 +1021,15 @@
 					"letterSpacing": { "ref": "styles.elements.h6.typography.letterSpacing" },
 					"lineHeight": { "ref": "styles.elements.heading.typography.lineHeight" },
 					"textTransform": { "ref": "styles.elements.h6.typography.textTransform" }
+				}
+			},
+			"core/tabs": {
+				"spacing": {
+					"blockGap": "var(--wp--preset--spacing--50)",
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--60)",
+						"top": "var(--wp--preset--spacing--60)"
+					}
 				}
 			},
 			"core/table": {

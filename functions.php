@@ -325,6 +325,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/query-pagination'     => 'query-pagination',
 			'core/search'               => 'search',
 			'core/separator'            => 'separator',
+			'core/tab-list'             => 'tab-list',
 			'core/table'                => 'table',
 			'core/term-count'           => 'term-count',
 			'core/term-template'        => 'term-template',
