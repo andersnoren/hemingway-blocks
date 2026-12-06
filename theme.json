@@ -1020,6 +1020,11 @@
 					"lineHeight": { "ref": "styles.elements.heading.typography.lineHeight" }
 				}
 			},
+			"core/social-links": {
+				"spacing": {
+					"blockGap": "0.5em"
+				}
+			},
 			"core/tab-list": {
 				"spacing": {
 					"blockGap": "var(--wp--preset--spacing--50)"
