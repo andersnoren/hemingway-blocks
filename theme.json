@@ -401,7 +401,7 @@
 			},
 			"core/calendar": {
 				"color": {
-					"text": "var(--wp--preset--color--contrast)"
+					"text": "var(--wp--preset--color--contrast-2)"
 				},
 				"spacing": {
 					"margin": {

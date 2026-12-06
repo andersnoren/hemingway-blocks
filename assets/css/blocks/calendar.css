@@ -1,0 +1,23 @@
+/* Like the Table block: the text color from theme.json instead of Core's gray, lines in the line color of the
+ * background, and header cells without a background. Header cells get the Heading 6 typography from functions.php. */
+.wp-block-calendar table:not( .has-text-color ) {
+	color: inherit;
+}
+
+.wp-block-calendar table:not( .has-text-color ) :is( th, td ) {
+	border-color: var( --hemingway-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
+}
+
+.wp-block-calendar table:not( .has-background ) th {
+	background: none;
+}
+
+.wp-block-calendar th,
+.wp-block-calendar td {
+	padding: 0.5em 0.25em;
+}
+
+/* Numbers line up in columns. */
+.wp-block-calendar td {
+	font-variant-numeric: tabular-nums;
+}

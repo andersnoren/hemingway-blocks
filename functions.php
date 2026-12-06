@@ -308,6 +308,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		$hemingway_blocks_styled_blocks = array(
 			'core/accordion-heading'    => 'accordion-heading',
 			'core/button'               => 'button',
+			'core/calendar'             => 'calendar',
 			'core/comments'             => 'comments',
 			'core/comments-pagination'  => 'comments-pagination',
 			'core/cover'                => 'cover',
@@ -422,9 +423,9 @@ add_action( 'enqueue_block_editor_assets', 'hemingway_blocks_enqueue_block_bindi
 /**
  * Give the heading font size classes the typography of the matching heading level.
  *
- * Elements with a .has-heading-{level}-font-size class get the typography of that heading level from the
- * global styles (theme.json merged with changes made in the Site Editor), except the font size, which the
- * class sets. The Details summary and table header cells get the Heading 6 typography, font size included. The
+ * Elements with a .has-heading-{level}-font-size class get the typography of that heading level from the global
+ * styles (theme.json merged with changes made in the Site Editor), except the font size, which the class sets. The
+ * Details summary and the header cells of tables and calendars get the Heading 6 typography, font size included. The
  * styles are generated, so they stay in sync when the heading styles change.
  *
  * @since Hemingway Blocks 1.0
@@ -442,11 +443,12 @@ function hemingway_blocks_heading_font_size_styles() {
 			(array) wp_get_global_styles( array( 'elements', 'h' . $level, 'typography' ) )
 		);
 
-		// The Details summary and table header cells get all of the Heading 6 typography, font size included.
+		// The Details summary and the header cells of tables and calendars get all of the Heading 6 typography, font size
+		// included. The calendar selector is stronger than :where(), to override the font weight from Core.
 		if ( 6 === $level && $typography ) {
 			$summary_styles = wp_style_engine_get_styles(
 				array( 'typography' => $typography ),
-				array( 'selector' => ':root :where(.wp-block-details summary, .wp-block-table th)' )
+				array( 'selector' => ':root :where(.wp-block-details summary, .wp-block-table th), .wp-block-calendar table th' )
 			);
 
 			if ( ! empty( $summary_styles['css'] ) ) {
