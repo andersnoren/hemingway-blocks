@@ -333,6 +333,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/rss'                  => 'rss',
 			'core/search'               => 'search',
 			'core/separator'            => 'separator',
+			'core/social-links'         => 'social-links',
 			'core/tab-list'             => 'tab-list',
 			'core/table'                => 'table',
 			'core/tag-cloud'            => 'tag-cloud',

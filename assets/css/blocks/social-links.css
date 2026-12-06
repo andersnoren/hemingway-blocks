@@ -1,0 +1,4 @@
+/* Logos only, without an icon color: the icons take the text color around them instead of each service's brand color. */
+:where(.wp-block-social-links.is-style-logos-only:not(.has-icon-color)) .wp-social-link {
+	color: inherit;
+}

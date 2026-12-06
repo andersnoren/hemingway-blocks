@@ -43,8 +43,8 @@
 	<p><?php echo wp_kses_post( _x( 'Email me at <a href="mailto:hello@example.com">hello@example.com</a>, or find me on the sites below. I usually reply within a few days.', 'Contact page pattern placeholder text', 'hemingway-blocks' ) ); ?></p>
 	<!-- /wp:paragraph -->
 
-	<!-- wp:social-links {"iconColor":"contrast","className":"is-style-logos-only","style":{"spacing":{"margin":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
-	<ul class="wp-block-social-links has-icon-color is-style-logos-only" style="margin-top:var(--wp--preset--spacing--60);margin-bottom:var(--wp--preset--spacing--60)">
+	<!-- wp:social-links {"className":"is-style-logos-only","style":{"spacing":{"margin":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
+	<ul class="wp-block-social-links is-style-logos-only" style="margin-top:var(--wp--preset--spacing--60);margin-bottom:var(--wp--preset--spacing--60)">
 		<!-- wp:social-link {"url":"","service":"mail"} /-->
 
 		<!-- wp:social-link {"url":"","service":"mastodon"} /-->
