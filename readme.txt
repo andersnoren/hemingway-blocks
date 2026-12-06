@@ -12,7 +12,7 @@ Short sentences. Plain words. No clutter. A blog theme in the spirit of its name
 
 == Description ==
 
-Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in the spirit of its namesake, rebuilt from the classic Hemingway theme as a block theme. It keeps the boxed site title over a full-width header image with a parallax effect, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor. It comes with five color schemes and five font pairings, most of them named after Hemingway’s stories and novels. One of the pairings uses the original Hemingway fonts. Patterns for headers, footers, post lists, and About and Archives pages are included, along with page templates with and without the sidebar. It’s built to meet the WordPress.org accessibility-ready requirements.
+Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in the spirit of its namesake, rebuilt from the classic Hemingway theme as a block theme. It keeps the look of the original and lets you edit every part of it in the Site Editor. It comes with five color schemes and four font pairings named after Hemingway’s stories and novels, plus a fifth pairing with the original Hemingway fonts. It includes patterns for headers, footers, post lists, and About and Archives pages, along with page templates with and without the sidebar. It’s built to meet the WordPress.org accessibility-ready requirements. All that’s left is to write one true sentence.
 
 == Accessibility ==
 
