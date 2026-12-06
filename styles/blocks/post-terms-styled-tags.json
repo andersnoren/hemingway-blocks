@@ -7,11 +7,6 @@
 		"core/post-terms"
 	],
 	"styles": {
-		"spacing": {
-			"padding": {
-				"left": "1em"
-			}
-		},
 		"typography": {
 			"fontFamily": "var(--wp--preset--font-family--accent)",
 			"fontSize": "var(--wp--preset--font-size--xx-small)",

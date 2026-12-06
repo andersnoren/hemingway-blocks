@@ -21,12 +21,14 @@
 
 /* span:not([class]) is the placeholder the editor shows when editing the template, where there is no post (“Tags”). */
 
-/* The typography, and the padding for the first tag's point, are set on the block in styles/blocks/post-terms-styled-tags.json, and the tags inherit them, so style variations can change them. */
+/* The typography is set on the block in styles/blocks/post-terms-styled-tags.json, and the tags inherit it, so style variations can change it. */
 
+/* The tags point toward the start of the line, so they flip in right-to-left languages. The start padding makes room for the first tag's point. */
 .wp-block-post-terms.is-style-hemingway-blocks-post-terms-styled-tags {
 	display: flex;
 	flex-wrap: wrap;
 	gap: .625em 1.625em;
+	padding-inline-start: 1em;
 }
 
 .is-style-hemingway-blocks-post-terms-styled-tags .wp-block-post-terms__separator {
@@ -35,7 +37,8 @@
 
 .is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ) {
 	background-color: var( --wp--preset--color--contrast-3 );
-	border-radius: 0 2px 2px 0;
+	border-end-end-radius: 2px;
+	border-start-end-radius: 2px;
 	color: var( --wp--preset--color--base );
 	padding: .5em;
 	position: relative;
@@ -45,10 +48,10 @@
 /* The pointed end. */
 .is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) )::after {
 	border-bottom: 1em solid transparent;
-	border-right: 1em solid var( --wp--preset--color--contrast-3 );
+	border-inline-end: 1em solid var( --wp--preset--color--contrast-3 );
 	border-top: 1em solid transparent;
 	content: "";
-	left: -1em;
+	inset-inline-start: -1em;
 	position: absolute;
 	top: 0;
 }
@@ -65,7 +68,7 @@
 	border-radius: 50%;
 	content: "";
 	height: 4px;
-	left: -4px;
+	inset-inline-start: -4px;
 	margin-top: -2px;
 	position: absolute;
 	top: 50%;
@@ -81,5 +84,5 @@
 
 .is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ):hover::after,
 .is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ):focus-visible::after {
-	border-right-color: var( --wp--preset--color--accent-1 );
+	border-inline-end-color: var( --wp--preset--color--accent-1 );
 }
