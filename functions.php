@@ -604,7 +604,8 @@ add_filter( 'render_block_core/post-comments-link', 'hemingway_blocks_comments_l
  *
  * The More block outputs a classic link with no block wrapper, so theme.json can't reach it. The element button class
  * gives it the button styles from the global styles, like in the classic theme. Custom text set in the More block is
- * kept.
+ * kept. WordPress wraps only its default "(more…)" text in a span with an aria-label ("Continue reading [title]"), so
+ * that span is how the default text is recognized, in any language. The aria-label stays.
  *
  * @since Hemingway Blocks 1.0
  *
@@ -616,8 +617,8 @@ function hemingway_blocks_more_link( $more_link, $more_link_text ) {
 
 	$more_link = str_replace( 'class="more-link"', 'class="more-link wp-element-button"', $more_link );
 
-	if ( str_contains( $more_link_text, __( '(more&hellip;)' ) ) ) { // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- Core's string, to match Core's default text.
-		$more_link = str_replace( __( '(more&hellip;)' ), esc_html__( 'Continue reading', 'hemingway-blocks' ), $more_link ); // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- Core's string.
+	if ( str_contains( $more_link_text, '<span aria-label=' ) ) {
+		$more_link = preg_replace( '#(<span aria-label="[^"]*">).*?(</span>)#s', '${1}' . esc_html__( 'Continue reading', 'hemingway-blocks' ) . '${2}', $more_link, 1 );
 	}
 
 	return $more_link;
