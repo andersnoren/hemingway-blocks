@@ -1,0 +1,22 @@
+/* The file name and the download button in a row, with the button on the right. The button wraps below the name when
+ * there isn't room, and an embedded PDF preview takes the full width above them. In the editor, the name and the
+ * button are wrapped in a div of their own. */
+.wp-block-file:not( .aligncenter ),
+.wp-block-file:not( .aligncenter ) .wp-block-file__content-wrapper {
+	align-items: center;
+	column-gap: var( --wp--preset--spacing--40 );
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	row-gap: var( --wp--preset--spacing--40 );
+}
+
+.wp-block-file .wp-block-file__embed,
+.wp-block-file .wp-block-file__content-wrapper {
+	flex-basis: 100%;
+	margin-bottom: 0;
+}
+
+.wp-block-file * + .wp-block-file__button {
+	margin-left: 0;
+}

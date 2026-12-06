@@ -581,6 +581,38 @@
 					}
 				}
 			},
+			"core/file": {
+				"border": {
+					"color": "var(--hemingway-blocks-line-color, var(--wp--preset--color--contrast-5))",
+					"radius": "var(--wp--preset--border-radius--small)",
+					"style": "solid",
+					"width": "1px"
+				},
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--contrast-2)"
+						}
+					}
+				},
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--60)",
+						"top": "var(--wp--preset--spacing--60)"
+					},
+					"padding": {
+						"bottom": "var(--wp--preset--spacing--40)",
+						"left": "var(--wp--preset--spacing--40)",
+						"right": "var(--wp--preset--spacing--40)",
+						"top": "var(--wp--preset--spacing--40)"
+					}
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)",
+					"fontSize": "var(--wp--preset--font-size--medium)",
+					"fontWeight": { "ref": "styles.elements.heading.typography.fontWeight" }
+				}
+			},
 			"core/footnotes": {
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--small)"
