@@ -1,0 +1,18 @@
+/* The theme's slash between the items, like in the post meta, instead of a slash in the font. Only when the separator
+ * is the default slash: Core sets the separator as a variable in an inline style, and other separators keep showing
+ * as text. */
+.wp-block-breadcrumbs[style*='--separator: "/"'] li:not(:last-child)::after {
+	background-color: var( --wp--preset--color--contrast-4 );
+	content: "";
+	height: 1em;
+	margin: 0 var( --wp--preset--spacing--30 );
+	mask: url(../../icons/slash.svg) center / contain no-repeat;
+	opacity: 1;
+	width: 0.5em;
+}
+
+@media ( forced-colors: active ) {
+	.wp-block-breadcrumbs[style*='--separator: "/"'] li:not(:last-child)::after {
+		background-color: CanvasText;
+	}
+}
