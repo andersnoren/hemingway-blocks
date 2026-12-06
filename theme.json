@@ -471,7 +471,7 @@
 				"elements": {
 					"link": {
 						"color": {
-							"text": "var(--wp--preset--color--contrast-2)"
+							"text": "var(--wp--preset--color--contrast-3)"
 						},
 						"typography": {
 							"textDecoration": "none"
@@ -826,7 +826,7 @@
 			},
 			"core/query-pagination": {
 				"color": {
-					"text": "var(--wp--preset--color--contrast-2)"
+					"text": "var(--wp--preset--color--contrast-3)"
 				},
 				"elements": {
 					"link": {
@@ -1063,7 +1063,7 @@
 			},
 			"caption": {
 				"color": {
-					"text": "var(--wp--preset--color--contrast-2)"
+					"text": "var(--wp--preset--color--contrast-3)"
 				},
 				"spacing": {
 					"margin": {
