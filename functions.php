@@ -319,6 +319,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/latest-posts'         => 'latest-posts',
 			'core/navigation'           => 'navigation',
 			'core/playlist'             => 'playlist',
+			'core/post-author'          => 'post-author',
 			'core/post-comments-form'   => 'post-comments-form',
 			'core/post-comments-link'   => 'post-comments-link',
 			'core/post-excerpt'         => 'post-excerpt',

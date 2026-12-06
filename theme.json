@@ -847,6 +847,15 @@
 					"fontSize": "var(--wp--preset--font-size--small)"
 				}
 			},
+			"core/post-time-to-read": {
+				"color": {
+					"text": "var(--wp--preset--color--contrast-3)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)",
+					"fontSize": "var(--wp--preset--font-size--small)"
+				}
+			},
 			"core/post-title": {
 				"elements": {
 					"link": {
@@ -988,6 +997,11 @@
 							"lineHeight": "1.5"
 						}
 					}
+				}
+			},
+			"core/read-more": {
+				"typography": {
+					"textDecoration": "underline"
 				}
 			},
 			"core/search": {
