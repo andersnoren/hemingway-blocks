@@ -1010,6 +1010,16 @@
 					"lineHeight": { "ref": "styles.elements.heading.typography.lineHeight" }
 				}
 			},
+			"core/tab-list": {
+				"typography": {
+					"fontFamily": { "ref": "styles.elements.h6.typography.fontFamily" },
+					"fontSize": { "ref": "styles.elements.h6.typography.fontSize" },
+					"fontWeight": { "ref": "styles.elements.h6.typography.fontWeight" },
+					"letterSpacing": { "ref": "styles.elements.h6.typography.letterSpacing" },
+					"lineHeight": { "ref": "styles.elements.heading.typography.lineHeight" },
+					"textTransform": { "ref": "styles.elements.h6.typography.textTransform" }
+				}
+			},
 			"core/table": {
 				"spacing": {
 					"margin": {
