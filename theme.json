@@ -705,6 +705,18 @@
 					"blockGap": "0"
 				}
 			},
+			"core/playlist": {
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--70)",
+						"top": "var(--wp--preset--spacing--70)"
+					}
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)",
+					"fontSize": "var(--wp--preset--font-size--small)"
+				}
+			},
 			"core/post-author-name": {
 				"elements": {
 					"link": {
