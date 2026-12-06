@@ -67,6 +67,20 @@ a:is( :hover, :focus-visible ),
 	line-height: 1.3;
 }
 
+/* List markers count from the post content, not the page. Post Template is a list, so lists in posts shown by a Query
+ * Loop would otherwise start at the nested marker. :where() keeps the markers easy to override. */
+:where(.wp-block-post-content ul) {
+	list-style-type: disc;
+}
+
+:where(.wp-block-post-content :is(ul, ol) ul) {
+	list-style-type: circle;
+}
+
+:where(.wp-block-post-content :is(ul, ol) :is(ul, ol) ul) {
+	list-style-type: square;
+}
+
 /* Drop cap in the Accent font, a bit smaller and heavier than the 8.4em and thin weight from WordPress. */
 .has-drop-cap:not(:focus)::first-letter {
 	font-family: var(--wp--preset--font-family--accent);
