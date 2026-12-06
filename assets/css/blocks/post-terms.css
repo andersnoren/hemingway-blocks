@@ -1,7 +1,8 @@
 /* BLOCK STYLE: Prepend Category Icon */
 
-/* The padding for the icon is set in styles/blocks/post-terms-category-icon.json. */
+/* Room for the icon at the start of the line. In CSS rather than in styles/blocks/post-terms-category-icon.json, since theme.json padding has no logical sides and the icon moves to the right in right-to-left languages. */
 .is-style-hemingway-blocks-post-terms-category-icon {
+	padding-inline-start: 1.75em;
 	position: relative;
 }
 
@@ -9,7 +10,7 @@
 	background-color: currentColor;
 	content: "";
 	height: 1.25em;
-	left: 0;
+	inset-inline-start: 0;
 	mask: url(../../icons/folder.svg) center / contain no-repeat;
 	position: absolute;
 	top: calc( ( 1lh - 1.25em ) / 2 ); /* Centered on the first line. */
