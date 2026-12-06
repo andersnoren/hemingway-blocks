@@ -25,8 +25,8 @@
 			<figure class="wp-block-pullquote has-text-align-left has-medium-font-size" style="margin-top:0;margin-bottom:0"><blockquote><p><?php echo esc_html_x( 'The only newsletter I read the day it arrives. Short, clear and always worth the time.', 'Testimonials pattern quote', 'hemingway-blocks' ); ?></p></blockquote></figure>
 			<!-- /wp:pullquote -->
 
-			<!-- wp:paragraph {"fontSize":"heading-6"} -->
-			<p class="has-heading-6-font-size"><?php echo esc_html_x( 'Elin Berg, subscriber', 'Testimonials pattern name and role', 'hemingway-blocks' ); ?></p>
+			<!-- wp:paragraph {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40"}}},"fontSize":"heading-6"} -->
+			<p class="has-heading-6-font-size" style="padding-top:var(--wp--preset--spacing--40)"><?php echo esc_html_x( 'Elin Berg, subscriber', 'Testimonials pattern name and role', 'hemingway-blocks' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -37,8 +37,8 @@
 			<figure class="wp-block-pullquote has-text-align-left has-medium-font-size" style="margin-top:0;margin-bottom:0"><blockquote><p><?php echo esc_html_x( 'Every post leaves me with one idea I can use the same afternoon.', 'Testimonials pattern quote', 'hemingway-blocks' ); ?></p></blockquote></figure>
 			<!-- /wp:pullquote -->
 
-			<!-- wp:paragraph {"fontSize":"heading-6"} -->
-			<p class="has-heading-6-font-size"><?php echo esc_html_x( 'Tomas Ek, designer', 'Testimonials pattern name and role', 'hemingway-blocks' ); ?></p>
+			<!-- wp:paragraph {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40"}}},"fontSize":"heading-6"} -->
+			<p class="has-heading-6-font-size" style="padding-top:var(--wp--preset--spacing--40)"><?php echo esc_html_x( 'Tomas Ek, designer', 'Testimonials pattern name and role', 'hemingway-blocks' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
