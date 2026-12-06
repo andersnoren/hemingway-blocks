@@ -27,23 +27,27 @@
 	<div class="wp-block-columns has-custom-css has-accent-font-family has-small-font-size" style="border-radius:var(--wp--preset--border-radius--small);margin-top:var(--wp--preset--spacing--70);margin-bottom:var(--wp--preset--spacing--70)">
 		<!-- wp:column {"width":"33.33%","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|60"},"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"backgroundColor":"contrast","textColor":"base","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between","justifyContent":"stretch","flexWrap":"nowrap"}} -->
 		<div class="wp-block-column has-base-color has-contrast-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60);flex-basis:33.33%">
-			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->
+			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
 				<!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"0"}}},"fontSize":"heading-6"} -->
 				<h2 class="wp-block-heading has-heading-6-font-size" style="margin-bottom:0"><?php echo esc_html_x( 'Contact Details', 'Contact page pattern heading', 'hemingway-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:paragraph -->
-				<p><a href="mailto:hello@example.com"><?php echo esc_html_x( 'hello@example.com', 'Contact page pattern placeholder email address', 'hemingway-blocks' ); ?></a></p>
-				<!-- /wp:paragraph -->
+				<!-- wp:group {"style":{"spacing":{"blockGap":"0.75em"}},"layout":{"type":"constrained"}} -->
+				<div class="wp-block-group">
+					<!-- wp:paragraph -->
+					<p><a href="mailto:hello@example.com"><?php echo esc_html_x( 'hello@example.com', 'Contact page pattern placeholder email address', 'hemingway-blocks' ); ?></a></p>
+					<!-- /wp:paragraph -->
 
-				<!-- wp:paragraph -->
-				<p><a href="tel:+15555550100"><?php echo esc_html_x( '+1 555 555 0100', 'Contact page pattern placeholder phone number', 'hemingway-blocks' ); ?></a></p>
-				<!-- /wp:paragraph -->
+					<!-- wp:paragraph -->
+					<p><a href="tel:+15555550100"><?php echo esc_html_x( '+1 555 555 0100', 'Contact page pattern placeholder phone number', 'hemingway-blocks' ); ?></a></p>
+					<!-- /wp:paragraph -->
 
-				<!-- wp:paragraph -->
-				<p><?php echo esc_html_x( '123 Example Street, Springfield', 'Contact page pattern placeholder address', 'hemingway-blocks' ); ?></p>
-				<!-- /wp:paragraph -->
+					<!-- wp:paragraph -->
+					<p><?php echo esc_html_x( '123 Example Street, Springfield', 'Contact page pattern placeholder address', 'hemingway-blocks' ); ?></p>
+					<!-- /wp:paragraph -->
+				</div>
+				<!-- /wp:group -->
 			</div>
 			<!-- /wp:group -->
 
