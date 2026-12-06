@@ -38,8 +38,17 @@ a,
 	text-decoration-color: color-mix( in srgb, currentColor 80%, transparent );
 }
 
+/*
+ * The Recent Comments lists in the sidebar and footers have gray or light links, which keep 3:1 underlines in every
+ * color scheme at 60%. The accent links in content need 80%.
+ */
+:root .has-link-color .wp-block-latest-comments a {
+	text-decoration-color: color-mix( in srgb, currentColor 60%, transparent );
+}
+
 a:is( :hover, :focus-visible ),
-:root .has-link-color a:is( :hover, :focus-visible ) {
+:root .has-link-color a:is( :hover, :focus-visible ),
+:root .has-link-color .wp-block-latest-comments a:is( :hover, :focus-visible ) {
 	text-decoration-color: currentColor;
 }
 
