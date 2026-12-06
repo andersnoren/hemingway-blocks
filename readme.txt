@@ -8,11 +8,11 @@ Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A clean and beautiful two-column block theme for bloggers.
+Short sentences. Plain words. No clutter. A blog theme in the spirit of its namesake, rebuilt from the classic Hemingway theme as a block theme.
 
 == Description ==
 
-Hemingway Blocks is a clean and beautiful two-column block theme for bloggers, built on the classic Hemingway theme. It keeps the boxed site title over a full-width header image with a parallax effect, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor. It comes with five color schemes and five font pairings, most of them named after Hemingway’s stories and novels, with the original Hemingway fonts among them, and it’s built to meet the WordPress.org accessibility-ready requirements.
+Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in the spirit of its namesake, rebuilt from the classic Hemingway theme as a block theme. It keeps the boxed site title over a full-width header image with a parallax effect, the dark navigation bar, the sidebar and the green accent color, and lets you edit every part of it in the Site Editor. It comes with five color schemes and five font pairings, most of them named after Hemingway’s stories and novels. One of the pairings uses the original Hemingway fonts. Patterns for headers, footers, post lists, and About and Archives pages are included, along with page templates with and without the sidebar. It’s built to meet the WordPress.org accessibility-ready requirements.
 
 == Accessibility ==
 
