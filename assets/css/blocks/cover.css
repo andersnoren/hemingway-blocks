@@ -4,6 +4,11 @@
  * Like the classic Hemingway header. Browsers without scroll-driven animations get a static cover.
  */
 
+/* Shows while the image loads, instead of the page background. */
+.wp-block-cover.is-style-hemingway-blocks-cover-parallax {
+	background-color: var(--wp--preset--color--contrast-2);
+}
+
 @supports ( animation-timeline: scroll() ) {
 
 	@media ( prefers-reduced-motion: no-preference ) {
