@@ -670,6 +670,7 @@ add_filter( 'the_content_more_link', 'hemingway_blocks_more_link', 10, 2 );
  */
 function hemingway_blocks_post_list_item_depth( $change = 0 ) {
 	static $depth = 0;
+
 	$depth = max( 0, $depth + $change );
 	return $depth;
 }
