@@ -36,6 +36,28 @@ If you find an accessibility issue in the theme, please report it in the theme�
 2. Upload the theme.
 3. Activate the theme.
 
+== Frequently Asked Questions ==
+
+= I’m switching from Hemingway. What happens to my widgets? =
+Block themes don’t have widget areas, so your Hemingway widgets won’t show in Hemingway Blocks. They aren’t deleted, though. WordPress keeps them, and they come back if you switch back to Hemingway.
+
+In Hemingway Blocks, the sidebar and the footer are template parts that you edit with blocks in the Site Editor (Appearance → Editor). Most widgets have a matching block, like Search, Latest Posts, Categories, Archives, Tag Cloud, Paragraph and Custom HTML. The Widgets pattern category has ready-made Search, Recent Posts, Recent Comments and Topics sections, and the footer has three columns, like Hemingway’s Footer A, B and C.
+
+= How do I change the header image? =
+Open the Site Editor (Appearance → Editor), select the header image, and replace it from the block toolbar. To change the whole header, select it, choose “Edit original”, and pick one of the four header layouts under Design in the sidebar: with an image, without an image, simple or compact.
+
+= Can I use the layout without the sidebar by default? =
+Yes. In the Site Editor, open the Pages or Single Posts template, and pick a layout under Design in the sidebar. Pages can be set to Pages No Sidebar or Pages Full Width, and posts to Single Posts No Sidebar. To change the layout of a single post or page, pick the Post No Sidebar, Page No Sidebar or Page Full Width template in its settings instead.
+
+= How do I change the colors and fonts? =
+Open the Site Editor and go to Styles. There are five color schemes and five font pairings, and you can combine any of them.
+
+= Where can I get support? =
+Post your question in the theme’s support forum on WordPress.org: https://wordpress.org/support/theme/hemingway-blocks/
+
+= Where can I request a feature or report a bug? =
+Open an issue in the Hemingway Blocks GitHub repository: https://github.com/andersnoren/hemingway-blocks
+
 == Copyright ==
 
 Hemingway Blocks WordPress Theme, (C) 2026 Anders Norén.
