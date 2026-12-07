@@ -1,0 +1,41 @@
+/*
+ * POST FORMATS
+ *
+ * Aside, quote and video posts in post lists, like in Hemingway. Loaded by functions.php only when the page lists one.
+ */
+
+.wp-block-post:is(.format-aside, .format-quote, .format-video) .hemingway-blocks-post-meta {
+	justify-content: center;
+}
+
+.wp-block-post.format-aside .wp-block-post-content {
+	background-color: var(--wp--preset--color--base-2);
+	border-radius: var(--wp--preset--border-radius--small);
+	padding: var(--wp--preset--spacing--60);
+}
+
+.wp-block-post.format-quote .wp-block-post-content {
+	--hemingway-blocks-focus-color: var(--wp--preset--color--accent-2);
+	background-color: var(--wp--preset--color--contrast);
+	border-radius: var(--wp--preset--border-radius--small);
+	color: var(--wp--preset--color--base);
+	padding: var(--wp--preset--spacing--70);
+	text-align: center;
+}
+
+.wp-block-post.format-quote .wp-block-post-content a:where(:not(.wp-element-button)) {
+	color: inherit;
+}
+
+.wp-block-post.format-quote .wp-block-post-content .wp-block-quote {
+	background: none;
+	border: none;
+	color: inherit;
+	font-size: var(--wp--preset--font-size--large);
+	margin: 0;
+	padding: 0;
+}
+
+.wp-block-post.format-quote .wp-block-post-content .wp-block-quote cite {
+	color: var(--wp--preset--color--contrast-5);
+}

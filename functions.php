@@ -709,7 +709,8 @@ function hemingway_blocks_post_list_item_end( $block_content, $block ) {
 add_filter( 'render_block_core/template-part', 'hemingway_blocks_post_list_item_end', 10, 2 );
 
 /**
- * Whether a post in a Post List Item part has one of the formats that are shown without a title and image.
+ * Whether a post in a Post List Item part has one of the formats that are shown without a title and image. If so,
+ * the stylesheet for these formats is loaded too.
  *
  * @since Hemingway Blocks 1.0
  *
@@ -720,7 +721,14 @@ function hemingway_blocks_is_format_in_post_list( $instance ) {
 	if ( ! hemingway_blocks_post_list_item_depth() || empty( $instance->context['postId'] ) ) {
 		return false;
 	}
-	return in_array( get_post_format( $instance->context['postId'] ), array( 'aside', 'quote', 'video' ), true );
+	if ( ! in_array( get_post_format( $instance->context['postId'] ), array( 'aside', 'quote', 'video' ), true ) ) {
+		return false;
+	}
+
+	// Block templates render before wp_head, so the stylesheet still loads in the head.
+	wp_enqueue_style( 'hemingway-blocks-post-formats', get_template_directory_uri() . '/assets/css/post-formats.css', array(), wp_get_theme( get_template() )->get( 'Version' ) );
+
+	return true;
 }
 
 /**
