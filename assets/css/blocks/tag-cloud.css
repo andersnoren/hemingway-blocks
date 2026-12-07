@@ -6,6 +6,6 @@
 
 @media ( prefers-reduced-motion: no-preference ) {
 	.wp-block-tag-cloud.is-style-outline a {
-		transition: border-color .15s ease;
+		transition: border-color .15s ease, color .15s ease;
 	}
 }
