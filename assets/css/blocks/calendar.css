@@ -33,3 +33,21 @@
 .wp-block-calendar td {
 	font-variant-numeric: tabular-nums;
 }
+
+/* The links to the previous and next months, a little below the calendar, at its start and end edges. */
+.wp-block-calendar .wp-calendar-nav {
+	display: flex;
+	margin-top: 0.5em;
+}
+
+.wp-block-calendar .wp-calendar-nav :is( .wp-calendar-nav-prev, .wp-calendar-nav-next ) {
+	flex: 1;
+}
+
+.wp-block-calendar .wp-calendar-nav-prev {
+	text-align: start;
+}
+
+.wp-block-calendar .wp-calendar-nav-next {
+	text-align: end;
+}
