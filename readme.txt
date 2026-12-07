@@ -43,6 +43,9 @@ Block themes don’t have widget areas, so your Hemingway widgets won’t show i
 
 In Hemingway Blocks, the sidebar and the footer are template parts that you edit with blocks in the Site Editor (Appearance → Editor). Most widgets have a matching block, like Search, Latest Posts, Categories, Archives, Tag Cloud, Paragraph and Custom HTML. The Widgets pattern category also has more than a dozen ready-made sections for the sidebar and footer, from an About box and recent posts to tags, a featured post and a newsletter signup. The footer has three columns, like Hemingway’s Footer A, B and C.
 
+= Does Hemingway Blocks support post formats? =
+Yes, the same ones as Hemingway: aside, quote and video. On the blog and archive pages, posts with one of these formats are shown without their featured image and title, like in Hemingway. Asides get a light box and quotes a dark one. You set a post’s format under Format in the post settings in the editor. To list only posts with a certain format, use the format filter of the Query Loop block.
+
 = How do I change the header image? =
 Open the Site Editor (Appearance → Editor), select the header image, and replace it from the block toolbar. To change the whole header, select it, choose “Edit original”, and pick one of the four header layouts under Design in the sidebar: with an image, without an image, simple or compact.
 
