@@ -24,7 +24,8 @@
 	padding: var( --wp--preset--spacing--60 );
 }
 
-/* Two thirds of a line between the quote and the citation, instead of a whole one. */
+/* A little less than a line between the quote and the citation, instead of a whole one. A bit more than below the
+ * quotation mark, since the citation is much smaller than the quote. */
 .wp-block-pullquote p:has( + cite ) {
-	margin-bottom: 0.66em;
+	margin-bottom: 0.875em;
 }
