@@ -1,6 +1,4 @@
-/* The file name and the download button in a row, with the button on the right. The button wraps below the name when
- * there isn't room, and an embedded PDF preview takes the full width above them. In the editor, the name and the
- * button are wrapped in a div of their own. */
+/* In the editor, the name and the button have a wrapper of their own. */
 .wp-block-file:not( .aligncenter ),
 .wp-block-file:not( .aligncenter ) .wp-block-file__content-wrapper {
 	align-items: center;

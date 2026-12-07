@@ -1,14 +1,11 @@
 /* BLOCK STYLE: Hemingway */
 
 /*
- * Label above the title, like the classic Hemingway post navigation.
- *
- * The markup differs between the front end and the editor:
- * - Front end: a > span.post-navigation-link__label + span.post-navigation-link__title
- * - Editor: a.block-editor-rich-text__editable (the label) + a[href="#post-navigation-pseudo-link"] (the title)
+ * Front end: a > span.post-navigation-link__label + span.post-navigation-link__title
+ * Editor: a.block-editor-rich-text__editable (label) + a[href="#post-navigation-pseudo-link"] (title)
  */
 
-/* Equal halves. Core renders an empty block when there is no previous or next post, so a single link stays on its own side. */
+/* Core renders an empty block when there's no previous or next post. */
 .wp-block-post-navigation-link.is-style-hemingway-blocks-post-navigation-link {
 	flex: 1 1 0;
 }
@@ -18,7 +15,6 @@
 	display: block;
 }
 
-/* Front end: the link wraps both the label and the title, so the whole area is clickable. */
 .is-style-hemingway-blocks-post-navigation-link > a:has( .post-navigation-link__title ) {
 	padding: var( --wp--preset--spacing--50 ) 0;
 }
@@ -37,7 +33,6 @@
 	display: block;
 }
 
-/* Front end: underline only the title on hover, not the label. */
 .is-style-hemingway-blocks-post-navigation-link > a:has( .post-navigation-link__title ):is( :hover, :focus-visible ) {
 	text-decoration: none;
 }
@@ -47,7 +42,6 @@
 	text-decoration-thickness: 1px;
 }
 
-/* A tighter line height than the body text, like the classic theme. */
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label,
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__title,
 .is-style-hemingway-blocks-post-navigation-link > a.block-editor-rich-text__editable,
@@ -55,7 +49,7 @@
 	line-height: 1.2;
 }
 
-/* The weight, letter spacing and case follow Heading 6, and are set in functions.php. */
+/* Weight, letter spacing and case are set in functions.php. */
 .is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label,
 .is-style-hemingway-blocks-post-navigation-link > a.block-editor-rich-text__editable {
 	color: var( --wp--preset--color--contrast-3 );

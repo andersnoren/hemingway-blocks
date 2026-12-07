@@ -1,5 +1,4 @@
-/* Like the Table block: the text color from theme.json instead of Core's gray, lines in the line color of the
- * background, and header cells without a background. Header cells get the Heading 6 typography from functions.php. */
+/* Header cells get the Heading 6 typography from functions.php. */
 .wp-block-calendar table:not( .has-text-color ) {
 	color: inherit;
 }
@@ -12,14 +11,12 @@
 	background: none;
 }
 
-/* The caption with the month gets the Heading 6 typography from functions.php, and the space below it that captions
- * get above them. */
+/* The caption gets the Heading 6 typography from functions.php. */
 .wp-block-calendar caption {
 	padding-bottom: 0.75em;
 }
 
-/* The Heading 6 size relative to the Small size of the calendar, like the header cells of the Table block, so the
- * caption and the header cells scale with a font size set on the block. */
+/* Relative to the Small size, so it scales with the block's font size. */
 .wp-block-calendar :is( caption, th ) {
 	font-size: 0.875em;
 }
@@ -29,12 +26,10 @@
 	padding: 0.5em 0.25em;
 }
 
-/* Numbers line up in columns. */
 .wp-block-calendar td {
 	font-variant-numeric: tabular-nums;
 }
 
-/* The links to the previous and next months, a little below the calendar, at its start and end edges. */
 .wp-block-calendar .wp-calendar-nav {
 	display: flex;
 	margin-top: 0.5em;

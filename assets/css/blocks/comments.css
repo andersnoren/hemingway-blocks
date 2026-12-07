@@ -1,17 +1,15 @@
-/* Indent replies. */
-
 .wp-block-comment-template li > ol {
 	padding-inline-start: min( 2.75rem, 7.2vw );
 }
 
-/* Core's .wp-block-comment-template ol rule is meant for replies, but also removes the numbers from ordered lists in the comment text. */
+/* Core's comment template ol rule also hits ordered lists in comments. */
 
 .wp-block-comment-template .wp-block-comment-content ol {
 	list-style-type: decimal;
 	padding-inline-start: 1.5em;
 }
 
-/* The reply form, when it moves into the comment list. WordPress sets its margins inline, so !important is needed to override them. */
+/* WordPress sets these margins inline. */
 
 .wp-block-comment-template .comment-respond {
 	margin-bottom: var(--wp--preset--spacing--70) !important;
@@ -23,13 +21,9 @@
 
 /* BLOCK STYLE: Separate each comment with a border */
 
-/*
- * A line between comments, running the full width of the list, also above replies, like classic Hemingway. Replies are indented with padding on the comment instead of the
- * list, so the line stays full width. Each reply list adds a step to the indent of the comment above,
- * which passes it on to the reply lists inside it. The :not() leaves lists in the comment text alone, and the :where() around it keeps the specificity low.
- */
+/* Indented with padding, so the line between comments stays full width. */
 
-/* No space after the last comment: its bottom margin collapses through the list, and a negative bottom margin on the list in styles/blocks/comments-separated.json cancels it out at any reply depth. */
+/* Canceled by a negative margin in styles/blocks/comments-separated.json. */
 
 .is-style-hemingway-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) {
 	--hemingway-blocks-comment-parent-indent: var(--hemingway-blocks-comment-indent, 0px);
@@ -46,7 +40,6 @@
 	padding-top: var(--wp--preset--spacing--60);
 }
 
-/* The list starts right under the comments title, without a line above the first comment. */
 .is-style-hemingway-blocks-comments-separated > li:first-child > :first-child {
 	border-top: none;
 	padding-top: 0;

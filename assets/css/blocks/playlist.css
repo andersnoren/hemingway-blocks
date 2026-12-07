@@ -1,4 +1,3 @@
-/* The play button and the tracks get the Small radius, like the theme's other boxes. */
 .wp-block-playlist .waveform-btn {
 	border-end-start-radius: var( --wp--preset--border-radius--small );
 	border-start-start-radius: var( --wp--preset--border-radius--small );

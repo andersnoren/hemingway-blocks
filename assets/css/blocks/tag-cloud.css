@@ -1,5 +1,4 @@
-/* Outline style: the gap between tags, which theme.json can't set since the block doesn't support it, and a fade on
- * the border color set in theme.json. */
+/* The block has no gap support in theme.json. */
 :root :where(.wp-block-tag-cloud.is-style-outline) {
 	gap: var( --wp--preset--spacing--20 );
 }

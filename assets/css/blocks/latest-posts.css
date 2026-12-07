@@ -1,5 +1,3 @@
-/* Titles, dates and authors in the accent font, like the post meta, with titles in the text color. The links in the
- * excerpts keep the link styles of running text. */
 .wp-block-latest-posts__post-title {
 	font-family: var( --wp--preset--font-family--accent );
 	font-size: var( --wp--preset--font-size--medium );

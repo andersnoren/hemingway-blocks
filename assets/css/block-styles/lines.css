@@ -1,9 +1,7 @@
 /*
  * BLOCK STYLE: Line below (Query Title)
  *
- * A 4px line with rounded ends, like the Separator block. Leave room for it with padding on the block. Drawn with a pseudo element, since a border on a block can't have rounded ends without rounding the block's corners.
- *
- * The thin lines of the "Lines above and below" style (Query Pagination) are borders, set in theme.json.
+ * A pseudo element, since a border can't have rounded ends without rounding the block.
  */
 
 .is-style-hemingway-blocks-line-below {

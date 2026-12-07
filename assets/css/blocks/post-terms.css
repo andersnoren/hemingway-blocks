@@ -1,6 +1,6 @@
 /* BLOCK STYLE: Prepend Category Icon */
 
-/* Room for the icon at the start of the line. In CSS rather than in styles/blocks/post-terms-category-icon.json, since theme.json padding has no logical sides and the icon moves to the right in right-to-left languages. */
+/* Not in theme.json, which has no logical padding sides. */
 .is-style-hemingway-blocks-post-terms-category-icon {
 	padding-inline-start: 1.75em;
 	position: relative;
@@ -13,17 +13,16 @@
 	inset-inline-start: 0;
 	mask: url(../../icons/folder.svg) center / contain no-repeat;
 	position: absolute;
-	top: calc( ( 1lh - 1.25em ) / 2 ); /* Centered on the first line. */
+	top: calc( ( 1lh - 1.25em ) / 2 );
 	width: 1.25em;
 }
 
 /* BLOCK STYLE: Style Links as Tags */
 
-/* span:not([class]) is the placeholder the editor shows when editing the template, where there is no post (“Tags”). */
+/* The editor's placeholder when there is no post. */
 
-/* The typography is set on the block in styles/blocks/post-terms-styled-tags.json, and the tags inherit it, so style variations can change it. */
+/* Typography in styles/blocks/post-terms-styled-tags.json, so style variations can change it. */
 
-/* The tags point toward the start of the line, so they flip in right-to-left languages. The start padding makes room for the first tag's point. */
 .wp-block-post-terms.is-style-hemingway-blocks-post-terms-styled-tags {
 	display: flex;
 	flex-wrap: wrap;
@@ -45,7 +44,6 @@
 	text-decoration: none;
 }
 
-/* The pointed end. */
 .is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) )::after {
 	border-bottom: 1em solid transparent;
 	border-inline-end: 1em solid var( --wp--preset--color--contrast-3 );
@@ -58,11 +56,10 @@
 
 @media (prefers-reduced-motion: no-preference) {
 	.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) )::after {
-		transition: border-color .1s linear; /* Same as the link background, from style.css. */
+		transition: border-color .1s linear; /* Same as the link background in style.css. */
 	}
 }
 
-/* The hole. */
 .is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) )::before {
 	background-color: var( --wp--preset--color--base );
 	border-radius: 50%;

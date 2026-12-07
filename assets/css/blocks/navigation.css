@@ -1,8 +1,7 @@
 /*
  * BLOCK STYLE: Separate desktop menu items with slash
  *
- * The desktop rules only apply when the menu isn't open as the mobile overlay, and the overlay rules only when it is.
- * Top level items sit directly in the menu container (ul on the front end, div in the editor), or in a Page List block in it.
+ * Top level items sit in the menu container (ul on the front end, div in the editor) or in a Page List block.
  */
 
 /* DESKTOP */
@@ -21,12 +20,7 @@
 	width: .5em;
 }
 
-/*
- * Center the arrow on the capital letters rather than the line box, so it lines up the same in every
- * font. The button gets the same font and line height as the link next to it, so their baselines
- * line up, and a line of text of its own (a zero-width space). The icon sits in that line, raised
- * from the baseline so that its middle is at half the cap height.
- */
+/* Centered on the cap height, so the arrow lines up in every font. */
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon {
 	font: inherit;
 	height: auto;
@@ -58,14 +52,14 @@
 	top: 0;
 }
 
-/* Open the nested sub menus of the last top level item toward the start of the line, so they stay on screen. */
+/* Nested sub menus of the last item open toward the start, to stay on screen. */
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
 	inset-inline-end: 100%;
 	inset-inline-start: auto;
 }
 
-/* Core sets min-width: 200px on open sub menus with more specific selectors, so the minimum width is set on the items instead. */
+/* Core sets min-width on open sub menus with more specific selectors. */
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item {
 	box-sizing: border-box;
@@ -78,7 +72,6 @@
 	position: relative;
 }
 
-/* The whole item is clickable, including the padding around the link. */
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item > .wp-block-navigation-item__content::before {
 	content: "";
 	inset: 0 calc( var(--wp--preset--spacing--40) * -1 );
@@ -96,17 +89,11 @@
 	position: relative;
 }
 
-/* A larger tap target, while the icon stays lined up with the content. */
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container-open::before {
 	content: "";
 	inset: 0 calc( -1 * var(--wp--preset--spacing--40) );
 	position: absolute;
 }
-
-/*
- * Overlay: full width, left aligned items with a border below each link, and nested levels indented, like classic
- * Hemingway, also when the menu is centered on larger screens.
- */
 
 .is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__responsive-container-content :is( .wp-block-navigation__container, .wp-block-page-list, .has-child .wp-block-navigation__submenu-container ) {
 	align-items: stretch;
@@ -126,10 +113,7 @@
 	padding: var(--wp--preset--spacing--40) 0 var(--wp--preset--spacing--40) var(--hemingway-blocks-menu-indent, 0px);
 }
 
-/*
- * Indent the links one step further for each sub menu level. Each sub menu adds a step to the indent
- * of the level above, which its items pass on to the sub menus inside them.
- */
+/* Each level adds a step to the indent of the level above. */
 .is-style-hemingway-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container {
 	--hemingway-blocks-menu-indent: calc( var(--hemingway-blocks-menu-parent-indent, 0px) + var(--wp--preset--spacing--50) );
 }

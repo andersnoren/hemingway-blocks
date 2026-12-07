@@ -1,7 +1,5 @@
 /* BLOCK STYLE: Separated, clickable items */
 
-/* Each item is separated by a border, and the term name link gets a pseudo element that covers the whole item. */
-
 .wp-block-term-template.is-style-hemingway-blocks-terms-separated-clickable {
 	list-style: none;
 	padding-inline-start: 0;
@@ -18,7 +16,6 @@
 	padding-top: .5em;
 }
 
-/* No underline on the name until hover, whatever link colors the list sits in. */
 .is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a {
 	text-decoration: none;
 }
@@ -33,7 +30,6 @@
 	position: absolute;
 }
 
-/* Show the focus outline around the whole item instead of around the name. */
 .is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a:focus-visible {
 	outline: none;
 }
@@ -43,7 +39,6 @@
 	outline-offset: 2px;
 }
 
-/* Turn the overlay off in the editor, where it would cover the blocks in the item. */
 .editor-styles-wrapper .is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a::after {
 	content: none;
 }

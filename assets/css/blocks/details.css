@@ -1,5 +1,4 @@
-/* Replace the browser's marker with a triangle that's spaced from the summary text and centered on its capital
- * letters, whatever the font. It points down when the details are open. */
+/* Centered on the capital letters in every font. */
 .wp-block-details > summary {
 	list-style: none;
 }
@@ -27,7 +26,7 @@
 	transform: rotate( 90deg );
 }
 
-/* Forced colors drop the background, so draw the triangle in the system text color there. */
+/* Forced colors drop backgrounds. */
 @media ( forced-colors: active ) {
 	.wp-block-details > summary::before {
 		background-color: CanvasText;

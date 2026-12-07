@@ -1,14 +1,7 @@
-/* The rest of the Accordion styles are in theme.json, which can't reach the heading's margins: the block has no margin
- * support, and its spacing styles go to the toggle button. Since the heading level is a choice in the block, this
- * resets the margins of whichever heading element it uses. Two classes, to win over the heading margins that Post
- * Content sets on its headings. */
 .wp-block-accordion-item > .wp-block-accordion-heading {
 	margin-block: 0;
 }
 
-/* Draw the plus with two bars instead of the font's "+", which each font places at a different height. Centered in the
- * icon box, the bars line up with the middle of the question's capital letters in every font pairing. Core's rotation
- * turns them into a cross when the item is open. */
 .wp-block-accordion-heading__toggle-icon {
 	position: relative;
 	-webkit-text-fill-color: transparent;
@@ -29,7 +22,6 @@
 	transform: rotate( 90deg );
 }
 
-/* Space between the icon and the question, half the width of the plus. */
 .has-icon-right .wp-block-accordion-heading__toggle-icon {
 	margin-inline-start: max( 8px, .25em );
 }
@@ -38,7 +30,6 @@
 	margin-inline-end: max( 8px, .25em );
 }
 
-/* Forced colors drop the background of the bars, so show the font's "+" there. */
 @media ( forced-colors: active ) {
 	.wp-block-accordion-heading__toggle-icon {
 		-webkit-text-fill-color: currentColor;

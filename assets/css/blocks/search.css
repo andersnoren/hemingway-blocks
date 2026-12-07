@@ -9,8 +9,6 @@
 
 /* BUTTON INSIDE */
 
-/* The wrapper is the visible field, with the same border and focus styles as the inputs. The field and the button sit inside it. */
-
 .wp-block-search__button-inside .wp-block-search__inside-wrapper {
 	background-color: var(--wp--preset--color--base);
 	border: 1px solid color-mix(in srgb, currentColor 59%, var(--wp--preset--color--base));
@@ -33,7 +31,7 @@
 	}
 }
 
-/* 4px less padding than the inputs, to make up for the wrapper's padding. */
+/* Makes up for the wrapper's padding. */
 .wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__input {
 	background: transparent;
 	border: none;
@@ -42,7 +40,6 @@
 	padding: calc( .75em - 4px ) calc( 1em - 4px );
 }
 
-/* A plain icon button. */
 .wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button {
 	background: transparent;
 	border-radius: calc( var(--wp--preset--border-radius--small) - 2px );
@@ -58,12 +55,7 @@
 
 /* BLOCK STYLE: Navigation bar */
 
-/*
- * For a button-only Search block in a navigation bar, like the header. The button
- * is a plain icon. The field opens in a full-width band beneath the bar, over the
- * content below it, like in classic Hemingway. The band takes its colors from the
- * bar, so it works on both dark and light bars.
- */
+/* A button-only Search block whose field opens in a band below the bar. */
 
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar {
 	--hemingway-blocks-search-band-padding: var( --wp--preset--spacing--50 );
@@ -71,15 +63,11 @@
 	--hemingway-blocks-search-band-height: calc( var( --hemingway-blocks-search-field-height ) + 2 * var( --hemingway-blocks-search-band-padding ) );
 }
 
-/* The group that holds the search block passes on the bar's background. */
 .wp-block-group:has( > .wp-block-search.is-style-hemingway-blocks-search-navigation-bar ) {
 	background-color: inherit;
 }
 
-/*
- * The wide group around it positions the band, so the field spans the bar even when the search block sits in a
- * smaller group, like in the Compact header. Not the sticky bar itself, which needs to keep its sticky position.
- */
+/* Not on the sticky bar itself, which needs to keep its sticky position. */
 .wp-block-group.alignwide:not(.is-position-sticky):has( .wp-block-search.is-style-hemingway-blocks-search-navigation-bar ) {
 	background-color: inherit;
 	position: relative;
@@ -90,13 +78,12 @@
 	background-color: inherit;
 }
 
-/* Visible overflow, also when closed, so the button's larger tap target isn't cut off. */
+/* So the button's larger tap target isn't cut off. */
 .wp-block-search.wp-block-search__button-only.is-style-hemingway-blocks-search-navigation-bar,
 .wp-block-search.wp-block-search__button-only.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__inside-wrapper {
 	overflow: visible;
 }
 
-/* The band: the bar's background, slightly tinted with its text color. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar::after {
 	background-color: inherit;
 	background-image: linear-gradient( color-mix( in srgb, currentColor 6%, transparent ), color-mix( in srgb, currentColor 6%, transparent ) );
@@ -110,7 +97,6 @@
 	z-index: 10;
 }
 
-/* The field, inside the band, lined up with the content of the bar. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
 	background-color: var( --wp--preset--color--base );
 	box-sizing: border-box;
@@ -124,11 +110,7 @@
 	z-index: 11;
 }
 
-/*
- * Closed: fade out the band and the field, instead of collapsing the field's width like the block
- * does. Not visibility: hidden, which would stop the block from moving focus to the field when it
- * opens. The !important overrides the block's own hidden styles.
- */
+/* Not visibility: hidden, which would stop the block from focusing the field. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden::after {
 	opacity: 0;
 }
@@ -150,22 +132,17 @@
 	}
 }
 
-/*
- * No focus outline on the field: it's only visible while it or the search button has focus, and the
- * button has its own outline. A darker border marks the focused field instead.
- */
+/* The button has the outline. A darker border marks the field. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input:focus-visible {
 	border-color: var( --wp--preset--color--contrast-2 );
 	outline: none;
 }
 
-/* Hide the browser's clear button, which uses its own colors. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input::-webkit-search-cancel-button {
 	-webkit-appearance: none;
 	appearance: none;
 }
 
-/* A plain icon in the text color, lined up with the content like the menu button on the other side of the bar. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button {
 	background-color: transparent;
 	color: inherit;
@@ -175,14 +152,12 @@
 	position: relative;
 }
 
-/* A larger tap target, while the icon stays lined up with the content. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button::before {
 	content: "";
 	inset: 0 calc( -1 * var( --wp--preset--spacing--40 ) );
 	position: absolute;
 }
 
-/* Keeps its color on hover, like the menu button, so it works on dark and light bars. */
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button:is( :hover, :focus-visible ) {
 	background-color: transparent;
 	color: inherit;

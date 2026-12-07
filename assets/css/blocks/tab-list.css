@@ -1,10 +1,7 @@
-/* A line in the line color under the tab list, like the theme's other 1px lines. */
 .wp-block-tab-list {
 	border-bottom: 1px solid var( --hemingway-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
 }
 
-/* No side padding, so the first tab lines up with the text. The space between tabs is the block gap, in theme.json.
- * Inactive tabs are secondary text, and the active and hovered tabs get the text color. */
 .wp-block-tab-list button {
 	color: var( --wp--preset--color--contrast-3 );
 	padding-inline: 0;
@@ -16,7 +13,6 @@
 	color: var( --wp--preset--color--contrast-2 );
 }
 
-/* The line under the active tab covers the line under the list. */
 .wp-block-tab-list button[aria-selected="true"]::before {
 	bottom: -1px;
 }

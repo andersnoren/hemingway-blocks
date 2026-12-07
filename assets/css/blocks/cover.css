@@ -1,11 +1,8 @@
-/* -------------------------------------------------------------------------- */
-/*	Block style: Parallax and fade on scroll
-/*	Emulates the classic Hemingway header: the background and content move
-/*	down at a third of the scroll speed, and the content fades out as the
-/*	cover scrolls out of view. Unlike classic Hemingway, it also applies on
-/*	small screens. Uses scroll-driven animations, so browsers
-/*	without support get a static cover.
-/* -------------------------------------------------------------------------- */
+/*
+ * BLOCK STYLE: Parallax and fade on scroll
+ *
+ * Like the classic Hemingway header. Browsers without scroll-driven animations get a static cover.
+ */
 
 @supports ( animation-timeline: scroll() ) {
 
@@ -13,7 +10,7 @@
 
 		body:not(.editor-styles-wrapper) .wp-block-cover.is-style-hemingway-blocks-cover-parallax {
 			view-timeline: --hemingway-blocks-cover block;
-			/* The admin bar sets scroll-padding-top, which the default inset (auto) includes, and Safari applies differently. */
+			/* The admin bar sets scroll-padding-top, which Safari applies differently. */
 			view-timeline-inset: 0;
 		}
 

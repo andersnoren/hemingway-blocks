@@ -1,5 +1,3 @@
-/* Space between the label and the select in the Archives and Categories dropdowns. The select itself is styled in
- * style.css, like all selects. */
 .wp-block-archives-dropdown label,
 .wp-block-categories-dropdown :is( label, .wp-block-categories__label ) {
 	margin-bottom: .25em;

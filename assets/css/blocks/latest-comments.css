@@ -1,12 +1,9 @@
-/* Avatar at the start of each comment, at the size of the latest posts thumbnails. Round, like the Avatar block. */
-
 .wp-block-latest-comments .wp-block-latest-comments__comment-avatar {
 	border-radius: 50%;
 	height: 3.125em;
 	width: 3.125em;
 }
 
-/* The text sits in a column next to the avatar, centered vertically when it's shorter than the avatar. */
 .wp-block-latest-comments.has-avatars .wp-block-latest-comments__comment {
 	align-items: center;
 	column-gap: .75em;

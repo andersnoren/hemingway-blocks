@@ -1,6 +1,5 @@
 /* BLOCK STYLE: Separate each item with a bar */
 
-/* A 4px bar with rounded ends, like the Separator block. */
 .wp-block-post-template.is-style-hemingway-blocks-posts-separated > li + li {
 	margin-top: var(--wp--preset--spacing--80);
 }
@@ -17,7 +16,6 @@
 
 /* BLOCK STYLE: Separate each item with a line */
 
-/* A 1px line in the line color of the background, with no line above the first item. */
 .wp-block-post-template.is-style-hemingway-blocks-posts-lined > li + li {
 	border-top: 1px solid var( --hemingway-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
 	margin-top: var(--wp--preset--spacing--70);
@@ -27,7 +25,7 @@
 
 /* BLOCK STYLE: Make each post clickable */
 
-/* The post title link gets a pseudo element that covers the whole post. Use it for compact lists, not for posts with full content, since the overlay covers everything in the post. */
+/* Not for posts with full content, since the overlay covers the whole post. */
 
 .wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post {
 	position: relative;
@@ -39,13 +37,11 @@
 	position: absolute;
 }
 
-/* Keep any other links and buttons in the post clickable. */
 .wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post :is( a, button, input ):not( .wp-block-post-title a ) {
 	position: relative;
 	z-index: 1;
 }
 
-/* Show the focus outline around the whole post instead of around the title. */
 .wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post .wp-block-post-title a:focus-visible {
 	outline: none;
 }
@@ -55,7 +51,6 @@
 	outline-offset: 2px;
 }
 
-/* Turn the overlay off in the editor, where it would cover the blocks in the post. */
 .editor-styles-wrapper .wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post .wp-block-post-title a::after {
 	content: none;
 }

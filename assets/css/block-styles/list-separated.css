@@ -1,8 +1,5 @@
 /* BLOCK STYLE: Separated items (Archives, Categories and Page List) */
 
-/* A line between the items of the list, like the "Separated, clickable items" style of the Term Template. Nested lists
- * (subcategories and child pages) are indented, and their items get a line too. */
-
 .is-style-hemingway-blocks-list-separated,
 .is-style-hemingway-blocks-list-separated ul {
 	list-style: none;
@@ -26,7 +23,6 @@
 	padding-top: .5em;
 }
 
-/* No underline on the links until hover, whatever link colors the list sits in. */
 .is-style-hemingway-blocks-list-separated a {
 	text-decoration: none;
 }

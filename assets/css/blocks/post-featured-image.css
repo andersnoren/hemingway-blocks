@@ -1,19 +1,16 @@
 /* BLOCK STYLE: Placeholder */
 
-/* Posts without a featured image get an empty figure in the image's place (see functions.php), in the line color of
- * the background it sits on. The image's border radius is on the image, so the figure gets the same default. */
+/* Posts without a featured image get an empty figure (see functions.php). */
 .wp-block-post-featured-image.is-style-hemingway-blocks-featured-image-placeholder.is-placeholder {
 	background-color: var( --hemingway-blocks-line-color, var( --wp--preset--color--base-2 ) );
 	border-radius: var( --wp--preset--border-radius--small );
 }
 
-/* Let the link fill the placeholder. */
 .wp-block-post-featured-image.is-style-hemingway-blocks-featured-image-placeholder.is-placeholder > a {
 	display: block;
 	height: 100%;
 }
 
-/* Keep the aspect ratio in rows that stretch their items to the same height, like the Compact post list. */
 .wp-block-post-featured-image.is-style-hemingway-blocks-featured-image-placeholder {
 	align-self: flex-start;
 }

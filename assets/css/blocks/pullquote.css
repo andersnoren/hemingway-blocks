@@ -1,7 +1,3 @@
-/* A quotation mark above the quote: the theme's quote icon, in the text color, so it looks the same in every font
- * pairing and works on any background. It's an inline block on a line of its own, so the text alignment places it.
- * Its bottom margin counts toward the height of that line, so the quote starts two thirds of a line below the mark at
- * any line height up to 1.66. The width keeps the icon's proportions. Screen readers skip it. */
 .wp-block-pullquote::before {
 	background-color: currentColor;
 	content: "";
@@ -19,13 +15,10 @@
 	}
 }
 
-/* No padding by default (theme.json), and padding inside a background. Padding set on the block still wins. */
 .wp-block-pullquote.has-background {
 	padding: var( --wp--preset--spacing--60 );
 }
 
-/* A little less than a line between the quote and the citation, instead of a whole one. A bit more than below the
- * quotation mark, since the citation is much smaller than the quote. */
 .wp-block-pullquote p:has( + cite ) {
 	margin-bottom: 0.875em;
 }

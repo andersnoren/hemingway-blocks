@@ -1,6 +1,6 @@
 /* BLOCK STYLES: Clamp the excerpt to two or three lines */
 
-/* The excerpt ends with an ellipsis where it's cut off. Give it enough words to reach the last line. */
+/* Enough words to reach the last line. */
 [class*="is-style-hemingway-blocks-clamp-lines-"] .wp-block-post-excerpt__excerpt {
 	-webkit-box-orient: vertical;
 	display: -webkit-box;

@@ -1,9 +1,4 @@
-/*
- * Outline buttons fill with their own color on hover and keyboard focus. The text takes --hemingway-blocks-button-pair:
- * the color of the palette background the button sits on, or, for a button with a palette text color, that color's
- * partner (4.5:1 or more in every color scheme). On other backgrounds (custom colors, gradients, covers) the pair is
- * unknown and the button doesn't fill. A button's own background class is not a surface.
- */
+/* Outline buttons fill on hover only where the color pair is known (4.5:1 in every scheme). */
 .wp-block-button.is-style-outline > .wp-block-button__link:not( .has-background ):is( :hover, :focus-visible ) {
 	background-color: var(--hemingway-blocks-button-fill, currentColor);
 	-webkit-text-fill-color: var(--hemingway-blocks-button-pair);
@@ -13,7 +8,6 @@
 	--hemingway-blocks-button-pair: var(--wp--preset--color--base);
 }
 
-/* Unknown backgrounds: no fill, unless a palette background or text color below makes the pair known again. */
 :is( .has-background, .wp-block-cover ):not( .wp-block-button__link ) {
 	--hemingway-blocks-button-fill: transparent;
 	--hemingway-blocks-button-pair: currentColor;
@@ -43,11 +37,7 @@
 	--hemingway-blocks-button-pair: var(--wp--preset--color--contrast);
 }
 
-/*
- * Solid buttons with a palette background (!important classes) get a hover color only in pairs that keep 5:1 or more
- * in every color scheme: Contrast and Accent 1 swap, with Base text or none set, and Base and Base 2 go to Contrast 5,
- * with Contrast or Contrast 2 text.
- */
+/* Solid buttons get a hover color only in pairs that keep 5:1 in every scheme. */
 .wp-block-button:not( .is-style-outline ) > .wp-block-button__link.has-contrast-background-color:is( :not( .has-text-color ), .has-base-color ):is( :hover, :focus-visible ) {
 	background-color: var(--wp--preset--color--accent-1) !important;
 }

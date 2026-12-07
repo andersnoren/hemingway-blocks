@@ -29,10 +29,7 @@ body {
 	text-underline-offset: min( 8px, .2em );
 }
 
-/*
- * Underlines use a faded version of the link color, and the full color on hover.
- * The second selector outranks the text-decoration shorthand in link styles set on blocks, which resets the color.
- */
+/* The second selector outranks the shorthand in link styles on blocks, which resets the color. */
 a,
 :root .has-link-color a {
 	text-decoration-color: color-mix( in srgb, currentColor 80%, transparent );
@@ -53,12 +50,12 @@ a:is( :hover, :focus-visible ),
 	padding-inline-start: 1.5em;
 }
 
-/* A sticky block directly inside a template part, like the navigation bar, sticks to the template part, which ends right below it. Pass the template part's children through to the page, so the block sticks to the page instead. This covers the Navigation Bar part and the Header part that includes it. */
+/* A sticky block sticks to its template part, which ends right below it, so pass the part's children through. */
 .wp-block-template-part:has(> .is-position-sticky, > .wp-block-template-part > .is-position-sticky) {
 	display: contents;
 }
 
-/* Tighter line heights for the larger text sizes. :where() keeps them below line heights set on blocks, like the site title's. */
+/* :where() keeps these below line heights set on blocks. */
 :where(.has-large-font-size) {
 	line-height: 1.4;
 }
@@ -67,8 +64,7 @@ a:is( :hover, :focus-visible ),
 	line-height: 1.3;
 }
 
-/* List markers count from the post content, not the page. Post Template is a list, so lists in posts shown by a Query
- * Loop would otherwise start at the nested marker. :where() keeps the markers easy to override. */
+/* Post Template is a list, so lists in Query Loop posts would otherwise start at the nested marker. */
 :where(.wp-block-post-content ul) {
 	list-style-type: disc;
 }
@@ -81,19 +77,17 @@ a:is( :hover, :focus-visible ),
 	list-style-type: square;
 }
 
-/* Drop cap in the Accent font, a bit smaller and heavier than the 8.4em and thin weight from WordPress. */
 .has-drop-cap:not(:focus)::first-letter {
 	font-family: var(--wp--preset--font-family--accent);
 	font-size: 7.7em;
 	font-weight: 300;
 }
 
-/* Hide the comments link group in the post meta, with its separator, when comments are closed and the Comments Link block outputs nothing. */
+/* When comments are closed, the Comments Link block outputs nothing. */
 .hemingway-blocks-meta-comments:not(:has(.wp-block-post-comments-link)) {
 	display: none;
 }
 
-/* Arrow after the link to the top in the footer. */
 .hemingway-blocks-to-top a::after {
 	background-color: currentColor;
 	content: "";
@@ -105,8 +99,7 @@ a:is( :hover, :focus-visible ),
 	width: 1em;
 }
 
-/* The "more" link is a button (see functions.php). It sits inline in a paragraph, so it needs to be an inline block to
- * take up its height, and the paragraph gets the space above that buttons get. */
+/* The "more" link is a button (see functions.php), inline in a paragraph. */
 .more-link.wp-element-button {
 	display: inline-block;
 }
@@ -119,11 +112,7 @@ a:is( :hover, :focus-visible ),
  * Lines
  */
 
-/*
- * Thin lines in menus and lists take a palette color from the background they sit on: contrast-5 on the base color,
- * like the separators, and contrast-2 on the contrast color, like the dark navigation bar and footer. On other
- * backgrounds, they fall back to a mix of the text color.
- */
+/* Thin lines take a palette color from the background, or a mix of the text color. */
 :where(.has-base-background-color) {
 	--hemingway-blocks-line-color: var(--wp--preset--color--contrast-5);
 }
@@ -136,7 +125,6 @@ a:is( :hover, :focus-visible ),
  * Focus
  */
 
-/* The focus outline color, lighter on dark backgrounds. Also used by the block styles that move the outline to a larger area. */
 :root {
 	--hemingway-blocks-focus-color: var(--wp--preset--color--accent-1);
 }
@@ -170,11 +158,7 @@ textarea {
 	height: 5lh;
 }
 
-/* Selects get a chevron instead of the native arrow, which browsers draw at different sizes and distances from the
- * border. The chevron is #767676, at least 4:1 against the background of inputs in all color schemes, since an SVG
- * background can't use the text color. Lists that show several options at once keep the native look. :root :where()
- * is just enough to win over the select styles from theme.json, which load after this file in the editor, so plugins
- * can still style their selects with a class and an element. */
+/* The chevron is #767676 (4:1 on inputs in every scheme), since an SVG can't use the text color. :root :where() wins over theme.json but lets plugins override. */
 :root :where(select:not([multiple], [size]:not([size="1"]))) {
 	appearance: none;
 	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 7'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23767676' stroke-width='1.5'/%3E%3C/svg%3E");
@@ -194,7 +178,7 @@ textarea {
  * Editor
  */
 
-/* Let the Featured Image placeholder follow the block's height setting, so small thumbnails (like in the latest posts lists) keep their size in the editor. */
+/* So small thumbnails keep their size in the editor. */
 .wp-block-post-featured-image .components-placeholder[style*="height"] {
 	min-height: 0;
 	min-width: 0;
