@@ -824,8 +824,7 @@
 			},
 			"core/post-excerpt": {
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--medium)",
-					"lineHeight": "1.6"
+					"fontSize": "var(--wp--preset--font-size--medium)"
 				}
 			},
 			"core/post-featured-image": {
