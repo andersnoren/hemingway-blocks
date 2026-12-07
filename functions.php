@@ -16,6 +16,9 @@
  */
 function hemingway_blocks_setup() {
 	add_editor_style( array( 'style.css' ) );
+
+	// The formats from Hemingway, so posts that use them keep their format.
+	add_theme_support( 'post-formats', array( 'aside', 'quote', 'video' ) );
 }
 add_action( 'after_setup_theme', 'hemingway_blocks_setup' );
 
