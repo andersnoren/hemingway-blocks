@@ -199,3 +199,10 @@ textarea {
 	min-height: 0;
 	min-width: 0;
 }
+
+/* Show the sidebar at the width of its column when its template part is edited on its own in the Site Editor. In a
+ * template, the sidebar is inside the columns rather than at the root, so this doesn't apply there. */
+.editor-styles-wrapper .is-root-container > .hemingway-blocks-sidebar {
+	margin-inline: auto;
+	max-width: calc( var( --wp--style--global--wide-size ) * .275 );
+}
