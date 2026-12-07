@@ -1396,7 +1396,7 @@
 				},
 				"color": {
 					"background": "var(--wp--preset--color--base)",
-					"text": "inherit"
+					"text": "var(--wp--preset--color--contrast-2)"
 				},
 				"dimensions": {
 					"width": "100%"
@@ -1445,7 +1445,7 @@
 				},
 				"color": {
 					"background": "var(--wp--preset--color--base)",
-					"text": "inherit"
+					"text": "var(--wp--preset--color--contrast-2)"
 				},
 				"spacing": {
 					"margin": {
