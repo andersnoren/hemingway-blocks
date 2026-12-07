@@ -58,12 +58,7 @@
 	top: 0;
 }
 
-/* Open the sub menus of the last top level item toward the start of the line, so they stay on screen. */
-
-.is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .has-child:last-child > .wp-block-navigation__submenu-container {
-	inset-inline-end: var(--wp--preset--spacing--40);
-	inset-inline-start: auto;
-}
+/* Open the nested sub menus of the last top level item toward the start of the line, so they stay on screen. */
 
 .is-style-hemingway-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
 	inset-inline-end: 100%;
