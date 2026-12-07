@@ -655,3 +655,113 @@ function hemingway_blocks_more_link( $more_link, $more_link_text ) {
 	return $more_link;
 }
 add_filter( 'the_content_more_link', 'hemingway_blocks_more_link', 10, 2 );
+
+
+/**
+ * Keep track of whether blocks are rendered inside the Post List Item template part.
+ *
+ * The part holds each post on the blog, archives and search results. Like in Hemingway, posts with the aside, quote
+ * and video formats show their content there without a featured image or a visible title.
+ *
+ * @since Hemingway Blocks 1.0
+ *
+ * @param int $change 1 when the part starts rendering, -1 when it's done, 0 to read the depth.
+ * @return int How many Post List Item parts are being rendered.
+ */
+function hemingway_blocks_post_list_item_depth( $change = 0 ) {
+	static $depth = 0;
+	$depth = max( 0, $depth + $change );
+	return $depth;
+}
+
+/**
+ * Note when the Post List Item template part starts rendering.
+ *
+ * @since Hemingway Blocks 1.0
+ *
+ * @param string|null $pre_render   The pre-rendered content, or null.
+ * @param array       $parsed_block The block being rendered.
+ * @return string|null The unchanged pre-rendered content.
+ */
+function hemingway_blocks_post_list_item_start( $pre_render, $parsed_block ) {
+	if ( 'core/template-part' === $parsed_block['blockName'] && isset( $parsed_block['attrs']['slug'] ) && 'post-list-item' === $parsed_block['attrs']['slug'] ) {
+		hemingway_blocks_post_list_item_depth( 1 );
+	}
+	return $pre_render;
+}
+add_filter( 'pre_render_block', 'hemingway_blocks_post_list_item_start', 10, 2 );
+
+/**
+ * Note when the Post List Item template part is done rendering.
+ *
+ * @since Hemingway Blocks 1.0
+ *
+ * @param string $block_content The block content.
+ * @param array  $block         The full block, including name and attributes.
+ * @return string The unchanged block content.
+ */
+function hemingway_blocks_post_list_item_end( $block_content, $block ) {
+	if ( isset( $block['attrs']['slug'] ) && 'post-list-item' === $block['attrs']['slug'] ) {
+		hemingway_blocks_post_list_item_depth( -1 );
+	}
+	return $block_content;
+}
+add_filter( 'render_block_core/template-part', 'hemingway_blocks_post_list_item_end', 10, 2 );
+
+/**
+ * Whether a post in a Post List Item part has one of the formats that are shown without a title and image.
+ *
+ * @since Hemingway Blocks 1.0
+ *
+ * @param WP_Block $instance The block instance.
+ * @return bool True for aside, quote and video posts inside the part.
+ */
+function hemingway_blocks_is_format_in_post_list( $instance ) {
+	if ( ! hemingway_blocks_post_list_item_depth() || empty( $instance->context['postId'] ) ) {
+		return false;
+	}
+	return in_array( get_post_format( $instance->context['postId'] ), array( 'aside', 'quote', 'video' ), true );
+}
+
+/**
+ * Hide the title of aside, quote and video posts in post lists, but keep it for screen readers.
+ *
+ * The title keeps its heading level, without the link, so every post in the list still has a heading.
+ *
+ * @since Hemingway Blocks 1.0
+ *
+ * @param string   $block_content The block content.
+ * @param array    $block         The full block, including name and attributes.
+ * @param WP_Block $instance      The block instance.
+ * @return string The filtered block content.
+ */
+function hemingway_blocks_post_format_title( $block_content, $block, $instance ) {
+	if ( '' === $block_content || ! hemingway_blocks_is_format_in_post_list( $instance ) ) {
+		return $block_content;
+	}
+
+	$level = isset( $block['attrs']['level'] ) ? (int) $block['attrs']['level'] : 2;
+	$tag   = 0 === $level ? 'p' : 'h' . min( 6, max( 1, $level ) );
+
+	return sprintf(
+		'<%1$s class="wp-block-post-title screen-reader-text">%2$s</%1$s>',
+		$tag,
+		esc_html( wp_strip_all_tags( get_the_title( $instance->context['postId'] ) ) )
+	);
+}
+add_filter( 'render_block_core/post-title', 'hemingway_blocks_post_format_title', 10, 3 );
+
+/**
+ * Leave out the featured image of aside, quote and video posts in post lists.
+ *
+ * @since Hemingway Blocks 1.0
+ *
+ * @param string   $block_content The block content.
+ * @param array    $block         The full block, including name and attributes.
+ * @param WP_Block $instance      The block instance.
+ * @return string The filtered block content.
+ */
+function hemingway_blocks_post_format_featured_image( $block_content, $block, $instance ) {
+	return hemingway_blocks_is_format_in_post_list( $instance ) ? '' : $block_content;
+}
+add_filter( 'render_block_core/post-featured-image', 'hemingway_blocks_post_format_featured_image', 10, 3 );
