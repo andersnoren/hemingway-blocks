@@ -66,8 +66,8 @@
 		<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php echo esc_html_x( 'Read the Blog', 'About page pattern button', 'hemingway-blocks' ); ?></a></div>
 		<!-- /wp:button -->
 
-		<!-- wp:button {"className":"is-style-outline"} -->
-		<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html_x( 'Get in Touch', 'About page pattern button', 'hemingway-blocks' ); ?></a></div>
+		<!-- wp:button {"textColor":"contrast","className":"is-style-outline"} -->
+		<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-contrast-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'Get in Touch', 'About page pattern button', 'hemingway-blocks' ); ?></a></div>
 		<!-- /wp:button -->
 	</div>
 	<!-- /wp:buttons -->
