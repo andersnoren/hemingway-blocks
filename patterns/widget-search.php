@@ -3,7 +3,7 @@
  * Title: Search
  * Slug: hemingway-blocks/widget-search
  * Description: A full-width search field with the button inside, as in the sidebar.
- * Categories: hemingway-blocks-widgets
+ * Categories: hemingway-blocks, hemingway-blocks-widgets
  * Keywords: search, form, widget, sidebar
  *
  * @package Hemingway_Blocks

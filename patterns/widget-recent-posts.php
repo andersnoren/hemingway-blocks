@@ -1,9 +1,9 @@
 <?php
 /**
- * Title: Recent Posts
+ * Title: Recent posts
  * Slug: hemingway-blocks/widget-recent-posts
  * Description: The five latest posts with thumbnails and dates, as in the sidebar and footer. Takes its colors from where it's placed.
- * Categories: hemingway-blocks-widgets, posts
+ * Categories: hemingway-blocks, hemingway-blocks-widgets, posts
  * Keywords: posts, recent, latest, widget, sidebar
  *
  * @package Hemingway_Blocks

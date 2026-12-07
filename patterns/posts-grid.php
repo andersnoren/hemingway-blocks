@@ -3,7 +3,7 @@
  * Title: Latest posts grid
  * Slug: hemingway-blocks/posts-grid
  * Description: The three latest posts with their featured images, titles and dates, side by side.
- * Categories: posts
+ * Categories: hemingway-blocks, posts
  * Keywords: posts, latest, recent, grid, query
  * Viewport Width: 1200
  *

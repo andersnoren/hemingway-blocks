@@ -3,7 +3,7 @@
  * Title: Compact post list
  * Slug: hemingway-blocks/posts-compact
  * Description: A compact list of posts, with the featured image beside the date, comment count, title, excerpt and author. It shows the posts of the archive it’s in. To use it in a page, turn off “Query type: Default” in the Query Loop settings.
- * Categories: posts
+ * Categories: hemingway-blocks, posts
  * Keywords: posts, list, archive, compact, excerpt, query, blog
  * Block Types: core/query
  * Viewport Width: 1200

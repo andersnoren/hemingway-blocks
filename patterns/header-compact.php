@@ -2,7 +2,7 @@
 /**
  * Title: Compact header
  * Slug: hemingway-blocks/header-compact
- * Categories: header
+ * Categories: hemingway-blocks, header
  * Block Types: core/template-part/header
  * Description: A single dark bar with the site title on the left and the menu on the right, which sticks to the top of the screen on scroll.
  *

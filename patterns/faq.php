@@ -3,7 +3,7 @@
  * Title: FAQ
  * Slug: hemingway-blocks/faq
  * Description: A heading with frequently asked questions in an accordion.
- * Categories: text, about
+ * Categories: hemingway-blocks, text, about
  * Keywords: faq, frequently asked questions, questions, answers, accordion
  * Viewport Width: 1200
  *

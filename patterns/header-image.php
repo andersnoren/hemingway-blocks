@@ -2,7 +2,7 @@
 /**
  * Title: Header with image
  * Slug: hemingway-blocks/header-image
- * Categories: header
+ * Categories: hemingway-blocks, header
  * Block Types: core/template-part/header
  * Description: The classic Hemingway header: the site title and tagline in a dark box over a full-width image with a parallax effect, and the navigation bar below.
  *

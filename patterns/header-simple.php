@@ -2,7 +2,7 @@
 /**
  * Title: Simple header
  * Slug: hemingway-blocks/header-simple
- * Categories: header
+ * Categories: hemingway-blocks, header
  * Block Types: core/template-part/header
  * Description: The site title and tagline centered on the page background, with the menu centered below between two thin lines.
  *

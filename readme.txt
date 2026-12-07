@@ -131,6 +131,10 @@ Placeholder images (assets/images/placeholders/)
 Gray and black placeholder images with an image icon, made by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
+Avatar placeholder image (assets/images/placeholders/avatar.png)
+A gray placeholder with a head and shoulders figure, made for Hemingway Blocks.
+License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
+
 === Images in screenshot.jpg ===
 
 Header image: the default header image, credited above.

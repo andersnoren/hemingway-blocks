@@ -3,7 +3,7 @@
  * Title: Testimonials
  * Slug: hemingway-blocks/testimonials
  * Description: A heading and two short quotes from readers or clients, with names and roles, side by side on cards in the text color.
- * Categories: testimonials
+ * Categories: hemingway-blocks, testimonials
  * Keywords: testimonials, quotes, reviews, praise, readers, clients, cards, dark
  * Viewport Width: 1200
  *

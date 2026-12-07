@@ -3,7 +3,7 @@
  * Title: Topics
  * Slug: hemingway-blocks/widget-topics
  * Description: The eight most used categories with their post counts, as in the footer. Takes its colors from where it's placed.
- * Categories: hemingway-blocks-widgets
+ * Categories: hemingway-blocks, hemingway-blocks-widgets
  * Keywords: categories, topics, terms, widget, sidebar
  *
  * @package Hemingway_Blocks

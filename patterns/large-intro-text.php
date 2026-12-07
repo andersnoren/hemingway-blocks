@@ -3,7 +3,7 @@
  * Title: Large intro text
  * Slug: hemingway-blocks/large-intro-text
  * Description: A short statement in the extra large font size, with buttons below it.
- * Categories: text, about
+ * Categories: hemingway-blocks, text, about
  * Keywords: intro, introduction, statement, lead, large text, buttons
  * Viewport Width: 1200
  *

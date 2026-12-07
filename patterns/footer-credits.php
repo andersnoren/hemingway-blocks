@@ -2,7 +2,7 @@
 /**
  * Title: Footer with credits only
  * Slug: hemingway-blocks/footer-credits
- * Categories: footer
+ * Categories: hemingway-blocks, footer
  * Block Types: core/template-part/footer
  * Description: A dark footer with only the credit line: the copyright and site title, the theme credit and a link to the top.
  *

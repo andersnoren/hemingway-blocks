@@ -2,7 +2,7 @@
 /**
  * Title: Simple footer
  * Slug: hemingway-blocks/footer-simple
- * Categories: footer
+ * Categories: hemingway-blocks, footer
  * Block Types: core/template-part/footer
  * Description: The credit line on the page background, below a thin line, to match the Simple header.
  *

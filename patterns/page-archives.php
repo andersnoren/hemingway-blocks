@@ -3,7 +3,7 @@
  * Title: Archives page
  * Slug: hemingway-blocks/page-archives
  * Description: An archives page with the latest posts, categories, tags, and archives by year and month.
- * Categories: posts
+ * Categories: hemingway-blocks, posts
  * Keywords: archives, archive, sitemap, categories, tags
  * Block Types: core/post-content
  * Post Types: page

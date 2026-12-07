@@ -3,7 +3,7 @@
  * Title: Contact page
  * Slug: hemingway-blocks/page-contact
  * Description: A contact page with an introduction, contact details and labeled social links next to a space for an image or map, and an outlined box for a contact form.
- * Categories: contact
+ * Categories: hemingway-blocks, contact
  * Keywords: contact, email, phone, address, map, form, get in touch, message
  * Block Types: core/post-content
  * Post Types: page

@@ -3,7 +3,7 @@
  * Title: About page
  * Slug: hemingway-blocks/page-about
  * Description: An about page with the author’s avatar, an introduction, a few paragraphs, links to the blog and contact, and social icons.
- * Categories: about
+ * Categories: hemingway-blocks, about
  * Keywords: about, author, bio, introduction
  * Block Types: core/post-content
  * Post Types: page

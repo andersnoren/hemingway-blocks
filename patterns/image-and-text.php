@@ -3,7 +3,7 @@
  * Title: Image and text
  * Slug: hemingway-blocks/image-and-text
  * Description: An image beside a heading, a short text and a button, in two columns.
- * Categories: text, featured
+ * Categories: hemingway-blocks, text, featured
  * Keywords: media, image, text, feature, intro, columns
  * Viewport Width: 1200
  *

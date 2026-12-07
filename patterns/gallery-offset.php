@@ -3,7 +3,7 @@
  * Title: Offset gallery
  * Slug: hemingway-blocks/gallery-offset
  * Description: Three columns of images in mixed portrait and landscape ratios, with the middle column offset from the outer ones.
- * Categories: gallery, featured
+ * Categories: hemingway-blocks, gallery, featured
  * Keywords: gallery, images, photos, photographs, portfolio, grid, offset
  * Viewport Width: 1200
  *

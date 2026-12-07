@@ -3,7 +3,7 @@
  * Title: Call to action
  * Slug: hemingway-blocks/call-to-action
  * Description: A section on the secondary background color, with a heading, a short text and buttons.
- * Categories: call-to-action
+ * Categories: hemingway-blocks, call-to-action
  * Keywords: call to action, cta, subscribe, newsletter, banner
  * Viewport Width: 1200
  *

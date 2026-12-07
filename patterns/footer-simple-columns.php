@@ -2,7 +2,7 @@
 /**
  * Title: Simple footer with topics, latest posts and latest comments
  * Slug: hemingway-blocks/footer-simple-columns
- * Categories: footer
+ * Categories: hemingway-blocks, footer
  * Block Types: core/template-part/footer
  * Description: Three columns (the most used categories, latest posts and latest comments) and a credit line on the page background, below a thin line, to match the Simple header.
  *
@@ -17,19 +17,19 @@
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"padding":{"bottom":"var:preset|spacing|90"},"blockGap":{"top":"var:preset|spacing|80","left":"var:preset|spacing|grid-gutter"},"margin":{"top":"0","bottom":"0"}}}} -->
 	<div class="wp-block-columns alignwide" style="padding-bottom:var(--wp--preset--spacing--90);margin-top:0;margin-bottom:0">
 
-		<!-- wp:column -->
+		<!-- wp:column {"style":{"spacing":{"blockGap":"var:preset|spacing|80"}}} -->
 		<div class="wp-block-column">
 			<!-- wp:pattern {"slug":"hemingway-blocks/widget-topics"} /-->
 		</div>
 		<!-- /wp:column -->
 
-		<!-- wp:column -->
+		<!-- wp:column {"style":{"spacing":{"blockGap":"var:preset|spacing|80"}}} -->
 		<div class="wp-block-column">
 			<!-- wp:pattern {"slug":"hemingway-blocks/widget-recent-posts"} /-->
 		</div>
 		<!-- /wp:column -->
 
-		<!-- wp:column -->
+		<!-- wp:column {"style":{"spacing":{"blockGap":"var:preset|spacing|80"}}} -->
 		<div class="wp-block-column">
 			<!-- wp:pattern {"slug":"hemingway-blocks/widget-recent-comments"} /-->
 		</div>

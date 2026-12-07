@@ -3,7 +3,7 @@
  * Title: About the author
  * Slug: hemingway-blocks/author-box
  * Description: The post author’s avatar, name and biographical info, for the end of a post in the Single Posts template.
- * Categories: about, posts
+ * Categories: hemingway-blocks, about, posts
  * Keywords: author, bio, biography, byline, about
  * Viewport Width: 1200
  *

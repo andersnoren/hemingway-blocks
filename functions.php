@@ -139,6 +139,14 @@ if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
 				'label' => __( 'Make each post clickable', 'hemingway-blocks' ),
 			)
 		);
+
+		register_block_style(
+			array( 'core/archives', 'core/categories', 'core/page-list' ),
+			array(
+				'name'  => 'hemingway-blocks-list-separated',
+				'label' => __( 'Separated items', 'hemingway-blocks' ),
+			)
+		);
 	}
 endif;
 
@@ -270,7 +278,8 @@ add_action( 'init', 'hemingway_blocks_icons' );
  */
 if ( ! function_exists( 'hemingway_blocks_pattern_categories' ) ) :
 	/**
-	 * Register a category for the widget patterns: the sidebar and footer sections, which users can insert anywhere.
+	 * Register the pattern categories: one with all of the theme's patterns, and one for the widget patterns (the sidebar
+	 * and footer sections, which users can insert anywhere).
 	 *
 	 * @since Hemingway Blocks 1.0
 	 * @return void
@@ -278,10 +287,18 @@ if ( ! function_exists( 'hemingway_blocks_pattern_categories' ) ) :
 	function hemingway_blocks_pattern_categories() {
 
 		register_block_pattern_category(
+			'hemingway-blocks',
+			array(
+				'label'       => _x( 'Hemingway Blocks', 'Block pattern category', 'hemingway-blocks' ),
+				'description' => __( 'All the patterns that come with the Hemingway Blocks theme.', 'hemingway-blocks' ),
+			)
+		);
+
+		register_block_pattern_category(
 			'hemingway-blocks-widgets',
 			array(
 				'label'       => _x( 'Widgets', 'Block pattern category', 'hemingway-blocks' ),
-				'description' => __( 'Sections from the sidebar and footer, like recent posts, recent comments and topics.', 'hemingway-blocks' ),
+				'description' => __( 'Small sections for the sidebar and footer, like an introduction, recent posts, tags and a newsletter signup.', 'hemingway-blocks' ),
 			)
 		);
 	}
@@ -367,6 +384,18 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 		}
 
 		/* BLOCK STYLES */
+
+		foreach ( array( 'core/archives', 'core/categories', 'core/page-list' ) as $block_name_with_namespace ) {
+			wp_enqueue_block_style(
+				$block_name_with_namespace,
+				array(
+					'handle' => 'hemingway-blocks-list-separated',
+					'src'    => get_template_directory_uri() . '/assets/css/block-styles/list-separated.css',
+					'path'   => get_template_directory() . '/assets/css/block-styles/list-separated.css',
+					'ver'    => $theme_version,
+				)
+			);
+		}
 
 		foreach ( array( 'core/query-title' ) as $block_name_with_namespace ) {
 			wp_enqueue_block_style(
