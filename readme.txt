@@ -41,7 +41,7 @@ If you find an accessibility issue in the theme, please report it in the theme�
 = I’m switching from Hemingway. What happens to my widgets? =
 Block themes don’t have widget areas, so your Hemingway widgets won’t show in Hemingway Blocks. They aren’t deleted, though. WordPress keeps them, and they come back if you switch back to Hemingway.
 
-In Hemingway Blocks, the sidebar and the footer are template parts that you edit with blocks in the Site Editor (Appearance → Editor). Most widgets have a matching block, like Search, Latest Posts, Categories, Archives, Tag Cloud, Paragraph and Custom HTML. The Widgets pattern category has ready-made Search, Recent Posts, Recent Comments and Topics sections, and the footer has three columns, like Hemingway’s Footer A, B and C.
+In Hemingway Blocks, the sidebar and the footer are template parts that you edit with blocks in the Site Editor (Appearance → Editor). Most widgets have a matching block, like Search, Latest Posts, Categories, Archives, Tag Cloud, Paragraph and Custom HTML. The Widgets pattern category also has more than a dozen ready-made sections for the sidebar and footer, from an About box and recent posts to tags, a featured post and a newsletter signup. The footer has three columns, like Hemingway’s Footer A, B and C.
 
 = How do I change the header image? =
 Open the Site Editor (Appearance → Editor), select the header image, and replace it from the block toolbar. To change the whole header, select it, choose “Edit original”, and pick one of the four header layouts under Design in the sidebar: with an image, without an image, simple or compact.
