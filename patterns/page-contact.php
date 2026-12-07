@@ -2,7 +2,7 @@
 /**
  * Title: Contact page
  * Slug: hemingway-blocks/page-contact
- * Description: A contact page with an introduction, contact details and labeled social links next to a space for an image or map, and an outlined box for a contact form.
+ * Description: A contact page with an introduction, contact details and labeled social links next to an image, and an outlined box for a contact form.
  * Categories: hemingway-blocks, contact
  * Keywords: contact, email, phone, address, map, form, get in touch, message
  * Block Types: core/post-content
@@ -65,12 +65,8 @@
 
 		<!-- wp:column {"width":"","backgroundColor":"contrast-2"} -->
 		<div class="wp-block-column has-contrast-2-background-color has-background">
-			<!-- wp:cover {"overlayColor":"contrast-2","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"3/4"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}},"@tablet":{"css":"aspect-ratio: 1 !important;"},"@mobile":{"css":"aspect-ratio: 1 !important;"}},"layout":{"type":"constrained"}} -->
-			<div class="wp-block-cover has-custom-css" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)"><span aria-hidden="true" class="wp-block-cover__background has-contrast-2-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container">
-				<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
-				<p class="has-text-align-center"><?php echo esc_html_x( 'Add your image or map embed here.', 'Contact page pattern placeholder text', 'hemingway-blocks' ); ?></p>
-				<!-- /wp:paragraph -->
-			</div></div>
+			<!-- wp:cover {"url":"<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/placeholders/black-3x4.png","dimRatio":0,"overlayColor":"contrast-2","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"3/4"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}},"@tablet":{"css":"aspect-ratio: 1 !important;"},"@mobile":{"css":"aspect-ratio: 1 !important;"}},"layout":{"type":"constrained"}} -->
+			<div class="wp-block-cover has-custom-css" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)"><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/placeholders/black-3x4.png" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-contrast-2-background-color has-background-dim-0 has-background-dim"></span><div class="wp-block-cover__inner-container"></div></div>
 			<!-- /wp:cover -->
 		</div>
 		<!-- /wp:column -->
