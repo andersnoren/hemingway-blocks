@@ -158,7 +158,7 @@ https://wordpress.org/photos/photo/632620a981/
 
 == Changelog ==
 
-Version 1.0.0 (2026-12-XX)
+Version 1.0.0 (2026-12-09)
 -------------------------
 - Initial release.
 
