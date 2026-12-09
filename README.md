@@ -7,11 +7,18 @@ Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in th
 When the theme has been approved, you’ll be able to download Hemingway Blocks from WordPress.org. Until then, you can download and install it through this repository.
 
 ## Installing Hemingway Blocks
-1. Download the latest version of Hemingway Blocks through Code → Download ZIP above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also upload the ZIP through Appearance → Themes → Add Theme in your WordPress installation.
-2. Activate the theme.
+1. Download the latest version of Hemingway Blocks through Code → Download ZIP above and unzip it.
+2. Rename the folder from `hemingway-blocks-main` to `hemingway-blocks`. Otherwise, WordPress treats it as a different theme from the one on WordPress.org, and you won’t get updates from there.
+3. Upload the theme folder to `wp-content/themes/` in your WordPress installation.
+4. Activate the theme.
+
+## Switching from Hemingway
+Hemingway Blocks is a new theme, not an update to [Hemingway](https://wordpress.org/themes/hemingway/), so you can try it without changing anything in Hemingway. Block themes don’t have widget areas, so your Hemingway widgets won’t show in Hemingway Blocks. They aren’t deleted, though, and they come back if you switch back to Hemingway. In Hemingway Blocks, you edit the sidebar and footer with blocks in the Site Editor, and the Widgets pattern category has ready-made sections for both. The FAQ in [readme.txt](readme.txt) has more on widgets, post formats, the header and the layouts.
 
 ## Contributing
 Do you have a bug report or feature request? Feel free to create an issue, and I’ll take a look at it. You can also create a pull request if you have a solution ready.
+
+There’s no build process. The theme is plain PHP, HTML, CSS and JSON, so you edit the files directly.
 
 Keep in mind that I maintain my themes in my spare time. Even though I deeply appreciate any and all contributions, I can’t guarantee I’ll take a look at them quickly.
 
@@ -22,6 +29,8 @@ Do you want to support the continued development of Hemingway Blocks? You can se
 - WordPress 7.2+
 - PHP 7.4+
 - License: [GPLv2](https://www.gnu.org/licenses/gpl-2.0.html) or later
+
+The fonts, images and icons bundled with the theme are credited, with their licenses, in [readme.txt](readme.txt).
 
 ## Resources
 - [About Hemingway Blocks](https://andersnoren.se/teman/hemingway-blocks-wordpress-theme/)
