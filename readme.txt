@@ -158,11 +158,12 @@ https://wordpress.org/photos/photo/632620a981/
 
 == Changelog ==
 
-Version 1.0.0 (2026-12-09)
+Version 0.9.0 (2026-12-20)
 -------------------------
 - Initial release.
+- Pre-release on GitHub, ahead of 1.0.0 on WordPress.org.
 
 == Upgrade Notice ==
 
-= 1.0.0 =
+= 0.9.0 =
 Initial release.
