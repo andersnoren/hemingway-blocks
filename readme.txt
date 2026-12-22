@@ -163,12 +163,20 @@ https://wordpress.org/photos/photo/632620a981/
 
 == Changelog ==
 
+Version 0.9.1 (2026-12-22)
+-------------------------
+- Fixed: the navigation bar couldn’t be selected by clicking it in the Site Editor.
+- Added an FAQ entry on how to change whether the navigation bar sticks to the top.
+
 Version 0.9.0 (2026-12-20)
 -------------------------
 - Initial release.
 - Pre-release on GitHub, ahead of 1.0.0 on WordPress.org.
 
 == Upgrade Notice ==
+
+= 0.9.1 =
+The navigation bar can now be selected by clicking it in the Site Editor.
 
 = 0.9.0 =
 Initial release.
