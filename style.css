@@ -50,9 +50,16 @@ a:is( :hover, :focus-visible ),
 	padding-inline-start: 1.5em;
 }
 
-/* A sticky block sticks to its template part, which ends right below it, so pass the part's children through. */
-.wp-block-template-part:has(> .is-position-sticky, > .wp-block-template-part > .is-position-sticky) {
+/* A sticky block sticks to its template part, which ends right below it, so pass the part's children through.
+   Front end only: in the editor, the part needs its own box to be selectable by clicking. */
+body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-sticky, > .wp-block-template-part > .is-position-sticky) {
 	display: contents;
+}
+
+/* In the editor the part keeps its box, so keep the site's top-level gap off it, as display: contents does on the front end.
+   Only as a direct child of .wp-site-blocks, one step above core's :root :where(.wp-site-blocks) > *, so a gap on a wrapping Group still applies. */
+:root :where(.wp-site-blocks) > .wp-block-template-part:where(:has(> .is-position-sticky, > .wp-block-template-part > .is-position-sticky)) {
+	margin-block-start: 0;
 }
 
 /* :where() keeps these below line heights set on blocks. */
