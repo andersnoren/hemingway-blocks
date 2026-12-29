@@ -7,19 +7,26 @@
 	-webkit-text-fill-color: transparent;
 }
 
+/* Borders, because browsers round their width the same way in every row. */
 .wp-block-accordion-heading__toggle-icon::before,
 .wp-block-accordion-heading__toggle-icon::after {
-	background-color: currentColor;
+	border: 0 solid;
 	content: "";
-	height: max( 1px, .0625em );
+	height: 0;
 	inset: 0;
 	margin: auto;
 	position: absolute;
+	width: 0;
+}
+
+.wp-block-accordion-heading__toggle-icon::before {
+	border-top-width: max( 1px, .0625em );
 	width: max( 16px, .5em );
 }
 
 .wp-block-accordion-heading__toggle-icon::after {
-	transform: rotate( 90deg );
+	border-left-width: max( 1px, .0625em );
+	height: max( 16px, .5em );
 }
 
 .has-icon-right .wp-block-accordion-heading__toggle-icon {

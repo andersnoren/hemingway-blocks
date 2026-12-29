@@ -1,10 +1,13 @@
+/* The padding gives the icon 1px of room, so the browser doesn't cut off its edges. */
 .wp-block-pullquote::before {
 	background-color: currentColor;
+	box-sizing: content-box;
 	content: "";
 	display: inline-block;
 	height: 1em;
-	margin-bottom: 0.66em;
-	mask: url(../../icons/quote.svg) center / contain no-repeat;
+	margin-bottom: calc( 0.66em - 2px );
+	mask: url(../../icons/quote.svg) center / contain no-repeat content-box border-box;
+	padding: 1px;
 	vertical-align: top;
 	width: 1.274em;
 }

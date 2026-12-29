@@ -12,19 +12,19 @@ Short sentences. Plain words. No clutter. A blog theme in the spirit of its name
 
 == Description ==
 
-Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in the spirit of its namesake, rebuilt from the classic Hemingway theme as a block theme. It keeps the look of the original and lets you edit every part of it in the Site Editor. It comes with five color schemes and four font pairings named after Hemingway’s stories and novels, plus a fifth pairing with the original Hemingway fonts. It includes more than 30 patterns for headers, footers, post lists, sidebar and footer widgets, and About, Archives and Contact pages, along with post and page layouts with and without the sidebar that you can make the default. It’s built to meet the WordPress.org accessibility-ready requirements. All that’s left is to write one true sentence. Demo: https://hemingway-blocks.andersnoren.se
+Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in the spirit of its namesake, rebuilt from the classic Hemingway theme as a block theme. It keeps the look of the original and lets you edit every part of it in the Site Editor. It comes with five color schemes and four font pairings named after Hemingway’s stories and novels, plus a fifth pairing with the original Hemingway fonts. It includes more than 30 patterns for headers, footers, post lists, sidebar and footer widgets, and About, Archives and Contact pages, along with post and page layouts with and without the sidebar that you can make the default. It’s built with accessibility in mind. All that’s left is to write one true sentence. Demo: https://hemingway-blocks.andersnoren.se
 
 == Accessibility ==
 
-Hemingway Blocks is built to meet the WordPress.org accessibility-ready requirements, which are based on WCAG 2.2 at level AA.
+Hemingway Blocks is built with accessibility in mind. This is what the theme does:
 
-* Skip link: A “Skip to content” link is the first focusable element on every page, and moves focus to the main content.
+* Skip link: A “Skip to content” link is the first focusable element on every page, and takes you past the header and the menu to the main content.
 * Keyboard navigation: Menus, submenus, the mobile menu and all forms work with a keyboard. Links, buttons and form fields show a visible focus indicator.
 * Headings: The site title is the main heading on the front page and the blog page. On other pages, the post or page title is the main heading, and the headings below it follow in order.
 * Landmarks: Every page has header, navigation, main content and footer landmarks. The sidebar is marked as complementary content.
 * Color contrast: Text has a contrast ratio of at least 4.5:1 against its background in the default colors and in all five color schemes. Link underlines, form field borders and focus indicators have at least 3:1.
 * Links: Links in text are underlined, so they don’t rely on color alone.
-* Forms: Form fields have visible labels.
+* Forms: The fields in the comment form have visible labels, and the search fields have labels for screen readers.
 * Motion: The parallax effect on the header image and the transitions on links, buttons and form fields are turned off when your device is set to reduce motion.
 * Icons: The theme’s decorative icons are hidden from screen readers.
 
@@ -84,6 +84,8 @@ GNU General Public License for more details.
 == Licenses ==
 
 Hemingway Blocks is derived from the Twenty Twenty-Four WordPress Theme, (C) 2023 WordPress.org.
+License: GPLv2 or later, https://www.gnu.org/licenses/gpl-2.0.html
+Source: https://wordpress.org/themes/twentytwentyfour/
 
 Hemingway Blocks bundles the following third-party resources:
 
@@ -129,6 +131,7 @@ Source: https://fonts.google.com/specimen/Source+Serif+4
 
 Default header image (assets/images/header.webp)
 Photo by Philipp Reiner, “Brown bare trees near gray wooden house”
+Source: Unsplash, photo ID qPJ6eRAMmCM
 License: CC0 Public Domain (published on Unsplash in December 2013, before the 2017 change to the Unsplash license, when its photos were released under CC0)
 
 Icons (assets/icons/)
@@ -140,7 +143,7 @@ Black placeholder images with an image icon, made by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
 Avatar placeholder image (assets/images/placeholders/avatar.png)
-A gray placeholder with a head and shoulders figure, made for Hemingway Blocks.
+A gray placeholder with a head and shoulders figure, made for Hemingway Blocks by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
 === Images in screenshot.jpg ===
@@ -163,6 +166,14 @@ https://wordpress.org/photos/photo/632620a981/
 
 == Changelog ==
 
+Version 0.9.2 (2026-12-29)
+-------------------------
+- Removed the accessibility-ready tag, until the theme has been through the accessibility review. The theme works the same as before.
+- File block: the button no longer fades on hover.
+- Pullquote block: the edges of the quotation mark are no longer cut off.
+- Accordion block: the plus has the same thickness in every row.
+- Updated the credits in readme.txt.
+
 Version 0.9.1 (2026-12-22)
 -------------------------
 - Fixed: the navigation bar couldn’t be selected by clicking it in the Site Editor.
@@ -174,6 +185,9 @@ Version 0.9.0 (2026-12-20)
 - Pre-release on GitHub, ahead of 1.0.0 on WordPress.org.
 
 == Upgrade Notice ==
+
+= 0.9.2 =
+Small style fixes for the File, Pullquote and Accordion blocks.
 
 = 0.9.1 =
 The navigation bar can now be selected by clicking it in the Site Editor.

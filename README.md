@@ -6,17 +6,18 @@
 [![Demo](https://img.shields.io/badge/demo-hemingway--blocks.andersnoren.se-1f1f1f)](https://hemingway-blocks.andersnoren.se/)
 [![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/andersnoren/hemingway-blocks/main/blueprints/blueprint.json)
 
-Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in the spirit of its namesake, rebuilt from the classic [Hemingway](https://wordpress.org/themes/hemingway/) theme as a block theme. It keeps the look of the original and lets you edit every part of it in the Site Editor. It comes with five color schemes and four font pairings named after Hemingway’s stories and novels, plus a fifth pairing with the original Hemingway fonts. It includes more than 30 patterns for headers, footers, post lists, sidebar and footer widgets, and About, Archives and Contact pages, along with post and page layouts with and without the sidebar that you can make the default. It’s built to meet the WordPress.org accessibility-ready requirements. All that’s left is to write one true sentence. Demo: https://hemingway-blocks.andersnoren.se
+Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in the spirit of its namesake, rebuilt from the classic [Hemingway](https://wordpress.org/themes/hemingway/) theme as a block theme. It keeps the look of the original and lets you edit every part of it in the Site Editor. It comes with five color schemes and four font pairings named after Hemingway’s stories and novels, plus a fifth pairing with the original Hemingway fonts. It includes more than 30 patterns for headers, footers, post lists, sidebar and footer widgets, and About, Archives and Contact pages, along with post and page layouts with and without the sidebar that you can make the default. It’s built with accessibility in mind. All that’s left is to write one true sentence. Demo: https://hemingway-blocks.andersnoren.se
 
 ![Hemingway Blocks](screenshot.jpg)
 
-When the theme has been approved, you’ll be able to download Hemingway Blocks from WordPress.org. Until then, you can download and install it through this repository.
+When the theme has been approved, you’ll be able to download Hemingway Blocks from WordPress.org. Until then, you can download it from the releases in this repository.
 
 ## Installing Hemingway Blocks
-1. Download the latest version of Hemingway Blocks through Code → Download ZIP above and unzip it.
-2. Rename the folder from `hemingway-blocks-main` to `hemingway-blocks`. Otherwise, WordPress treats it as a different theme from the one on WordPress.org, and you won’t get updates from there.
-3. Upload the theme folder to `wp-content/themes/` in your WordPress installation.
-4. Activate the theme.
+1. Download `hemingway-blocks.zip` from the [latest release](https://github.com/andersnoren/hemingway-blocks/releases/latest).
+2. In your WordPress admin, go to Appearance → Themes → Add New Theme → Upload Theme, choose the zip and click Install Now.
+3. Activate the theme.
+
+When Hemingway Blocks is available on WordPress.org, you’ll get it as a regular theme update.
 
 ## Switching from Hemingway
 Hemingway Blocks is a new theme, not an update to [Hemingway](https://wordpress.org/themes/hemingway/), so you can try it without changing anything in Hemingway. Block themes don’t have widget areas, so your Hemingway widgets won’t show in Hemingway Blocks. They aren’t deleted, though, and they come back if you switch back to Hemingway. In Hemingway Blocks, you edit the sidebar and footer with blocks in the Site Editor, and the Widgets pattern category has ready-made sections for both. The FAQ in [readme.txt](readme.txt) has more on widgets, post formats, the header and the layouts.
