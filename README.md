@@ -10,13 +10,14 @@ Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in th
 
 ![Hemingway Blocks](screenshot.jpg)
 
-When the theme has been approved, you’ll be able to download Hemingway Blocks from WordPress.org. Until then, you can download and install it through this repository.
+When the theme has been approved, you’ll be able to download Hemingway Blocks from WordPress.org. Until then, you can download it from the releases in this repository.
 
 ## Installing Hemingway Blocks
-1. Download the latest version of Hemingway Blocks through Code → Download ZIP above and unzip it.
-2. Rename the folder from `hemingway-blocks-main` to `hemingway-blocks`. Otherwise, WordPress treats it as a different theme from the one on WordPress.org, and you won’t get updates from there.
-3. Upload the theme folder to `wp-content/themes/` in your WordPress installation.
-4. Activate the theme.
+1. Download `hemingway-blocks.zip` from the [latest release](https://github.com/andersnoren/hemingway-blocks/releases/latest).
+2. In your WordPress admin, go to Appearance → Themes → Add New Theme → Upload Theme, choose the zip and click Install Now.
+3. Activate the theme.
+
+When Hemingway Blocks is available on WordPress.org, you’ll get it as a regular theme update.
 
 ## Switching from Hemingway
 Hemingway Blocks is a new theme, not an update to [Hemingway](https://wordpress.org/themes/hemingway/), so you can try it without changing anything in Hemingway. Block themes don’t have widget areas, so your Hemingway widgets won’t show in Hemingway Blocks. They aren’t deleted, though, and they come back if you switch back to Hemingway. In Hemingway Blocks, you edit the sidebar and footer with blocks in the Site Editor, and the Widgets pattern category has ready-made sections for both. The FAQ in [readme.txt](readme.txt) has more on widgets, post formats, the header and the layouts.
