@@ -18,3 +18,8 @@
 .wp-block-file * + .wp-block-file__button {
 	margin-inline-start: 0;
 }
+
+/* WordPress fades it on hover and focus, and when the link has been visited. */
+.wp-block-file .wp-block-file__button {
+	opacity: 1;
+}
