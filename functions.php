@@ -575,6 +575,21 @@ add_filter( 'render_block_core/site-title', 'hemingway_blocks_site_title_tag', 1
 
 
 /**
+ * Bring the right menu along from a classic theme, like Hemingway.
+ *
+ * Without menu locations, WordPress shows the newest menu in the Navigation block, and not the one the old theme used.
+ * The location is only registered right after the switch, before WordPress maps the old theme's menus to it at the
+ * default priority, so it doesn't add a Menus page to the admin.
+ *
+ * @since Hemingway Blocks 1.0.2
+ */
+function hemingway_blocks_map_classic_menu() {
+	register_nav_menus( array( 'primary' => __( 'Primary Menu', 'hemingway-blocks' ) ) );
+}
+add_action( 'after_switch_theme', 'hemingway_blocks_map_classic_menu', 1 );
+
+
+/**
  * Make the comment form title an H2, at the size of an H3.
  *
  * WordPress renders it as an H3, which skips a level on posts without an H2 in the content and no comments yet. As an
