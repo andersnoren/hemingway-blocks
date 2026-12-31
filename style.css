@@ -132,12 +132,23 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
  * Focus
  */
 
-:root {
+/* The ring is outside the link or button, so its color follows the background around it, and not the button's own. */
+:root,
+:where(.has-base-background-color, .has-base-2-background-color, .has-contrast-5-background-color):where(:not(a, button)),
+:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) {
 	--hemingway-blocks-focus-color: var(--wp--preset--color--accent-1);
 }
 
-:where(.has-contrast-background-color) {
+:where(.has-contrast-background-color, .has-contrast-2-background-color):where(:not(a, button)) {
 	--hemingway-blocks-focus-color: var(--wp--preset--color--accent-2);
+}
+
+:where(.has-contrast-3-background-color, .has-accent-1-background-color):where(:not(a, button)) {
+	--hemingway-blocks-focus-color: var(--wp--preset--color--base);
+}
+
+:where(.has-contrast-4-background-color, .has-accent-2-background-color):where(:not(a, button)) {
+	--hemingway-blocks-focus-color: var(--wp--preset--color--contrast);
 }
 
 /* Text inputs and selects get a focus ring from theme.json instead. */
