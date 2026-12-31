@@ -20,7 +20,7 @@ Hemingway Blocks is built with accessibility in mind. This is what the theme doe
 
 * Skip link: A “Skip to content” link is the first focusable element on every page, and takes you past the header and the menu to the main content.
 * Keyboard navigation: Menus, submenus, the mobile menu and all forms work with a keyboard. Links, buttons and form fields show a visible focus indicator.
-* Headings: The site title is the main heading on the front page and the blog page. On other pages, the post or page title is the main heading, and the headings below it follow in order.
+* Headings: The site title, or the logo if you replace the title with one, is the main heading on the blog, the page that lists your posts. On other pages, a static front page included, the title of the post, page or archive is the main heading, and the headings below it follow in order. The Page No Title template has no title, so add a main heading yourself when you use it.
 * Landmarks: Every page has header, navigation, main content and footer landmarks. The sidebar is marked as complementary content.
 * Color contrast: Text has a contrast ratio of at least 4.5:1 against its background in the default colors and in all five color schemes. Link underlines, form field borders and focus indicators have at least 3:1.
 * Links: Links in text are underlined, so they don’t rely on color alone.

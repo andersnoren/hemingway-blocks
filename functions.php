@@ -548,10 +548,11 @@ add_action( 'enqueue_block_assets', 'hemingway_blocks_heading_font_size_styles' 
 
 
 /**
- * Render the site title as a paragraph instead of a heading on all pages except the front page and the blog index.
+ * Render the site title as a paragraph instead of a heading on all pages except the blog.
  *
- * On other pages, the page has its own main heading, like the post title or the archive title. Only applies when the
- * Site Title block uses its default heading level (H1), so a level chosen in the editor is respected.
+ * On other pages, a static front page included, the page has its own main heading, like the post title or the archive
+ * title. Only applies when the Site Title block uses its default heading level (H1), so a level chosen in the editor is
+ * respected.
  *
  * @since Hemingway Blocks 1.0
  *
@@ -561,7 +562,7 @@ add_action( 'enqueue_block_assets', 'hemingway_blocks_heading_font_size_styles' 
  */
 function hemingway_blocks_site_title_tag( $block_content, $block ) {
 
-	if ( is_front_page() || is_home() ) {
+	if ( is_home() ) {
 		return $block_content;
 	}
 
@@ -572,6 +573,33 @@ function hemingway_blocks_site_title_tag( $block_content, $block ) {
 	return preg_replace( array( '/^(\s*)<h1\b/', '/<\/h1>(\s*)$/' ), array( '$1<p', '</p>$1' ), $block_content );
 }
 add_filter( 'render_block_core/site-title', 'hemingway_blocks_site_title_tag', 10, 2 );
+
+
+/**
+ * Make the site logo the main heading on the blog when it replaces the site title in the header.
+ *
+ * WordPress sets the site title as the image's alternative text, if it has none, so the heading has the same text as
+ * the site title. A site title that is hidden on desktop doesn't count.
+ *
+ * @since Hemingway Blocks 1.0.2
+ *
+ * @param string $block_content The block content.
+ * @param array  $block         The full block, including name and attributes.
+ * @return string The filtered block content.
+ */
+function hemingway_blocks_site_logo_heading( $block_content, $block ) {
+
+	if ( ! is_home() || 'header' !== ( $block['attrs']['area'] ?? $block['attrs']['tagName'] ?? '' ) ) {
+		return $block_content;
+	}
+
+	if ( preg_match( '/<h1\b(?![^>]*\bwp-block-hidden-desktop\b)/', $block_content ) ) {
+		return $block_content;
+	}
+
+	return preg_replace( '/<div\b([^>]*\bwp-block-site-logo\b[^>]*)>(.*?)<\/div>/s', '<h1$1>$2</h1>', $block_content );
+}
+add_filter( 'render_block_core/template-part', 'hemingway_blocks_site_logo_heading', 10, 2 );
 
 
 /**
