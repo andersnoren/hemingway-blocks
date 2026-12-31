@@ -1,5 +1,6 @@
 # Hemingway Blocks
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/hemingway-blocks?label=WordPress.org)](https://wordpress.org/themes/hemingway-blocks/)
 [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
 [![WordPress 7.2+](https://img.shields.io/badge/WordPress-7.2%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
 [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
@@ -10,14 +11,13 @@ Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in th
 
 ![Hemingway Blocks](screenshot.jpg)
 
-When the theme has been approved, you’ll be able to download Hemingway Blocks from WordPress.org. Until then, you can download it from the releases in this repository.
+You can download the latest stable release of Hemingway Blocks [from WordPress.org](https://wordpress.org/themes/hemingway-blocks/).
 
 ## Installing Hemingway Blocks
-1. Download `hemingway-blocks.zip` from the [latest release](https://github.com/andersnoren/hemingway-blocks/releases/latest).
-2. In your WordPress admin, go to Appearance → Themes → Add New Theme → Upload Theme, choose the zip and click Install Now.
-3. Activate the theme.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Hemingway Blocks”. You can also download it from [WordPress.org](https://wordpress.org/themes/hemingway-blocks/), unzip it and upload the theme folder to `wp-content/themes/`.
+2. Activate the theme.
 
-When Hemingway Blocks is available on WordPress.org, you’ll get it as a regular theme update.
+If you installed a 0.9 version from this repository, you’ll get the version from WordPress.org as a regular theme update.
 
 ## Switching from Hemingway
 Hemingway Blocks is a new theme, not an update to [Hemingway](https://wordpress.org/themes/hemingway/), so you can try it without changing anything in Hemingway. Block themes don’t have widget areas, so your Hemingway widgets won’t show in Hemingway Blocks. They aren’t deleted, though, and they come back if you switch back to Hemingway. In Hemingway Blocks, you edit the sidebar and footer with blocks in the Site Editor, and the Widgets pattern category has ready-made sections for both. The FAQ in [readme.txt](readme.txt) has more on widgets, post formats, the header and the layouts.
