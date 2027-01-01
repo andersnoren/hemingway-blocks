@@ -166,6 +166,12 @@ https://wordpress.org/photos/photo/632620a981/
 
 == Changelog ==
 
+Version 1.0.3 (2027-01-01)
+-------------------------
+- Fixed: older featured images could be small and blurry after switching from another theme.
+- Fixed: avatars that can’t be loaded no longer push the commenter’s name aside.
+- Phone menu: blocks like Search and Social Icons have the same spacing as the links.
+
 Version 1.0.2 (2027-01-01)
 -------------------------
 - Fixed: the header could show the wrong menu after switching from a classic theme, on sites with more than one menu.
@@ -193,6 +199,9 @@ Version 1.0.0 (2026-12-09)
 - Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+Fixes for blurry featured images after switching themes, avatars in comments, and the spacing in the phone menu.
 
 = 1.0.2 =
 Fixes for menus when switching from a classic theme, links to the comments, long names in comments and main headings.
