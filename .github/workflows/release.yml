@@ -1,0 +1,49 @@
+# Creates a GitHub release when a version tag, like v1.0.2, is pushed.
+# The notes are the changelog for that version in readme.txt, and the theme's zip is attached.
+
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check that the tag matches the version in style.css
+        run: |
+          version="$(sed -n 's/^Version:[[:space:]]*//p' style.css | tr -d '\r')"
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::The tag is $GITHUB_REF_NAME, but the version in style.css is $version."
+            exit 1
+          fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          echo "NAME=$(sed -n 's/^Theme Name:[[:space:]]*//p' style.css | tr -d '\r')" >> "$GITHUB_ENV"
+          echo "SLUG=${GITHUB_REPOSITORY#*/}" >> "$GITHUB_ENV"
+
+      - name: Get the release notes from readme.txt
+        run: |
+          awk -v heading="Version $VERSION " '
+            index($0, heading) == 1 { found = 1; getline; next }
+            found && /^(Version |==)/ { exit }
+            found
+          ' readme.txt > "$RUNNER_TEMP/notes.md"
+          if ! grep -q '[^[:space:]]' "$RUNNER_TEMP/notes.md"; then
+            echo "::error::There is no changelog for $VERSION in readme.txt."
+            exit 1
+          fi
+
+      - name: Build the zip
+        run: git archive --format=zip --prefix="$SLUG/" -o "$RUNNER_TEMP/$SLUG.zip" HEAD
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP/$SLUG.zip" --title "$NAME $VERSION" --notes-file "$RUNNER_TEMP/notes.md" --verify-tag
