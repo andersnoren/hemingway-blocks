@@ -166,6 +166,18 @@ https://wordpress.org/photos/photo/632620a981/
 
 == Changelog ==
 
+Version 1.0.2 (2027-01-01)
+-------------------------
+- Fixed: the header could show the wrong menu after switching from a classic theme, on sites with more than one menu.
+- Fixed: links to the comments ended up below the sticky navigation bar. Child themes can change its height in theme.json, with settings.custom.navigation-bar.height.
+- Fixed: a long name in the comments could make the page scroll sideways on phones.
+- Fixed: a static front page had two main headings. The site title is now only the main heading on the blog.
+- A logo that replaces the site title in the header is now the main heading on the blog.
+- Focus rings are easier to see on all background colors in the palette.
+- The Continue reading button has the same space above it in all posts.
+- Compact header: more even spacing when the menu wraps to a second row.
+- Search fields no longer show the browser’s own clear button.
+
 Version 1.0.1 (2026-12-29)
 -------------------------
 - Removed the accessibility-ready tag, until the theme has been through the accessibility review. The theme works the same as before.
@@ -181,6 +193,9 @@ Version 1.0.0 (2026-12-09)
 - Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Fixes for menus when switching from a classic theme, links to the comments, long names in comments and main headings.
 
 = 1.0.1 =
 Fixes for the navigation bar in the Site Editor and for the File, Pullquote and Accordion blocks.
