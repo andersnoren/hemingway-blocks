@@ -16,6 +16,11 @@
 	margin-top: var(--wp--preset--spacing--70) !important;
 }
 
+/* A name without spaces would otherwise make the page wider than the screen on phones. */
+.wp-block-comment-template .wp-block-comment-author-name {
+	overflow-wrap: anywhere;
+}
+
 .wp-block-comment-content > *:first-child { margin-top: 0; }
 .wp-block-comment-content > *:last-child { margin-bottom: 0; }
 
