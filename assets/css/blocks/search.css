@@ -7,6 +7,12 @@
 	margin-inline-start: .5em;
 }
 
+/* The browser's own clear button, which would sit right beside the search icon. */
+[type="search"]::-webkit-search-cancel-button {
+	-webkit-appearance: none;
+	appearance: none;
+}
+
 /* BUTTON INSIDE */
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper {
@@ -136,11 +142,6 @@
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input:focus-visible {
 	border-color: var( --wp--preset--color--contrast-2 );
 	outline: none;
-}
-
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input::-webkit-search-cancel-button {
-	-webkit-appearance: none;
-	appearance: none;
 }
 
 .wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button {
