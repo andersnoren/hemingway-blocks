@@ -73,6 +73,9 @@
 			]
 		},
 		"custom": {
+			"navigation-bar": {
+				"height": "4.5rem"
+			},
 			"typography": {
 				"letter-spacing": {
 					"site-title": "0.125em",
