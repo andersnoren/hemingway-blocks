@@ -14,7 +14,7 @@
 
 <!-- wp:group {"tagName":"main","align":"full","style":{"spacing":{"margin":{"top":"var:preset|spacing|90","bottom":"var:preset|spacing|90"}}},"layout":{"type":"constrained","contentSize":"var(--wp--style--global--wide-size)"}} -->
 <main class="wp-block-group alignfull" style="margin-top:var(--wp--preset--spacing--90);margin-bottom:var(--wp--preset--spacing--90)">
-	<!-- wp:post-featured-image {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|80"}}}} /-->
+	<!-- wp:post-featured-image {"sizeSlug":"full","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|80"}}}} /-->
 
 	<!-- wp:group {"align":"full","style":{"spacing":{"blockGap":"var:preset|spacing|80"}},"layout":{"type":"constrained","contentSize":"var(--wp--style--global--wide-size)"}} -->
 	<div class="wp-block-group alignfull">

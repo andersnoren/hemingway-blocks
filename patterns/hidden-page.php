@@ -20,7 +20,7 @@
 			<!-- wp:group {"tagName":"main"} -->
 			<main class="wp-block-group">
 
-			<!-- wp:post-featured-image {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|80"}}}} /-->
+			<!-- wp:post-featured-image {"sizeSlug":"large","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|80"}}}} /-->
 
 			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|80"}},"layout":{"type":"constrained"}} -->
 			<div class="wp-block-group">
