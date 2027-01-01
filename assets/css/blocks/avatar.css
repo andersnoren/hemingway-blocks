@@ -1,0 +1,8 @@
+/* Keeps the size when the image can't be loaded, for example when Gravatar is blocked. Browsers show the alternative text
+   inline then, as wide as it is, which squeezes the text beside the avatar. It doesn't fit in the avatar's size, so it's
+   only there for screen readers. */
+.wp-block-avatar img {
+	color: transparent;
+	display: inline-block;
+	overflow: hidden;
+}

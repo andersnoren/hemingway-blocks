@@ -328,6 +328,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 
 		$hemingway_blocks_styled_blocks = array(
 			'core/accordion-heading'    => 'accordion-heading',
+			'core/avatar'               => 'avatar',
 			'core/breadcrumbs'          => 'breadcrumbs',
 			'core/button'               => 'button',
 			'core/calendar'             => 'calendar',
