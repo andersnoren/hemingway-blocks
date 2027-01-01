@@ -2,7 +2,7 @@
 /**
  * Title: Featured post
  * Slug: hemingway-blocks/widget-featured-post
- * Description: Your newest sticky post, with its image, title, excerpt, date and comment count. Shows nothing when no post is sticky. Takes its colors from where it's placed.
+ * Description: Your newest sticky post, with its image, title, excerpt, date and comment count. Shows nothing when no post is sticky. Takes its colors from where it’s placed.
  * Categories: hemingway-blocks, hemingway-blocks-widgets, posts
  * Keywords: featured, sticky, post, highlight, widget, sidebar
  *

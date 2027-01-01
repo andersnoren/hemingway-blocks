@@ -2,7 +2,7 @@
 /**
  * Title: Follow
  * Slug: hemingway-blocks/widget-social
- * Description: Your social profiles as a list of icons with their names. Takes its colors from where it's placed.
+ * Description: Your social profiles as a list of icons with their names. Takes its colors from where it’s placed.
  * Categories: hemingway-blocks, hemingway-blocks-widgets
  * Keywords: social, icons, follow, links, profiles, widget, sidebar
  *

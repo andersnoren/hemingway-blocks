@@ -2,7 +2,7 @@
 /**
  * Title: Tags
  * Slug: hemingway-blocks/widget-tags
- * Description: The fifteen most used tags as outlined pills. Takes its colors from where it's placed.
+ * Description: The fifteen most used tags as outlined pills. Takes its colors from where it’s placed.
  * Categories: hemingway-blocks, hemingway-blocks-widgets
  * Keywords: tags, tag cloud, terms, widget, sidebar
  *

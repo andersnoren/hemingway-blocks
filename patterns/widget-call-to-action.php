@@ -2,7 +2,7 @@
 /**
  * Title: Call to action
  * Slug: hemingway-blocks/widget-call-to-action
- * Description: A short invitation with an outlined button, for a newsletter, a contact page or a post to start with. Takes its colors from where it's placed.
+ * Description: A short invitation with an outlined button, for a newsletter, a contact page or a post to start with. Takes its colors from where it’s placed.
  * Categories: hemingway-blocks, hemingway-blocks-widgets, call-to-action
  * Keywords: call to action, newsletter, subscribe, button, widget, sidebar
  *
