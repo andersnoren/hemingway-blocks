@@ -317,7 +317,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 	/**
 	 * Enqueue custom block stylesheets
 	 *
-	 * @since Hemingway 1.0
+	 * @since Hemingway Blocks 1.0
 	 * @return void
 	 */
 	function hemingway_blocks_block_stylesheets() {
